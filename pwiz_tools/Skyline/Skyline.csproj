@@ -42,6 +42,9 @@
     <MSBuildAssemblyName Condition="'$(MSBuildAssemblyName)' == ''">Skyline-daily</MSBuildAssemblyName>
     <AssemblyName>$(MSBuildAssemblyName)</AssemblyName>
     <StartupObject>pwiz.Skyline.Program</StartupObject>
+    <!-- Applied by ApplicationConfiguration.Initialize() in Program.Init(). SystemAware, not
+         PerMonitorV2: DpiUtil caches one scale factor for the whole process (issue #4599). -->
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
   </PropertyGroup>
 
   <!-- The Skyline tree has lots of sibling-project sources under Executables/,

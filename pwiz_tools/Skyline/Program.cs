@@ -651,8 +651,10 @@ namespace pwiz.Skyline
             {
                 _initialized = true;
                 CommonActionUtil.ExceptionReporter = ReportException;
-                Application.EnableVisualStyles();
-                Application.SetCompatibleTextRenderingDefault(false);
+                // Sets the DPI mode from ApplicationHighDpiMode in Skyline.csproj, along with
+                // visual styles and the text-rendering default. Must precede DpiUtil.GetFactor, which
+                // reads 96 in a DPI-unaware process.
+                ApplicationConfiguration.Initialize();
 
                 // ZedGraph sizes its fonts, symbols and pens in pixels, so without this every
                 // graph draws at 96-DPI size while the window chrome around it scales up.

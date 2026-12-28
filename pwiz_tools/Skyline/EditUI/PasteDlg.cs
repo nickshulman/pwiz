@@ -23,6 +23,7 @@ using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Windows.Forms;
+using pwiz.Common.DataBinding;
 using pwiz.Common.SystemUtil;
 using pwiz.ProteomeDatabase.API;
 using pwiz.Skyline.Alerts;
@@ -35,9 +36,10 @@ using pwiz.Skyline.Model.DocSettings.Extensions;
 using pwiz.Skyline.Model.Irt;
 using pwiz.Skyline.Model.Lib;
 using pwiz.Skyline.Model.Proteome;
+using pwiz.Skyline.Model.Util;
 using pwiz.Skyline.Properties;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.UtilUI;
+using pwiz.Skyline.Model.Util.Extensions;
 
 namespace pwiz.Skyline.EditUI
 {
@@ -52,7 +54,7 @@ namespace pwiz.Skyline.EditUI
         {
             InitializeComponent();
 
-            Icon = Resources.Skyline;
+            Icon = ImageResources.Skyline;
 
             DocumentUiContainer = documentUiContainer;
             _entryCreators = new AuditLogEntryCreatorList();
@@ -1034,10 +1036,10 @@ namespace pwiz.Skyline.EditUI
                     MessageType singular;
                     MessageType plural;
                     
-                    string extraInfo = null;
+                    ILocalizableText extraInfo = null;
                     DataGridViewEx grid = null;
 
-                    IEnumerable<string> added = null;
+                    IEnumerable<ILocalizableText> added = null;
                     DataGridViewColumn col = null;
                     var count = 0;
 
@@ -1047,7 +1049,7 @@ namespace pwiz.Skyline.EditUI
                         {
                             singular = MessageType.inserted_proteins_fasta; 
                             plural = MessageType.inserted_proteins_fasta;
-                            extraInfo = tbxFasta.Text;
+                            extraInfo = new ConstantText(tbxFasta.Text);
                             added = newPeptideGroups.Select(group => group.AuditLogText);
                             count = newPeptideGroups.Count;
                             break;
@@ -1074,7 +1076,7 @@ namespace pwiz.Skyline.EditUI
 
                         if (col != null)
                         {
-                            added = grid.Rows.OfType<DataGridViewRow>().Select(row => row.Cells[col.Index].Value as string);
+                            added = grid.Rows.OfType<DataGridViewRow>().Select(row => AuditLogFormat.ToText(row.Cells[col.Index].Value as string));
                             count = grid.RowCount - 1;
                         }        
                     }
@@ -1095,13 +1097,13 @@ namespace pwiz.Skyline.EditUI
         /// Audit log text for a column header, from the form's resources when the header is the
         /// one designed for the column, or else from the resources the code sets headers from.
         /// </summary>
-        private static string GetColumnHeaderLogText(DataGridViewColumn column)
+        private static ILocalizableText GetColumnHeaderLogText(DataGridViewColumn column)
         {
             var formResources = new ComponentResourceManager(typeof(PasteDlg));
             var key = column.Name + @".HeaderText";
             if (Equals(formResources.GetString(key), column.HeaderText))
                 return AuditLogFormat.Format(formResources, key);
-            return AuditLogTokens.FromLocalizedText(column.HeaderText, Resources.ResourceManager);
+            return AuditLogTextUtil.FromLocalizedText(column.HeaderText, Resources.ResourceManager);
         }
 
         public override void CancelDialog()

@@ -32,8 +32,10 @@ using Newtonsoft.Json.Linq;
 using pwiz.PanoramaClient;
 using pwiz.Common.SystemUtil;
 using pwiz.Skyline.Model;
+using pwiz.Skyline.Model.AuditLog;
 using pwiz.Skyline.Model.Serialization;
-using pwiz.Skyline.Util;
+using pwiz.Skyline.Model.Util;
+using pwiz.Skyline.UtilUI;
 
 namespace pwiz.SkylineTestFunctional
 {
@@ -137,6 +139,17 @@ namespace pwiz.SkylineTestFunctional
             var supportedVersions = new List<string> { savedFileVersion };
             supportedVersions.AddRange(SkylineVersion.SupportedForSharing().Select(v => v.ToString()));
             CheckPublishSuccess(WRITE_TARGETED, false, supportedVersions, testPanoramaClient);
+
+            // A server that does not report an audit log version supports the format of Skyline 26.1
+            RunUI(() => SkylineWindow.OpenFile(TestFilesDir.GetTestPath("no_chromatograms.sky")));
+            WaitForDocumentLoaded();
+            var currentAuditLogVersion = testPanoramaClient.ServerAuditLogVersion;
+            testPanoramaClient.ServerAuditLogVersion = null;
+            var releasedAuditLogVersions = new List<string> { savedFileVersion };
+            releasedAuditLogVersions.AddRange(SkylineVersion.SupportedForSharing()
+                .Where(v => v.AuditLogFormatVersion.CompareTo(AuditLogFormatVersion.V26_1) <= 0).Select(v => v.ToString()));
+            CheckPublishSuccess(WRITE_TARGETED, false, releasedAuditLogVersions, testPanoramaClient);
+            testPanoramaClient.ServerAuditLogVersion = currentAuditLogVersion;
             
             RunUI(() => SkylineWindow.OpenFile(TestFilesDir.GetTestPath("skyd9.sky")));
             WaitForDocumentLoaded();
@@ -526,6 +539,8 @@ namespace pwiz.SkylineTestFunctional
             {
             }
 
+            public string ServerAuditLogVersion { get; set; } = AuditLogFormatVersion.CURRENT.ToString();
+
             public string ServerSkydVersion
             {
                 private get { return _serverSkydVersion; }
@@ -551,6 +566,8 @@ namespace pwiz.SkylineTestFunctional
             {
                 var obj = new JObject();
                 obj["SKYD_version"] = ServerSkydVersion;
+                if (ServerAuditLogVersion != null)
+                    obj["audit_log_version"] = ServerAuditLogVersion;
                 return obj;
             }
 

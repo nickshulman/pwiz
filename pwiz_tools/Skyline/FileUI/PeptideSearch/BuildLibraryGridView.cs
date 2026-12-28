@@ -34,7 +34,7 @@ using pwiz.CommonMsData;
 using pwiz.Skyline.Alerts;
 using pwiz.Skyline.Controls;
 using pwiz.Skyline.Model.Lib;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.Model.Util.Extensions;
 
 namespace pwiz.Skyline.FileUI.PeptideSearch
 {
@@ -652,9 +652,8 @@ namespace pwiz.Skyline.FileUI.PeptideSearch
             [Track]
             public string FileName => Path.GetFileName(FilePath);
             public ScoreType ScoreType { get; set; }
-            [Track(logValueProperty: nameof(ScoreTypeNameLogText))]
-            public string ScoreTypeName => ScoreType?.ToString();
-            public string ScoreTypeNameLogText => AuditLogTokens.FromLocalizedText(BiblioSpec.Properties.Resources.ResourceManager, ScoreTypeName);
+            [Track]
+            public ILocalizableText ScoreTypeName => AuditLogTextUtil.FromLocalizedText(ScoreType?.ToString(), BiblioSpec.Properties.Resources.ResourceManager);
             public bool CanSetScore => ScoreType != null && ScoreType.CanSet;
             [Track]
             public double? ScoreThreshold { get; set; }

@@ -29,13 +29,14 @@ using pwiz.Skyline.Alerts;
 using pwiz.Skyline.FileUI;
 using pwiz.Skyline.FileUI.PeptideSearch;
 using pwiz.Skyline.Model.AuditLog;
+using pwiz.Skyline.Model.Databinding;
 using pwiz.Skyline.Model.DdaSearch;
 using pwiz.Skyline.Model.Lib;
 using pwiz.Skyline.Model.Tools;
+using pwiz.Skyline.Model.Util;
 using pwiz.Skyline.Properties;
 using pwiz.Skyline.SettingsUI;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.Model.Util.Extensions;
 using pwiz.SkylineTestUtil;
 
 namespace pwiz.SkylineTestFunctional
@@ -103,13 +104,13 @@ namespace pwiz.SkylineTestFunctional
                 Settings.Default.WarnOnPresetChange = savedWarnOnPresetChange;
                 var preset = Settings.Default.SearchSettingsPresets.FirstOrDefault(p => p.Name == PRESET_NAME);
                 if (preset != null)
-                    Settings.Default.SearchSettingsPresets.Remove(preset);
+                    Settings.Default.SearchSettingsPresets = Settings.Default.SearchSettingsPresets.ChangeRemove(preset);
             }
         }
 
         private void RunOspreySearches(string ospreyExe)
         {
-            VerifyLatestBuildOnTeamCity();
+            bool hasPackage = TryGetLatestBuildOnTeamCity(out var package);
             PrepareDocument(TestFilesDir.GetTestPath("OspreySearchTest.sky"));
 
             string fastaFilepath = TestFilesDir.GetTestPath("stellar-subset-proteins.fasta");
@@ -118,33 +119,9 @@ namespace pwiz.SkylineTestFunctional
             string docBlibPath = BiblioSpecLiteSpec.GetLibraryFileName(SkylineWindow.DocumentFilePath);
             string workDir = OspreyHelpers.GetWorkDirectory(SkylineWindow.DocumentFilePath);
 
-            // The install gate: with Osprey registered at a path that does not exist, leaving the search
-            // settings page, which chose Osprey, offers the download, and canceling it stays on the page. A developer
-            // build, as the tests run, offers the latest successful master build; a release the pinned
-            // one. On TeamCity that package is the one EnsureOsprey just installed in the Tools folder,
-            // which the gate would register again instead of offering, so it is moved aside for the check.
             var dlg = OpenWizardOnSearchSettingsPage(diaFilePaths, fastaFilepath);
-            const string bogusPath = @"C:\__osprey_not_installed__\Osprey.exe";
-            OspreyTestUtil.RegisterOsprey(bogusPath);
-            AssertEx.IsFalse(OspreyHelpers.UsesPinnedPackage);
-            var package = OspreyHelpers.GetPackageDownloadInfo();
-            string packageDir = Path.GetDirectoryName(package.ToolPath);
-            string asideDir = packageDir + @"-aside";
-            bool packageInstalled = Directory.Exists(packageDir);
-            if (packageInstalled)
-                Directory.Move(packageDir, asideDir);
-            try
-            {
-                var downloadPrompt = ShowDialog<MultiButtonMsgDlg>(() => dlg.ClickNextButton());
-                AssertEx.Contains(downloadPrompt.Message, OspreyHelpers.GetPackageVersion(package));
-                OkDialog(downloadPrompt, downloadPrompt.BtnCancelClick);
-                RunUI(() => AssertEx.AreEqual(PeptideSearchWizardDlg.Pages.dda_search_settings_page, dlg.CurrentPage));
-            }
-            finally
-            {
-                if (packageInstalled)
-                    Directory.Move(asideDir, packageDir);
-            }
+            if (hasPackage)
+                VerifyInstallGate(dlg, package);
             OspreyTestUtil.RegisterOsprey(ospreyExe);
 
             // The first run: the library is predicted from the FASTA, with entrapment peptides
@@ -363,8 +340,8 @@ namespace pwiz.SkylineTestFunctional
             string allInfo = TextUtil.LineSeparate(entry.AllInfo.Select(message => message.ToString()));
             AssertEx.Contains(allInfo, PropertyNames.ImportPeptideSearchSettings_OspreySearchSettings,
                 PropertyNames.OspreySearchSettings_RunFdr, PropertyNames.OspreySearchSettings_NonDefaultAdditionalSettings,
-                settings.Settings[ADDITIONAL_FLAG].AuditLogText);
-            string nceText = settings.Settings[ADDITIONAL_NCE].AuditLogText;
+                settings.Settings[ADDITIONAL_FLAG].AuditLogText.GetText(SkylineDataSchema.GetLocalizedSchemaLocalizer()));
+            string nceText = settings.Settings[ADDITIONAL_NCE].AuditLogText.GetText(SkylineDataSchema.GetLocalizedSchemaLocalizer());
             if (predictsLibrary)
                 AssertEx.Contains(allInfo, nceText);
             else
@@ -645,13 +622,53 @@ namespace pwiz.SkylineTestFunctional
         }
 
         /// <summary>
+        /// The install gate: with Osprey registered at a path that does not exist, leaving the search
+        /// settings page, which chose Osprey, offers the download, and canceling it stays on the page. A developer
+        /// build, as the tests run, offers the latest successful master build; a release the pinned
+        /// one. On TeamCity that package is the one EnsureOsprey just installed in the Tools folder,
+        /// which the gate would register again instead of offering, so it is moved aside for the check.
+        /// </summary>
+        private static void VerifyInstallGate(RunPeptideSearchDlg dlg, FileDownloadInfo package)
+        {
+            const string bogusPath = @"C:\__osprey_not_installed__\Osprey.exe";
+            OspreyTestUtil.RegisterOsprey(bogusPath);
+            AssertEx.IsFalse(OspreyHelpers.UsesPinnedPackage);
+            string packageDir = Path.GetDirectoryName(package.ToolPath);
+            string asideDir = packageDir + @"-aside";
+            bool packageInstalled = Directory.Exists(packageDir);
+            if (packageInstalled)
+                Directory.Move(packageDir, asideDir);
+            try
+            {
+                var downloadPrompt = ShowDialog<MultiButtonMsgDlg>(() => dlg.ClickNextButton());
+                AssertEx.Contains(downloadPrompt.Message, OspreyHelpers.GetPackageVersion(package));
+                OkDialog(downloadPrompt, downloadPrompt.BtnCancelClick);
+                RunUI(() => AssertEx.AreEqual(PeptideSearchWizardDlg.Pages.dda_search_settings_page, dlg.CurrentPage));
+            }
+            finally
+            {
+                if (packageInstalled)
+                    Directory.Move(asideDir, packageDir);
+            }
+        }
+
+        /// <summary>
         /// The TeamCity resolution is checked on every run, whichever Osprey the test then uses: the
         /// latest successful build names a versioned win-x64 zip and its artifact URL answers a HEAD
-        /// request, without downloading the package.
+        /// request, without downloading the package. False when TeamCity does not answer, which leaves
+        /// the searches to test but not what Skyline offers to download.
         /// </summary>
-        private static void VerifyLatestBuildOnTeamCity()
+        private static bool TryGetLatestBuildOnTeamCity(out FileDownloadInfo downloadInfo)
         {
-            var downloadInfo = OspreyHelpers.GetLatestBuildDownloadInfo();
+            downloadInfo = default;
+            try
+            {
+                downloadInfo = OspreyHelpers.GetLatestBuildDownloadInfo();
+            }
+            catch (NetworkRequestException x) when (OspreyPackageTestUtil.IsServerUnavailable(x))
+            {
+                return false;
+            }
             AssertEx.IsTrue(downloadInfo.Filename.StartsWith(@"Osprey-") && downloadInfo.Filename.EndsWith(@"-win-x64"),
                 @"unexpected Osprey package name " + downloadInfo.Filename);
             // The version the prompt names is the folder name's middle: the pinned package's is the pinned version
@@ -661,6 +678,7 @@ namespace pwiz.SkylineTestFunctional
                 downloadInfo.ToolPath);
             using var client = new HttpClientWithProgress();
             AssertEx.IsTrue(client.Head(downloadInfo.DownloadUrl), @"no artifact at " + downloadInfo.DownloadUrl);
+            return true;
         }
     }
 }

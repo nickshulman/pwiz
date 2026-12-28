@@ -61,21 +61,17 @@ using pwiz.Skyline.Model.Optimization;
 using pwiz.Skyline.Model.Proteome;
 using pwiz.Skyline.Model.Results;
 using pwiz.Skyline.Model.Serialization;
+using pwiz.Skyline.Model.Util;
 using pwiz.Skyline.Properties;
 using pwiz.Skyline.ToolsUI;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.UtilUI;
+using pwiz.Skyline.Model.Util.Extensions;
 using DatabaseOpeningException = pwiz.Skyline.Model.Irt.DatabaseOpeningException;
 
 namespace pwiz.Skyline
 {
     public partial class SkylineWindow
     {
-        public static string GetViewFile(string fileName)
-        {
-            return fileName + EXT_VIEW;
-        }
-
         private void fileMenu_DropDownOpening(object sender, EventArgs e)
         {
             ToolStripMenuItem menu = fileToolStripMenuItem;
@@ -159,12 +155,16 @@ namespace pwiz.Skyline
 
         public void NewDocument(bool forced)
         {
+            // Create a new document with the user's default settings.
+            NewDocument(forced, SrmSettingsList.GetNewDocumentSettings(Settings.Default.SrmSettingsList[0]));
+        }
+
+        public void NewDocument(bool forced, SrmSettings settings)
+        {
             if (!forced && !CheckSaveDocument())
                 return;
 
-            // Create a new document with the default settings.
-            var savedSettings = Settings.Default.SrmSettingsList[0];
-            var document = new SrmDocument(SrmSettingsList.GetNewDocumentSettings(savedSettings));
+            var document = new SrmDocument(settings);
             document = ConnectDocument(this, document, null) ??
                        new SrmDocument(SrmSettingsList.GetDefault());
 
@@ -950,7 +950,7 @@ namespace pwiz.Skyline
                 if (newServer == null)
                     return;
 
-                servers.Add(newServer);
+                Settings.Default.ServerList = servers = servers.ChangeAdd(newServer);
             }
 
             var panoramaServers = servers.Cast<PanoramaServer>().ToList();
@@ -1040,7 +1040,7 @@ namespace pwiz.Skyline
             }
             catch (Exception e)
             {
-                ExceptionUtil.DisplayOrReportException(this, e);
+                ExceptionUtilUI.DisplayOrReportException(this, e);
             }
         }
 
@@ -1289,7 +1289,7 @@ namespace pwiz.Skyline
 
             try
             {
-                SaveLayout(GetViewFile(fileName));
+                SaveLayout(Model.Files.SkylineViewFile.GetViewFile(fileName));
 
                 if (includingCacheFile)
                 {
@@ -1310,7 +1310,7 @@ namespace pwiz.Skyline
             catch (Exception x)
             {
                 if (ExceptionUtil.IsProgrammingDefect(x))
-                    Program.ReportException(x);
+                    ProgramContext.ReportException(x);
             }
 
             // CONSIDER: it might be possible to remove the DocumentSaved event by moving DocumentFilePath into SrmSettings.
@@ -1487,10 +1487,9 @@ namespace pwiz.Skyline
             }
         }
 
-        public const string EXT_VIEW = ".view";
         public static string FILTER_VIEW
         {
-            get { return TextUtil.FileDialogFilter(SkylineResources.SkylineWindow_FILTER_SKY_VIEW_Window_Layout_Files, EXT_VIEW); }
+            get { return TextUtil.FileDialogFilter(SkylineResources.SkylineWindow_FILTER_SKY_VIEW_Window_Layout_Files, Model.Files.SkylineViewFile.EXT_VIEW); }
         }
 
         /// <summary>
@@ -1520,9 +1519,9 @@ namespace pwiz.Skyline
                 dlg.Title = SkylineResources.SkylineWindow_ShowExportLayoutDlg_Export_Window_Layout;
                 dlg.Filter = FILTER_VIEW;
                 dlg.InitialDirectory = GetLayoutDirectory();
-                dlg.DefaultExt = EXT_VIEW;
+                dlg.DefaultExt = Model.Files.SkylineViewFile.EXT_VIEW;
                 if (!string.IsNullOrEmpty(DocumentFilePath))
-                    dlg.FileName = Path.GetFileName(GetViewFile(DocumentFilePath));
+                    dlg.FileName = Path.GetFileName(Model.Files.SkylineViewFile.GetViewFile(DocumentFilePath));
                 if (dlg.ShowDialog(this) != DialogResult.OK)
                     return;
                 ExportLayout(dlg.FileName);
@@ -1714,12 +1713,12 @@ namespace pwiz.Skyline
                     {
                         var tempDocumentPath = Path.Combine(sharing.EnsureTempDir().DirPath,
                             sharing.GetDocumentFileName());
-                        sharing.ViewFilePath = GetViewFile(tempDocumentPath);
+                        sharing.ViewFilePath = Model.Files.SkylineViewFile.GetViewFile(tempDocumentPath);
                         SaveLayout(sharing.ViewFilePath);
                     }
                     else if (DocumentFilePath != null)
                     {
-                        string viewFilePath = GetViewFile(DocumentFilePath);
+                        string viewFilePath = Model.Files.SkylineViewFile.GetViewFile(DocumentFilePath);
                         if (File.Exists(viewFilePath))
                         {
                             sharing.ViewFilePath = viewFilePath;
@@ -2451,7 +2450,7 @@ namespace pwiz.Skyline
                 }
             }
             hasHeaders = importer.RowReader.Indices.Headers != null;
-            string gridValues = null;
+            ILocalizableText gridValues = null;
             // Allow the user to confirm/assign column types
             using (var columnDlg = new ImportTransitionListColumnSelectDlg(importer, docCurrent, inputs, insertPath, assayLibrary))
             {
@@ -2482,7 +2481,7 @@ namespace pwiz.Skyline
                     }
                     // Show the input lines as the user sees them, but with numbers in the format of whoever reads the log
                     lines.AddRange(rowReader.Lines.Where(l => !string.IsNullOrEmpty(l)));
-                    gridValues = AuditLogTokens.DelimitedText(lines, rowReader.Separator, columnDlg.Importer.FormatProvider);
+                    gridValues = AuditLogTextUtil.DelimitedText(lines, rowReader.Separator, columnDlg.Importer.FormatProvider);
                 }
             }
 
@@ -2589,9 +2588,9 @@ namespace pwiz.Skyline
                 var columnsUsed = (colSelections == null || colSelections.Count == 0)
                     ? null
                     : AuditLogFormat.Format(SkylineResources.ResourceManager, nameof(SkylineResources.SkylineWindow_ImportMassList_Columns_identified_as__0_),
-                        AuditLogFormat.List(colSelections.Select(s => $@"'{ImportTransitionListColumnSelectDlg.GetColumnTypeLogText(s)}'")));
+                        new LocalizableList(colSelections.Select(s => ConcatenatedText.Concat(@"'", ImportTransitionListColumnSelectDlg.GetColumnTypeLogText(s), @"'"))));
 
-                var extraInfo = new List<string>
+                var extraInfo = new List<ILocalizableText>
                 {
                     AuditLogFormat.Format(SkylineResources.ResourceManager, nameof(SkylineResources.SkylineWindow_ImportMassList__0__transitions_added),
                         docPair.NewDoc.MoleculeTransitionCount - docPair.OldDoc.MoleculeTransitionCount)
@@ -2614,23 +2613,23 @@ namespace pwiz.Skyline
                 {
                     msgType = assayLibrary ? MessageType.imported_assay_library : MessageType.imported_transition_list;
                     args = Array.Empty<object>();
-                    extraInfo.Add(gridValues ?? inputs.InputText);
+                    extraInfo.Add(gridValues ?? new ConstantText(inputs.InputText));
                 }
 
                 return AuditLogEntry.CreateSingleMessageEntry(new MessageInfo(msgType, docPair.NewDocumentType, args), 
-                    TextUtil.LineSeparate(extraInfo.Where(s => !string.IsNullOrEmpty(s)))).Merge(docPair, entryCreators);
+                    AuditLogTextUtil.LineSeparate(extraInfo.Where(s => !ConstantText.IsNullOrEmpty(s)))).Merge(docPair, entryCreators);
             });
 
             if (selectPath != null)
                 SequenceTree.SelectedPath = selectPath;
             if (retentionTimeRegressionStore != null)
             {
-                Settings.Default.RetentionTimeList.Add(retentionTimeRegressionStore);
-                Settings.Default.RTScoreCalculatorList.Add(retentionTimeRegressionStore.Calculator);
+                Settings.Default.RetentionTimeList = Settings.Default.RetentionTimeList.ChangeAdd(retentionTimeRegressionStore);
+                Settings.Default.RTScoreCalculatorList = Settings.Default.RTScoreCalculatorList.ChangeAdd(retentionTimeRegressionStore.Calculator);
             }
             if (docLibrarySpec != null)
             {
-                Settings.Default.SpectralLibraryList.Insert(0, docLibrarySpec);
+                Settings.Default.SpectralLibraryList = Settings.Default.SpectralLibraryList.ChangeInsert(0, docLibrarySpec);
             }
         }
 
@@ -2638,11 +2637,11 @@ namespace pwiz.Skyline
         /// Audit log text for pasted delimited text, with the separator and number format
         /// detected the same way the import reads it.
         /// </summary>
-        private static string GetDelimitedLogText(string text)
+        private static ILocalizableText GetDelimitedLogText(string text)
         {
             var lines = MassListInputs.ReadLinesFromText(text);
             var inputs = new MassListInputs(lines);
-            return AuditLogTokens.DelimitedText(lines, inputs.Separator, inputs.FormatProvider);
+            return AuditLogTextUtil.DelimitedText(lines, inputs.Separator, inputs.FormatProvider);
         }
 
         public string AssayLibraryFileName
@@ -2698,7 +2697,7 @@ namespace pwiz.Skyline
                 if (calcIrt == null)
                 {
                     // If there is no iRT calculator, ask the user to create one
-                    using (var dlg = new CreateIrtCalculatorDlg(doc, DocumentFilePath, Settings.Default.RTScoreCalculatorList, peptideGroups))
+                    using (var dlg = new CreateIrtCalculatorDlg(doc, DocumentFilePath, Settings.Default.RTScoreCalculatorList.ToArray(), peptideGroups))
                     {
                         if (dlg.ShowDialog(this) != DialogResult.OK)
                             return false;
@@ -3004,8 +3003,6 @@ namespace pwiz.Skyline
                                                 resultsAction,
                                                 mergePeptides,
                                                 FindSpectralLibrary,
-                                                Settings.Default.StaticModList,
-                                                Settings.Default.HeavyModList,
                                                 to,
                                                 out firstAddedForFile,
                                                 out nextAdd,
@@ -3921,7 +3918,7 @@ namespace pwiz.Skyline
             }
             catch (Exception e)
             {
-                ExceptionUtil.DisplayOrReportException(this, e);
+                ExceptionUtilUI.DisplayOrReportException(this, e);
             }
         }
 
@@ -3996,7 +3993,7 @@ namespace pwiz.Skyline
                 if (newServer == null)
                     return;
 
-                servers.Add(newServer);
+                Settings.Default.ServerList = servers = servers.ChangeAdd(newServer);
             }
             if (!servers.Any(server => server.HasUserAccount())) // None of the servers have a user account
             {
@@ -4028,7 +4025,7 @@ namespace pwiz.Skyline
                             alertDlg.ShowAndDispose(this);
                             return;
                         }
-                        servers[0] = editedServer; // Replace with edited server
+                        Settings.Default.ServerList = servers = servers.ChangeItemAt(0, editedServer); // Replace with edited server
                     }
                     else
                     {
@@ -4049,7 +4046,7 @@ namespace pwiz.Skyline
                         alertDlg.ShowAndDispose(this);
                         return;
                     }
-                    servers.Add(newServer);
+                    Settings.Default.ServerList = servers = servers.ChangeAdd(newServer);
                 }
             }
 
@@ -4065,7 +4062,7 @@ namespace pwiz.Skyline
                 }
                 catch (Exception e)
                 {
-                    ExceptionUtil.DisplayOrReportException(this, e);
+                    ExceptionUtilUI.DisplayOrReportException(this, e);
                     return;
                 }
             }

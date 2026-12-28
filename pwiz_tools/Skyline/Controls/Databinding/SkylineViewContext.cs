@@ -47,9 +47,10 @@ using pwiz.Skyline.Model.DocSettings.AbsoluteQuantification;
 using pwiz.Skyline.Model.GroupComparison;
 using pwiz.Skyline.Model.Hibernate;
 using pwiz.Skyline.Model.Lists;
+using pwiz.Skyline.Model.Util;
 using pwiz.Skyline.Properties;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.UtilUI;
+using pwiz.Skyline.Model.Util.Extensions;
 
 namespace pwiz.Skyline.Controls.Databinding
 {
@@ -58,7 +59,7 @@ namespace pwiz.Skyline.Controls.Databinding
         private ViewChangeListener _viewChangeListener;
         public SkylineViewContext(SkylineDataSchema dataSchema, IEnumerable<RowSourceInfo> rowSources) : base(dataSchema, rowSources)
         {
-            ApplicationIcon = Resources.Skyline;
+            ApplicationIcon = ImageResources.Skyline;
         }
 
         public SkylineViewContext(ColumnDescriptor parentColumn, IRowSource rowSource)
@@ -66,7 +67,7 @@ namespace pwiz.Skyline.Controls.Databinding
                 parentColumn.DataSchema,
                 new[] {new RowSourceInfo(rowSource, GetDefaultViewInfo(parentColumn))})
         {
-            ApplicationIcon = Resources.Skyline;
+            ApplicationIcon = ImageResources.Skyline;
         }
 
         public override IEnumerable<ViewGroup> ViewGroups
@@ -175,7 +176,7 @@ namespace pwiz.Skyline.Controls.Databinding
                     return new ViewSpecList(newDocViews, newLayouts);
                 });
 
-                var skylineWindow = SkylineDataSchema.SkylineWindow;
+                var skylineWindow = SkylineDataSchema.GetSkylineWindow();
                 if (skylineWindow != null)
                 {
                     skylineWindow.ModifyDocument(DatabindingResources.SkylineViewContext_SaveViewSpecList_Change_Document_Reports, doc =>
@@ -196,7 +197,7 @@ namespace pwiz.Skyline.Controls.Databinding
 
         protected void ChangeDocumentViewSpecList(Func<ViewSpecList, ViewSpecList> changeViewSpecFunc)
         {
-            var skylineWindow = SkylineDataSchema.SkylineWindow;
+            var skylineWindow = SkylineDataSchema.GetSkylineWindow();
             if (skylineWindow != null)
             {
                 skylineWindow.ModifyDocument(DatabindingResources.SkylineViewContext_ChangeDocumentViewSpec_Change_Document_Reports, doc =>
@@ -443,10 +444,37 @@ namespace pwiz.Skyline.Controls.Databinding
         }
 
         /// <summary>
-        /// Audit log text for a view name, which names a built-in view of the Document Grid
-        /// independent of language.
+        /// Audit log text for the name of the view a grid shows, or null if it shows none.
         /// </summary>
-        public static string GetViewNameLogText(string viewName)
+        public static ILocalizableText GetViewNameLogText(BindingListSource bindingListSource)
+        {
+            var viewInfo = bindingListSource?.ViewInfo;
+            if (viewInfo == null)
+                return null;
+            return bindingListSource.ViewContext is SkylineViewContext viewContext
+                ? viewContext.GetViewNameLogText(viewInfo)
+                : new ConstantText(viewInfo.Name);
+        }
+
+        /// <summary>
+        /// Audit log text for the name of a view, independent of language for a view whose name
+        /// Skyline gave it in the current language: a built-in view, or a report Skyline added to
+        /// the main reports. Any other name is logged as it is.
+        /// </summary>
+        public virtual ILocalizableText GetViewNameLogText(ViewInfo viewInfo)
+        {
+            var viewGroupId = viewInfo.ViewGroup.Id;
+            if (Equals(viewGroupId, ViewGroup.BUILT_IN.Id))
+                return GetBuiltInViewNameLogText(viewInfo.Name);
+            if (Equals(viewGroupId, PersistedViews.MainGroup.Id) &&
+                PersistedViews.GetLocalizedReportNames().Values.Any(viewName => Equals(viewName, viewGroupId.ViewName(viewInfo.Name))))
+            {
+                return AuditLogTextUtil.FromLocalizedText(viewInfo.Name, Resources.ResourceManager, ModelResources.ResourceManager);
+            }
+            return new ConstantText(viewInfo.Name);
+        }
+
+        private static ILocalizableText GetBuiltInViewNameLogText(string viewName)
         {
             var builtInNames = new[]
             {
@@ -463,7 +491,7 @@ namespace pwiz.Skyline.Controls.Databinding
                 if (Equals(viewName, builtInName.Key.GetString(builtInName.Value)))
                     return AuditLogFormat.Format(builtInName.Key, builtInName.Value);
             }
-            return viewName;
+            return new ConstantText(viewName);
         }
 
         private static RowSourceInfo MakeRowSource<T>(SkylineDataSchema dataSchema, string name, Func<IRowSource> rowProvider) where T : SkylineObject
@@ -517,15 +545,15 @@ namespace pwiz.Skyline.Controls.Databinding
         {
             return new []
             {
-                Resources.Folder,
-                Resources.Protein,
-                Resources.Peptide,
-                Resources.TransitionGroup,
-                Resources.Fragment,
-                Resources.Replicate,
-                Resources.MoleculeList,
-                Resources.Molecule,
-                Resources.AuditLog,
+                ImageResources.Folder,
+                ImageResources.Protein,
+                ImageResources.Peptide,
+                ImageResources.TransitionGroup,
+                ImageResources.Fragment,
+                ImageResources.Replicate,
+                ImageResources.MoleculeList,
+                ImageResources.Molecule,
+                ImageResources.AuditLog,
             };
         }
 
@@ -638,20 +666,20 @@ namespace pwiz.Skyline.Controls.Databinding
 
         protected void DeleteSkylineDocNodes(BoundDataGridView dataGridView, IEnumerable<SkylineDocNode> docNodes)
         {
-            DeleteNodesAction.DeleteSkylineDocNodes(SkylineDataSchema.SkylineWindow, dataGridView, docNodes);
+            DeleteNodesAction.DeleteSkylineDocNodes(SkylineDataSchema.GetSkylineWindow(), dataGridView, docNodes);
         }
 
         public override IEnumerable<IUiModeInfo> AvailableUiModes
         {
             get
             {
-                var skylineWindow = SkylineDataSchema.SkylineWindow;
+                var skylineWindow = SkylineDataSchema.GetSkylineWindow();
                 if (skylineWindow == null)
                 {
-                    return UiModes.AllModes;
+                    return UiModeChoices.AllModes;
                 }
 
-                return UiModes.AvailableModes(SkylineDataSchema.SkylineWindow.ModeUI);
+                return UiModeChoices.AvailableModes(SkylineDataSchema.GetSkylineWindow().ModeUI);
             }
         }
 

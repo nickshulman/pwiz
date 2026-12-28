@@ -30,9 +30,9 @@ using pwiz.Skyline.Model.Databinding.Entities;
 using pwiz.Skyline.Model.DocSettings;
 using pwiz.Skyline.Model.Lib;
 using pwiz.Skyline.Model.Results.Spectra;
+using pwiz.Skyline.Model.Util;
 using pwiz.Skyline.Properties;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.Model.Util.Extensions;
 using Transition = pwiz.Skyline.Model.Transition;
 
 namespace pwiz.Skyline.Controls.SeqNode
@@ -593,7 +593,7 @@ namespace pwiz.Skyline.Controls.SeqNode
                     string column = ColumnCaptions.ResourceManager.GetString(filterSpec.ColumnId.Name) ??
                                     filterSpec.ColumnId.Name;
                     var operand = SpectrumClassFilter.GetOperandDisplayText(dataSchema, filterSpec);
-                    var line = TextUtil.SpaceSeparate(column, filterSpec.Operation.DisplayName, operand ?? string.Empty).Trim();
+                    var line = TextUtil.SpaceSeparate(column, filterSpec.Operation.DisplayName.ToString(), operand ?? string.Empty).Trim();
                     if (iSpec == 0 && !string.IsNullOrEmpty(filterPage.Caption))
                     {
                         line = TextUtil.ColonSeparate(filterPage.Caption, line);

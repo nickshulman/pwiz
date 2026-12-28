@@ -1,0 +1,779 @@
+/*
+ * Original author: Tobias Rohde <tobiasr .at. uw.edu>,
+ *                  MacCoss Lab, Department of Genome Sciences, UW
+ *
+ * Copyright 2018 University of Washington - Seattle, WA
+ * 
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Linq;
+using System.Text;
+using System.Xml;
+using System.Xml.Schema;
+using System.Xml.Serialization;
+using pwiz.Common.Collections;
+using pwiz.Common.DataBinding;
+using pwiz.Common.SystemUtil;
+using pwiz.Skyline.Model.Util;
+
+namespace pwiz.Skyline.Model.AuditLog
+{
+    /// <summary>
+    /// The types of messages that released versions of Skyline up to 26.1 know, whose text is the
+    /// string with the same name in AuditLogMessages.resx. They are in the order of the versions
+    /// that they were added in, which <see cref="AuditLogFormatVersion"/> depends on.
+    /// <para>Do not add to these. A new message is only a string in AuditLogMessages.resx, and is
+    /// given by its name, as in nameof(AuditLogMessages.ran_command_line).</para>
+    /// </summary>
+    public enum MessageType
+    {
+        // 4.2
+        none,
+
+        test_only,
+
+        added_to,
+        changed,
+        changed_from_to,
+        changed_to,
+        contains,
+        empty_single_arg,
+        is_,
+        log_cleared,
+        log_disabled,
+        log_enabled,
+        log_unlogged_changes,
+        removed_all,
+        removed_from,
+
+        accept_peptides,
+        accepted_peptide,
+        accepted_protein,
+        accepted_proteins,
+        added_all_peptides_from_library,
+        added_irt_standard_peptides,
+        added_new_peptide_group,
+        added_new_peptide_group_from_background_proteome,
+        added_peptide_decoy,
+        added_peptide_decoys,
+        added_peptide_from_library,
+        added_peptides_to_peptide_group,
+        added_peptides_to_peptide_group_from_background_proteome,
+        added_small_molecule,
+        added_small_molecule_precursor,
+        added_small_molecule_transition,
+        added_spectral_library,
+        applied_peak_all,
+        applied_peak_subsequent,
+        canceled_import,
+        changed_peak_bounds,
+        changed_peak_bounds_of,
+        changed_peak_end,
+        changed_peak_end_all,
+        changed_peak_start,
+        changed_peak_start_all,
+        cleared_cell_in_document_grid,
+        cleared_document_grid,
+        cleared_document_grid_single,
+        deleted_target,
+        deleted_targets,
+        drag_and_dropped_node,
+        drag_and_dropped_nodes,
+        edited_note,
+        excluded_peptides,
+        fill_down_document_grid,
+        fill_down_document_grid_single,
+        imported_annotations,
+        imported_assay_library,
+        imported_assay_library_from_file,
+        imported_doc,
+        imported_docs,
+        imported_fasta,
+        imported_fasta_paste,
+        imported_peptide_list,
+        imported_peak_boundaries,
+        imported_peptide_search,
+        imported_result,
+        imported_results,
+        imported_spectral_library_intensities,
+        imported_transition_list,
+        imported_transition_list_from_file,
+        inserted_data,
+        inserted_peptide,
+        inserted_peptides,
+        inserted_protein,
+        inserted_proteins,
+        inserted_proteins_fasta,
+        inserted_transition,
+        inserted_transitions,
+        kept_empty_protein,
+        kept_empty_proteins,
+        log_cleared_single,
+        log_error,
+        log_error_old_msg,
+        log_unlogged_change,
+        managed_results,
+        matched_modifications_of_library,
+        modified,
+        pasted_document_grid,
+        pasted_document_grid_single,
+        pasted_single_small_molecule_transition,
+        pasted_small_molecule_transition_list,
+        pasted_targets,
+        picked_child,
+        picked_children,
+        picked_peak,
+        refined_targets,
+        reintegrated_peaks,
+        removed_all_libraries,
+        removed_all_peaks_from,
+        removed_all_replicates,
+        removed_below_cutoffs,
+        removed_duplicate_peptide,
+        removed_duplicate_peptides,
+        removed_empty_peptide,
+        removed_empty_peptides,
+        removed_empty_protein,
+        removed_empty_proteins,
+        removed_library_run,
+        removed_missing_results,
+        removed_peak_from,
+        removed_peptide_above_cutoff,
+        removed_peptides_above_cutoff,
+        removed_repeated_peptide,
+        removed_repeated_peptides,
+        removed_replicate,
+        removed_rt_outlier,
+        removed_rt_outliers,
+        removed_single_below_cutoffs,
+        removed_unrecognized_charge_state,
+        removed_unrecognized_file,
+        removed_unrecognized_peptide,
+        renamed_node,
+        renamed_proteins,
+        renamed_single_protein,
+        set_excluded_standard,
+        set_included_standard,
+        set_standard_type,
+        set_standard_type_peptides,
+        set_to_in_document_grid,
+        sort_protein_accession,
+        sort_protein_gene,
+        sort_protein_name,
+        sort_protein_preferred_name,
+        upgraded_background_proteome,
+        excluded_peptide,
+        renamed_replicate,
+        undocumented_change,
+        modified_outside_of_skyline,
+        start_log_existing_doc,
+
+        // 19.1
+        removed_peaks,
+
+        // 20.1
+        changed_quantitative,
+
+        // 20.2
+        edited_ion_mobility_library,
+
+        // 21.1
+        permuted_isotope_label_simple,
+        permuted_isotope_label_complete,
+
+        // 22.2
+        // associated_peptides_with_proteins is in earlier versions too, but there its text has a number of proteins
+        associated_peptides_with_proteins,
+        associated_peptides_with_protein_groups,
+
+        // 23.1
+        added_spectrum_filter,
+
+        // 26.1
+        imputed_boundaries,
+        removed_library,
+        files_tree_node_renamed,
+        files_tree_node_drag_and_drop,
+        files_tree_nodes_drag_and_drop,
+        files_tree_replicates_remove_one,
+        files_tree_replicates_remove_several,
+        files_tree_replicates_remove_all,
+        files_tree_libraries_remove_one,
+        files_tree_libraries_remove_several,
+        files_tree_libraries_remove_all,
+        files_tree_background_proteome_update,
+        files_tree_rt_calculator_update,
+        files_tree_optimization_library_update,
+        files_tree_ion_mobility_library_update,
+        files_tree_spectral_library_update
+    }
+
+    /// <summary>
+    /// Container for type and parameters of message. The names
+    /// are used as format arguments for the string corresponding the the message type
+    /// </summary>
+    public class MessageInfo : Immutable
+    {
+        public MessageInfo(MessageType type, SrmDocument.DOCUMENT_TYPE docType, params object[] names)
+            : this(type.ToString(), docType, names)
+        {
+        }
+
+        /// <summary>
+        /// A message whose text is the string with the given name in AuditLogMessages.resx.
+        /// </summary>
+        public MessageInfo(string typeName, SrmDocument.DOCUMENT_TYPE docType, params object[] names)
+        {
+            var type = Enum.TryParse(typeName, out MessageType parsedType) && parsedType.ToString() == typeName ? parsedType : MessageType.none;
+            Type = type;
+            TypeName = typeName;
+            DocumentType = ModeUIInvariantMessageTypes.Contains(type) ? SrmDocument.DOCUMENT_TYPE.none : docType; // Ignore doc type if message should never be given peptide->molecule treatment
+            Names = ImmutableList.ValueOf(names.Select(ToText));
+        }
+
+        private static ILocalizableText ToText(object name)
+        {
+            switch (name)
+            {
+                case PropertyName propertyName:
+                    return propertyName.ToLocalizableText();
+                case AuditLogPath path:
+                    return path.AuditLogText;
+                default:
+                    return AuditLogFormat.ToText(name);
+            }
+        }
+
+        public LogMessage ToMessage(LogLevel logLevel)
+        {
+            return new LogMessage(logLevel, this, false);
+        }
+
+
+        /// <summary>
+        /// The type of the message, or <see cref="MessageType.none"/> if its name is not one of the
+        /// types.
+        /// </summary>
+        public MessageType Type { get; private set; }
+        /// <summary>
+        /// The name of the text of the message in AuditLogMessages.resx.
+        /// </summary>
+        public string TypeName { get; private set; }
+        /// <summary>
+        /// Whether this version has text for the message, which it may not if the message was
+        /// written by another version.
+        /// </summary>
+        public bool IsKnownType
+        {
+            get { return AuditLogMessages.ResourceManager.GetString(TypeName, CultureInfo.InvariantCulture) != null; }
+        }
+        public SrmDocument.DOCUMENT_TYPE DocumentType { get; private set; } // Determines whether human readable form gets the "peptide"->"molecule" translation treatment - not part of hash
+        public IList<ILocalizableText> Names { get; private set; }
+
+        public XmlSchema GetSchema()
+        {
+            return null;
+        }
+
+        private enum EL
+        {
+            type,
+            name
+        }
+
+        // This is the set of messages that never want the "peptide"->"molecule" treatment even when the document isn't purely proteomic
+        public static HashSet<MessageType> ModeUIInvariantMessageTypes = new HashSet<MessageType>()
+        {
+        MessageType.accept_peptides,
+        MessageType.accepted_peptide,
+        MessageType.accepted_protein,
+        MessageType.accepted_proteins,
+        MessageType.added_new_peptide_group_from_background_proteome,
+        MessageType.added_peptide_decoy,
+        MessageType.added_peptide_decoys,
+        MessageType.added_peptides_to_peptide_group_from_background_proteome,
+        MessageType.associated_peptides_with_proteins,
+        MessageType.associated_peptides_with_protein_groups,
+        MessageType.imported_fasta,
+        MessageType.imported_fasta_paste,
+        MessageType.inserted_proteins_fasta,
+        MessageType.matched_modifications_of_library,
+        MessageType.sort_protein_accession,
+        MessageType.sort_protein_gene,
+        MessageType.sort_protein_name,
+        MessageType.sort_protein_preferred_name,
+        MessageType.upgraded_background_proteome,
+        };
+
+        public static MessageInfo ReadXml(XmlReader reader)
+        {
+            var typeName = reader.ReadElementString();
+            var names = new List<object>();
+            while (reader.IsStartElement(EL.name))
+                names.Add(AuditLogMessage.FromLogText(reader.ReadElementString()));
+
+            return new MessageInfo(typeName, SrmDocument.DOCUMENT_TYPE.none, names.ToArray()); // Caller needs to go back in and set document type along with level
+        }
+
+        /// <summary>
+        /// Writes a message as released versions up to 26.1 read it.
+        /// </summary>
+        /// <param name="writer">Writes the elements of the message</param>
+        /// <param name="type">The type of the message</param>
+        /// <param name="names">Text with tokens, such as "{0:Settings}" for a property name</param>
+        public static void WriteXml(XmlWriter writer, MessageType type, IEnumerable<string> names)
+        {
+            writer.WriteElementString(EL.type, type.ToString());
+            foreach (var name in names)
+                writer.WriteElementString(EL.name, name);
+        }
+
+        /// <summary>
+        /// The type and names of a message. A template that is not the text of a type is given
+        /// whole as the argument of <see cref="MessageType.empty_single_arg"/>.
+        /// </summary>
+        public static MessageInfo FromAuditLogMessage(AuditLogMessage message)
+        {
+            if (ReferenceEquals(message.Template.ResourceManager, AuditLogMessages.ResourceManager) && message.Template.ResourceName != null)
+            {
+                return new MessageInfo(message.Template.ResourceName, SrmDocument.DOCUMENT_TYPE.none, message.Arguments.Cast<object>().ToArray());
+            }
+            return new MessageInfo(MessageType.empty_single_arg, SrmDocument.DOCUMENT_TYPE.none, message);
+        }
+
+        public MessageInfo ChangeDocumentType(SrmDocument.DOCUMENT_TYPE documentType)
+        {
+            if (ModeUIInvariantMessageTypes.Contains(Type))
+                documentType = SrmDocument.DOCUMENT_TYPE.none;
+            return Equals(DocumentType, documentType) ? this : ChangeProp(ImClone(this), im => im.DocumentType = documentType);
+        }
+
+        protected bool Equals(MessageInfo other)
+        {
+            return Type == other.Type && TypeName == other.TypeName && DocumentType == other.DocumentType && Equals(Names, other.Names);
+        }
+
+        public override bool Equals(object obj)
+        {
+            if (ReferenceEquals(null, obj)) return false;
+            if (ReferenceEquals(this, obj)) return true;
+            if (obj.GetType() != GetType()) return false;
+            return Equals((MessageInfo) obj);
+        }
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                var hashCode = TypeName.GetHashCode();
+                hashCode = (hashCode * 397) ^ (int) DocumentType;
+                hashCode = (hashCode * 397) ^ (Names != null ? Names.GetHashCode() : 0);
+                return hashCode;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Log message that gets written to the skyline document and displayed
+    /// in the audit log form. (Corresponds to a single row)
+    /// </summary>
+    [XmlRoot(XML_ROOT)]
+    public class LogMessage : Immutable, IXmlSerializable
+    {
+        public const string XML_ROOT = "message";
+        public static readonly ILocalizableText MISSING = new ResourceText(AuditLogStrings.ResourceManager, nameof(AuditLogStrings.Missing));
+        public static readonly ILocalizableText EMPTY = new ResourceText(AuditLogStrings.ResourceManager, nameof(AuditLogStrings.Empty));
+        public static readonly ILocalizableText NONE = new ResourceText(AuditLogStrings.ResourceManager, nameof(AuditLogStrings.None));
+
+        private const int MIN_EXPR_LEN = 3; // i + : + x...
+        private const int EXTRA_SPACE = 2; // { + }
+
+        public LogMessage(LogLevel level, MessageInfo info, bool expanded)
+        {
+            Level = level;
+            MessageInfo = info;
+            Expanded = expanded;
+        }
+
+        public LogMessage(LogLevel level, MessageType type, SrmDocument.DOCUMENT_TYPE docType, bool expanded, params object[] names) :
+            this(level, new MessageInfo(type, docType, names), expanded)
+        {
+        }
+
+        public MessageInfo MessageInfo { get; protected set; }
+        public IList<ILocalizableText> Names { get { return MessageInfo.Names; } }
+        public MessageType Type { get { return MessageInfo.Type; } }
+        public SrmDocument.DOCUMENT_TYPE DocumentType { get { return MessageInfo.DocumentType; } }
+        public LogLevel Level { get; private set; }
+        public bool Expanded { get; private set; }
+
+        private string _enExpanded;
+        public string EnExpanded
+        {
+            get
+            {
+                return _enExpanded ?? (_enExpanded = ToString(CultureInfo.InvariantCulture));
+            }
+            protected set { _enExpanded = value; }
+        }
+
+        private string _messageText;
+        /// <summary>
+        /// The message as its English template with its arguments in place. A message that was read
+        /// keeps the text it was read from, which its hash was calculated from.
+        /// </summary>
+        public string MessageText
+        {
+            get
+            {
+                return _messageText ??= AuditLogMessageText.Format(GetOutermostMessage(ToAuditLogMessage()));
+            }
+        }
+
+        /// <summary>
+        /// A message that only shows another message is written as the other message.
+        /// </summary>
+        private static AuditLogMessage GetOutermostMessage(AuditLogMessage message)
+        {
+            return message.Unwrap() as AuditLogMessage ?? message;
+        }
+
+        public LogMessage ResetEnExpanded()
+        {
+            return ChangeProp(ImClone(this), im => im.EnExpanded = null);
+        }
+
+        public LogMessage ChangeLevel(LogLevel level)
+        {
+            return ChangeProp(ImClone(this), im => im.Level = level);
+        }
+
+        public LogMessage ChangeDocumentType(SrmDocument.DOCUMENT_TYPE documentType)
+        {
+            return Equals(documentType, DocumentType) ? this : ChangeProp(ImClone(this), im => im.MessageInfo = im.MessageInfo.ChangeDocumentType(documentType));
+        }
+
+        public static string Quote(string s)
+        {
+            if (s == null)
+                return null;
+
+            const string q = "\"";
+            return q + s + q;
+        }
+
+        public static ILocalizableText Quote(ILocalizableText text)
+        {
+            if (text == null || text is ConstantText constantText && constantText.Value == null)
+                return null;
+            return ConcatenatedText.Concat(@"""", text, @"""");
+        }
+
+        public virtual byte[] GetBytesForHash(Encoding encoding, AuditLogFormatVersion formatVersion)
+        {
+            return encoding.GetBytes(formatVersion.NormalizeLineEndings(formatVersion.HasMessageText ? MessageText : EnExpanded));
+        }
+
+        public string ToString(CultureInfo cultureUI)
+        {
+            return ToAuditLogMessage().GetText(new AuditLogLocalizer(cultureUI, Level, DocumentType));
+        }
+
+        /// <summary>
+        /// The message as an English template with an argument for each name.
+        /// </summary>
+        public AuditLogMessage ToAuditLogMessage()
+        {
+            // A type from a later version has no text here, but the English text written with it
+            if (!MessageInfo.IsKnownType && _enExpanded != null)
+                return new AuditLogMessage(AuditLogMessage.EscapeTemplateText(_enExpanded), Array.Empty<ILocalizableText>());
+
+            var arguments = Names.Select(AuditLogMessage.Normalize).ToArray();
+            if (!MessageInfo.IsKnownType)
+            {
+                // If the string could not be found, list the names in brackets and separated by commas
+                var template = @"[" + string.Join(@", ", arguments.Select((argument, i) => ArgumentType.FromArgument(argument).Placeholder(i))) + @"]";
+                return new AuditLogMessage(template, arguments);
+            }
+            return AuditLogMessage.FromResource(AuditLogMessages.ResourceManager, MessageInfo.TypeName, arguments);
+        }
+
+        public override string ToString()
+        {
+            return ToString(CultureInfo.CurrentUICulture);
+        }
+
+        public class ExpansionToken
+        {
+            public ExpansionToken(int startIndex, int length, int parseIndex, string parseInput)
+            {
+                StartIndex = startIndex;
+                Length = length;
+                ParseIndex = parseIndex;
+                ParseInput = parseInput;
+            }
+
+            public static IEnumerable<ExpansionToken> EnumerateTokens(string str)
+            {
+                if (string.IsNullOrEmpty(str))
+                    yield break;
+                
+                var expr = new StringBuilder();
+
+                var inExpr = false;
+                for (var i = 0; i < str.Length; ++i)
+                {
+                    switch (str[i])
+                    {
+                        case '{':
+                            inExpr = true;
+                            // There is no such thing as nested tokens. If there are other curly braces, we simply ignore
+                            // what came before this opening curly brace
+                            expr.Clear();
+                            break;
+                        case '}':
+                        {
+                            if (expr.Length >= MIN_EXPR_LEN)
+                            {
+                                var expression = expr.ToString();
+                                // TODO: replace with meaningful constants. Consider allowing n-digit parse indices
+                                if (expression[1] == ':' && int.TryParse(expression[0].ToString(), out var index))
+                                    yield return new ExpansionToken(i - expression.Length - 1, expression.Length + EXTRA_SPACE, index,
+                                        expression.Substring(2));
+                            }
+
+                            expr.Clear();
+                            inExpr = false;
+                            break;
+                        }
+                        default:
+                        {
+                            if (inExpr)
+                                expr.Append(str[i]);
+                            break;
+                        }
+                    }
+                }
+            }
+
+            public int StartIndex { get; private set; }
+            public int Length { get; private set; }
+            public int ParseIndex { get; private set; }
+            public string ParseInput { get; private set; }
+
+            public override string ToString() // For debugging convenience
+            {
+                return string.Format(@"si:{0} l:{1} pi:{2} in:{3}", StartIndex, Length, ParseIndex, ParseInput);
+            }
+        }
+
+        protected bool Equals(LogMessage other)
+        {
+            // The names of the same message may be made of different kinds of text once it has been read from a file
+            return MessageText == other.MessageText && DocumentType == other.DocumentType && Level == other.Level &&
+                   Expanded == other.Expanded;
+        }
+
+        public override bool Equals(object obj)
+        {
+            if (ReferenceEquals(null, obj)) return false;
+            if (ReferenceEquals(this, obj)) return true;
+            if (obj.GetType() != GetType()) return false;
+            return Equals((LogMessage) obj);
+        }
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                var hashCode = MessageText.GetHashCode();
+                hashCode = (hashCode * 397) ^ (int) DocumentType;
+                hashCode = (hashCode * 397) ^ (int) Level;
+                hashCode = (hashCode * 397) ^ Expanded.GetHashCode();
+                return hashCode;
+            }
+        }
+
+        #region Implementation of IXmlSerializable
+        protected LogMessage()
+        {
+        }
+
+        public XmlSchema GetSchema()
+        {
+            return null;
+        }
+
+        protected enum EL
+        {
+            text,
+            en_expanded
+        }
+
+        public static LogMessage Deserialize(XmlReader reader)
+        {
+            return reader.Deserialize(new LogMessage());
+        }
+
+        public void WriteXml(XmlWriter writer)
+        {
+            WriteXml(writer, AuditLogFormatVersion.CURRENT);
+        }
+
+        public void WriteXml(XmlWriter writer, AuditLogFormatVersion formatVersion)
+        {
+            if (formatVersion.HasMessageText)
+            {
+                writer.WriteElementString(EL.text, formatVersion.NormalizeLineEndings(MessageText));
+                WriteReason(writer, formatVersion);
+                return;
+            }
+
+            new ReleasedFormatConverter(formatVersion, Level, DocumentType).WriteMessage(writer, ToAuditLogMessage());
+            WriteReason(writer, formatVersion);
+
+            // Write text, even if it does not contain expansion tokens
+            writer.WriteElementString(EL.en_expanded, EnExpanded);
+        }
+
+        protected virtual void WriteReason(XmlWriter writer, AuditLogFormatVersion formatVersion)
+        {
+        }
+
+        /// <summary>
+        /// Reads the text of the message, or its type and names from an earlier version.
+        /// </summary>
+        protected void ReadMessageInfo(XmlReader reader)
+        {
+            if (reader.IsStartElement(EL.text))
+            {
+                _messageText = reader.ReadElementString();
+                MessageInfo = MessageInfo.FromAuditLogMessage(AuditLogMessageText.Parse(_messageText));
+            }
+            else
+            {
+                MessageInfo = MessageInfo.ReadXml(reader);
+            }
+        }
+
+        public virtual void ReadXml(XmlReader reader)
+        {
+            reader.ReadStartElement();
+
+            ReadMessageInfo(reader);
+
+            EnExpanded = reader.IsStartElement(EL.en_expanded)
+                ? reader.ReadElementString()
+                : null;
+
+            reader.ReadEndElement();
+        }
+        #endregion
+    }
+
+    public class DetailLogMessage : LogMessage
+    {
+        public static DetailLogMessage FromLogMessage(LogMessage logMessage)
+        {
+            return new DetailLogMessage(logMessage.Level, logMessage.MessageInfo, string.Empty, logMessage.Expanded);
+        }
+
+        public DetailLogMessage(LogLevel level, MessageInfo info, string reason, bool expanded) : base(level, info, expanded)
+        {
+            Reason = reason;
+        }
+
+        public DetailLogMessage(LogLevel level, MessageType type, SrmDocument.DOCUMENT_TYPE docType, string reason, bool expanded, params object[] names) : base(level, type, docType, expanded, names)
+        {
+            Reason = reason;
+        }
+
+        public string Reason { get; private set; }
+
+        public DetailLogMessage ChangeReason(string reason)
+        {
+            return ChangeProp(ImClone(this), im => im.Reason = reason);
+        }
+
+        public override byte[] GetBytesForHash(Encoding encoding, AuditLogFormatVersion formatVersion)
+        {
+            return base.GetBytesForHash(encoding, formatVersion).Concat(encoding.GetBytes(formatVersion.NormalizeLineEndings(Reason))).ToArray();
+        }
+
+        protected bool Equals(DetailLogMessage other)
+        {
+            return base.Equals(other) && Reason == other.Reason;
+        }
+
+        public override bool Equals(object obj)
+        {
+            if (ReferenceEquals(null, obj)) return false;
+            if (ReferenceEquals(this, obj)) return true;
+            if (obj.GetType() != GetType()) return false;
+            return Equals((DetailLogMessage)obj);
+        }
+
+        public override int GetHashCode()
+        {
+            unchecked
+            {
+                return (base.GetHashCode() * 397) ^ (Reason != null ? Reason.GetHashCode() : 0);
+            }
+        }
+
+        #region Implementation of IXmlSerializable
+
+        private enum EL2
+        {
+            reason
+        }
+
+        private DetailLogMessage()
+        {
+
+        }
+
+        public new static DetailLogMessage Deserialize(XmlReader reader)
+        {
+            return reader.Deserialize(new DetailLogMessage());
+        }
+
+        protected override void WriteReason(XmlWriter writer, AuditLogFormatVersion formatVersion)
+        {
+            if (!string.IsNullOrEmpty(Reason))
+                writer.WriteElementString(EL2.reason, formatVersion.NormalizeLineEndings(Reason));
+        }
+
+        public override void ReadXml(XmlReader reader)
+        {
+            reader.ReadStartElement();
+
+            ReadMessageInfo(reader);
+
+            Reason = reader.IsStartElement(EL2.reason)
+                ? reader.ReadElementString()
+                : string.Empty;
+
+            EnExpanded = reader.IsStartElement(EL.en_expanded)
+                ? reader.ReadElementString()
+                : null;
+
+            reader.ReadEndElement();
+        }
+        #endregion
+    }
+}

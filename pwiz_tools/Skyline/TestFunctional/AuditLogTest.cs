@@ -18,6 +18,7 @@
  */
 
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Globalization;
@@ -34,9 +35,10 @@ using pwiz.Skyline.Model.AuditLog;
 using pwiz.Skyline.Model.AuditLog.Databinding;
 using pwiz.Skyline.Model.DocSettings;
 using pwiz.Skyline.Model.DocSettings.Extensions;
+using pwiz.Skyline.Model.Results.Spectra;
+using pwiz.Skyline.Model.Util;
+using pwiz.Skyline.Model.Util.Extensions;
 using pwiz.Skyline.Properties;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
 using pwiz.SkylineTestUtil;
 using LogEntryMessages = pwiz.SkylineTestUtil.AuditLogUtil.LogEntryMessages;
 
@@ -89,7 +91,11 @@ namespace pwiz.SkylineTestFunctional
 
             var unlocalizedMessageTypes = GetUnlocalizedMessageTypes();
             if (unlocalizedMessageTypes.Any())
-                Assert.Fail("The following message types are unlocalized (not found in AuditLogStrings.ResourceManager):\n" + string.Join("\n", unlocalizedMessageTypes));
+                Assert.Fail("The following message types are unlocalized (not found in AuditLogMessages.ResourceManager):\n" + string.Join("\n", unlocalizedMessageTypes));
+
+            var unknownPlaceholderTypes = GetUnknownPlaceholderTypes();
+            if (unknownPlaceholderTypes.Any())
+                Assert.Fail("The following message types have placeholders of unknown types or out of order, or localized placeholders with types:\n" + string.Join("\n", unknownPlaceholderTypes));
 
             //var unlocalized = GetUnlocalizedProperties(RootProperty.Create(typeof(SrmSettings), "Settings"), PropertyPath.Root);
             var unlocalized = GetAllUnlocalizedProperties(typeof(AuditLogEntry))
@@ -101,7 +107,12 @@ namespace pwiz.SkylineTestFunctional
 
         private void VerifyStringLocalization(string expected, string unlocalized, SrmDocument.DOCUMENT_TYPE modeUI = SrmDocument.DOCUMENT_TYPE.none)
         {
-            Assert.AreEqual(expected, LogMessage.ParseLogString(unlocalized, LogLevel.all_info, modeUI));
+            VerifyStringLocalization(expected, AuditLogMessage.FromLogText(unlocalized), modeUI);
+        }
+
+        private void VerifyStringLocalization(string expected, ILocalizableText unlocalized, SrmDocument.DOCUMENT_TYPE modeUI = SrmDocument.DOCUMENT_TYPE.none)
+        {
+            Assert.AreEqual(expected, new AuditLogLocalizer(CultureInfo.CurrentUICulture, LogLevel.all_info, modeUI).GetText(unlocalized));
         }
 
         /// <summary>
@@ -112,7 +123,7 @@ namespace pwiz.SkylineTestFunctional
         {
             const double number = -1234.5;
             var numberText = number.ToString(CultureInfo.CurrentCulture);
-            VerifyStringLocalization(numberText, AuditLogFormat.Number(number));
+            VerifyStringLocalization(numberText, new NumberText(number));
 
             // Arguments may hold the characters that delimit tokens, and tokens of their own
             const string proteinName = @"sp|P02769|ALBU_{BOVIN}\x";
@@ -122,10 +133,13 @@ namespace pwiz.SkylineTestFunctional
 
             var separator = TextUtil.GetCsvSeparator(CultureInfo.CurrentCulture).ToString();
             VerifyStringLocalization(string.Join(separator, proteinName, numberText, string.Empty),
-                AuditLogFormat.List(new object[] { proteinName, number, string.Empty }));
+                new LocalizableList(new object[] { proteinName, number, string.Empty }.Select(AuditLogFormat.ToText)));
 
-            // A resource a later version may have added displays as its name
-            VerifyStringLocalization(@"NoSuchKey", @"{8:Skyline.Model.ModelResources:NoSuchKey}");
+            // A spectrum filter is stored as its invariant filter string and displays as the filter
+            // editor shows it
+            var filter = SpectrumClassFilter.ParseFilterString(@"MsLevel = 2 and CollisionEnergy = 20.5");
+            AssertEx.Contains(ArgumentType.GetInvariantText(filter.AuditLogText), @"20.5");
+            VerifyStringLocalization(filter.GetText(false), filter.AuditLogText);
         }
 
         /// <summary>
@@ -141,8 +155,9 @@ namespace pwiz.SkylineTestFunctional
             {
                 var isolationScheme = new IsolationScheme(schemeName);
                 var fullScan = new TransitionFullScan().ChangeAcquisitionMethod(FullScanAcquisitionMethod.DIA, isolationScheme);
-                AssertEx.Contains(Reflector<TransitionFullScan>.ToString(fullScan),
-                    LogMessage.Quote(isolationScheme.AuditLogText) + @": ");
+                var localizer = new AuditLogLocalizer(CultureInfo.CurrentUICulture, LogLevel.all_info, SrmDocument.DOCUMENT_TYPE.none);
+                AssertEx.Contains(localizer.GetText(Reflector<TransitionFullScan>.ToText(fullScan)),
+                    LogMessage.Quote(localizer.GetText(isolationScheme.AuditLogText)) + @": ");
             }
         }
 
@@ -151,8 +166,8 @@ namespace pwiz.SkylineTestFunctional
         /// </summary>
         private void VerifyResolutionNameWithoutMassAnalyzer()
         {
-            var text = LogMessage.ParseLogString(Reflector<TransitionFullScan>.ToString(new TransitionFullScan()),
-                LogLevel.all_info, SrmDocument.DOCUMENT_TYPE.none);
+            var text = new AuditLogLocalizer(CultureInfo.CurrentUICulture, LogLevel.all_info, SrmDocument.DOCUMENT_TYPE.none)
+                .GetText(Reflector<TransitionFullScan>.ToText(new TransitionFullScan()));
             AssertEx.Contains(text, PropertyNames.TransitionFullScan_Resolution + @" = ");
         }
 
@@ -305,13 +320,52 @@ namespace pwiz.SkylineTestFunctional
             return unlocalizedProperties;
         }
 
+        /// <summary>
+        /// Messages whose English template has a placeholder naming a type that is not an
+        /// argument type, e.g. "{0:integer}" instead of "{0:int}", or whose localized template
+        /// names an argument type, which only the English template gives. Also English templates
+        /// whose placeholders are not numbered in the order they appear, which the text of a
+        /// message in an audit log file depends on.
+        /// </summary>
+        private static List<string> GetUnknownPlaceholderTypes()
+        {
+            var result = new List<string>();
+            var localizedCultures = new[] { CultureInfo.GetCultureInfo(@"ja"), CultureInfo.GetCultureInfo(@"zh-Hans") };
+            var messages = AuditLogMessages.ResourceManager.GetResourceSet(CultureInfo.InvariantCulture, true, false);
+            Assert.IsNotNull(messages);
+            foreach (DictionaryEntry entry in messages)
+            {
+                var name = (string) entry.Key;
+                var template = (string) entry.Value;
+                var unknownTypes = MessageTemplate.GetPlaceholderTypeNames(template)
+                    .Where(typeName => !ArgumentType.IsKnownTypeName(typeName)).ToList();
+                if (unknownTypes.Any())
+                    result.Add(string.Format("{0}: {1}", name, string.Join(", ", unknownTypes)));
+                var argumentIndexes = new MessageTemplate(template, null).GetParts()
+                    .Where(part => part.Text == null).Select(part => part.ArgumentIndex).ToList();
+                if (!argumentIndexes.SequenceEqual(Enumerable.Range(0, argumentIndexes.Count)))
+                    result.Add(string.Format("{0}: placeholders out of order", name));
+                foreach (var culture in localizedCultures)
+                {
+                    var localized = AuditLogMessages.ResourceManager.GetString(name, culture);
+                    if (localized == null || Equals(localized, template))
+                        continue;
+                    var localizedTypes = MessageTemplate.GetPlaceholderTypeNames(localized)
+                        .Where(ArgumentType.IsKnownTypeName).ToList();
+                    if (localizedTypes.Any())
+                        result.Add(string.Format("{0} ({1}): {2}", name, culture.Name, string.Join(", ", localizedTypes)));
+                }
+            }
+            return result;
+        }
+
         private List<UnlocalizedProperty> GetUnlocalizedMessageTypes()
         {
             var result = new List<UnlocalizedProperty>();
             var values = Enum.GetValues(typeof(MessageType)).Cast<MessageType>().Skip(1); // Skip "none"
             foreach (var enumVal in values)
             {
-                var str = AuditLogStrings.ResourceManager.GetString(enumVal.ToString());
+                var str = AuditLogMessages.ResourceManager.GetString(enumVal.ToString());
                 if (str == null)
                     result.Add(new UnlocalizedProperty(enumVal.ToString()));
             }

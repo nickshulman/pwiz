@@ -32,9 +32,9 @@ using pwiz.Skyline.Model;
 using pwiz.Skyline.Model.AuditLog;
 using pwiz.Skyline.Model.GroupComparison;
 using pwiz.Skyline.Model.Optimization;
+using pwiz.Skyline.Model.Util;
 using pwiz.Skyline.Properties;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.Model.Util.Extensions;
 using pwiz.SkylineTestUtil;
 
 namespace pwiz.SkylineTestData
@@ -89,7 +89,7 @@ namespace pwiz.SkylineTestData
             // Remove the heavy precursor
             output = Run(CommandArgs.ARG_REFINE_LABEL_TYPE.GetArgumentTextWithValue(IsotopeLabelType.heavy.ToString()));
             AssertEx.Contains(output, PropertyNames.RefinementSettings,
-                PropertyNames.RefinementSettings_RefineLabelType, IsotopeLabelType.heavy.AuditLogText);
+                PropertyNames.RefinementSettings_RefineLabelType, LogMessage.Quote(IsotopeLabelType.heavy.Title));
             IsDocumentState(OutPath, 1, 4, 37, 0, 39, 334, output);
             // Remove everything but the heavy precursor
             minPeptides = 1.ToString();
@@ -97,7 +97,7 @@ namespace pwiz.SkylineTestData
                 CommandArgs.ARG_REFINE_LABEL_TYPE.GetArgumentTextWithValue(IsotopeLabelType.light.ToString()));
             AssertEx.Contains(output, PropertyNames.RefinementSettings,
                 PropertyNames.RefinementSettings_MinPeptidesPerProtein, LogMessage.Quote(minPeptides),
-                PropertyNames.RefinementSettings_RefineLabelType, IsotopeLabelType.light.AuditLogText);
+                PropertyNames.RefinementSettings_RefineLabelType, LogMessage.Quote(IsotopeLabelType.light.Title));
             IsDocumentState(OutPath, 0, 1, 1, 0, 1, 4, output);
             // Add back the light for the one remaining peptide
             output = RunCommand(CommandArgs.ARG_IN.GetArgumentTextWithValue(OutPath),
@@ -105,13 +105,13 @@ namespace pwiz.SkylineTestData
                 CommandArgs.ARG_REFINE_ADD_LABEL_TYPE.ArgumentText,
                 CommandArgs.ARG_SAVE.ArgumentText);
             AssertEx.Contains(output, PropertyNames.RefinementSettings, PropertyNames.RefinementSettings_AddRefineLabelType,
-                IsotopeLabelType.light.AuditLogText,
+                LogMessage.Quote(IsotopeLabelType.light.Title),
                 CommandLine.AddedText(0, 0, 0, 0, 1, 4));
             IsDocumentState(OutPath, 0, 1, 1, 0, 2, 8);
             // Perform the operation again without protein removal
             output = Run(CommandArgs.ARG_REFINE_LABEL_TYPE.GetArgumentTextWithValue(IsotopeLabelType.light.ToString()));
             AssertEx.Contains(output, PropertyNames.RefinementSettings,
-                PropertyNames.RefinementSettings_RefineLabelType, IsotopeLabelType.light.AuditLogText);
+                PropertyNames.RefinementSettings_RefineLabelType, LogMessage.Quote(IsotopeLabelType.light.Title));
             IsDocumentState(OutPath, 1, 4, 1, 0, 1, 4, output);
             // Remove repeated peptides
             output = Run(CommandArgs.ARG_REFINE_REMOVE_REPEATS.ArgumentText);
@@ -440,8 +440,7 @@ namespace pwiz.SkylineTestData
             // A default removed from the settings list is not a valid value.
             var dpList = Settings.Default.DeclusterPotentialList;
             Assert.IsTrue(dpList.TryGetValue("SCIEX", out var sciex));
-            int sciexIndex = dpList.IndexOf(sciex);
-            dpList.Remove(sciex);
+            Settings.Default.DeclusterPotentialList = dpList.ChangeRemove(sciex);
             try
             {
                 var arg = CommandArgs.ARG_TRAN_PREDICT_DP;
@@ -452,7 +451,7 @@ namespace pwiz.SkylineTestData
             }
             finally
             {
-                dpList.Insert(sciexIndex, sciex);
+                Settings.Default.DeclusterPotentialList = dpList;
             }
         }
 

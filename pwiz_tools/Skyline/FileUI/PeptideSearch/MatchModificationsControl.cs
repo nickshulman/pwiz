@@ -19,13 +19,15 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 using System.Windows.Forms;
 using pwiz.Common.Collections;
+using pwiz.Common.DataBinding;
 using pwiz.Common.SystemUtil;
 using pwiz.Skyline.Model;
+using pwiz.Skyline.Model.Databinding;
 using pwiz.Skyline.Model.DdaSearch;
 using pwiz.Skyline.Model.DocSettings;
+using pwiz.Skyline.Model.Util;
 using pwiz.Skyline.Properties;
 using pwiz.Skyline.SettingsUI;
 
@@ -47,26 +49,21 @@ namespace pwiz.Skyline.FileUI.PeptideSearch
 
             public override string ToString()
             {
-                return GetText(LabelFormat.DISPLAY);
+                return AuditLogText.GetText(SkylineDataSchema.GetLocalizedSchemaLocalizer());
             }
 
-            public string AuditLogText
+            public ILocalizableText AuditLogText
             {
-                get { return GetText(LabelFormat.AUDIT_LOG); }
+                get { return GetLabel(); }
             }
 
-            private string GetText(LabelFormat labelFormat)
+            private ILocalizableText GetLabel()
             {
                 char aa = (Mod.AAs != null) ? Mod.AAs.FirstOrDefault() : '\0';
                 double modMass = AbstractModificationMatcher.GetDefaultModMass(aa, Mod);
-                var sb = new StringBuilder();
-                sb.Append(Mod.AAs);
-                sb.Append('[');
-                sb.Append(labelFormat.Number(Math.Round(modMass, 1)));
-                sb.Append(']');
+                var description = ConcatenatedText.Concat(Mod.AAs, @"[", new NumberText(modMass, @"0.#"), @"]");
                 if (ModificationType.HasValue)
                 {
-                    sb.Append(' ');
                     string typeKey;
                     if (ModificationType == ModType.heavy)
                         typeKey = nameof(PeptideSearchResources.ListBoxModification_ToString__isotopic_label_);
@@ -74,10 +71,10 @@ namespace pwiz.Skyline.FileUI.PeptideSearch
                         typeKey = nameof(PeptideSearchResources.ListBoxModification_ToString__variable_);
                     else
                         typeKey = nameof(PeptideSearchResources.ListBoxModification_ToString__fixed_);
-                    sb.Append(labelFormat.Resource(PeptideSearchResources.ResourceManager, typeKey));
+                    description = ConcatenatedText.Concat(description, @" ", AuditLogFormat.Format(PeptideSearchResources.ResourceManager, typeKey));
                 }
-                return labelFormat.Resource(Resources.ResourceManager,
-                    nameof(Resources.AbstractModificationMatcherFoundMatches__0__equals__1__), Mod.Name, sb.ToString());
+                return AuditLogFormat.Format(Resources.ResourceManager,
+                    nameof(Resources.AbstractModificationMatcherFoundMatches__0__equals__1__), Mod.Name, description);
             }
 
             public bool Equals(ListBoxModification other)
@@ -110,15 +107,15 @@ namespace pwiz.Skyline.FileUI.PeptideSearch
 
         public class MatchModificationsSettings
         {
-            public static readonly MatchModificationsSettings DEFAULT = new MatchModificationsSettings(new string[0]);
+            public static readonly MatchModificationsSettings DEFAULT = new MatchModificationsSettings(new ILocalizableText[0]);
 
-            public MatchModificationsSettings(IList<string> modifications)
+            public MatchModificationsSettings(IList<ILocalizableText> modifications)
             {
                 Modifications = modifications;
             }
 
             [Track]
-            public IList<string> Modifications { get; private set; }
+            public IList<ILocalizableText> Modifications { get; private set; }
         }
 
         public MatchModificationsControl(IModifyDocumentContainer documentContainer, ImportPeptideSearch importPeptideSearch)
@@ -186,12 +183,12 @@ namespace pwiz.Skyline.FileUI.PeptideSearch
                 foreach (var mod in preset.StructuralModifications)
                 {
                     if (!Settings.Default.StaticModList.ContainsKey(mod.Name))
-                        Settings.Default.StaticModList.Add(mod);
+                        Settings.Default.StaticModList = Settings.Default.StaticModList.ChangeAdd(mod);
                 }
                 foreach (var mod in preset.HeavyModifications)
                 {
                     if (!Settings.Default.HeavyModList.ContainsKey(mod.Name))
-                        Settings.Default.HeavyModList.Add(mod);
+                        Settings.Default.HeavyModList = Settings.Default.HeavyModList.ChangeAdd(mod);
                 }
             }
 

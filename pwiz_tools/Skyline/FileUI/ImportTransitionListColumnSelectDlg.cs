@@ -17,6 +17,7 @@
  * limitations under the License.
  */
 
+using pwiz.Common.DataBinding;
 using pwiz.Skyline.Alerts;
 using pwiz.Skyline.Controls;
 using pwiz.Skyline.Controls.SeqNode;
@@ -25,8 +26,8 @@ using pwiz.Skyline.Model;
 using pwiz.Skyline.Model.DocSettings;
 using pwiz.Skyline.Model.Lib;
 using pwiz.Skyline.Properties;
-using pwiz.Skyline.Util;
-using pwiz.Skyline.Util.Extensions;
+using pwiz.Skyline.UtilUI;
+using pwiz.Skyline.Model.Util.Extensions;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -37,6 +38,7 @@ using System.Resources;
 using System.Windows.Forms;
 using pwiz.Common.Controls;
 using pwiz.Common.SystemUtil;
+using pwiz.Skyline.Model.Util;
 using Protein = pwiz.ProteomeDatabase.API.Protein;
 using ColumnCaptions = pwiz.Skyline.Model.Databinding.Entities.ColumnCaptions;
 
@@ -150,7 +152,7 @@ namespace pwiz.Skyline.FileUI
 
             public string Text => _literal ?? _resourceManager.GetString(_key);
 
-            public string LogText => _literal ?? AuditLogFormat.Format(_resourceManager, _key);
+            public ILocalizableText LogText => _literal != null ? new ConstantText(_literal) : AuditLogFormat.Format(_resourceManager, _key);
         }
 
         // This list stores headers in the order we want to present them to the user along with an identifier denoting which mode they are associated with
@@ -243,11 +245,11 @@ namespace pwiz.Skyline.FileUI
         /// Returns audit log text for a column type as shown in the current language, which names
         /// the same column type in whatever language the log is displayed in.
         /// </summary>
-        public static string GetColumnTypeLogText(string columnType)
+        public static ILocalizableText GetColumnTypeLogText(string columnType)
         {
             var knownHeader = KNOWN_HEADERS.Concat(EXPLICIT_VS_LIBRARY_HEADERS.Select(pair => pair.Value))
                 .FirstOrDefault(header => Equals(header.Text, columnType));
-            return knownHeader?.LogText ?? columnType;
+            return knownHeader?.LogText ?? new ConstantText(columnType);
         }
 
         public static List<HeaderDocType> GetKnownHeaderTypesInvariant(bool isAssayLibraryImport)
@@ -1527,7 +1529,7 @@ namespace pwiz.Skyline.FileUI
                 }
                 catch (Exception exception)
                 {
-                    ExceptionUtil.DisplayOrReportException(this, exception);
+                    ExceptionUtilUI.DisplayOrReportException(this, exception);
                     Assume.IsTrue(errorCheckCanceled);
                 }
             }

@@ -1,0 +1,62 @@
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Vorläuferaddukte geändert von "[M+H]" in "[M-H], [M+HCOO], [M+CH3COO]"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Fragmentaddukte geändert von "[M+]" in "[M-]"
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y" in "y, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "f, p"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Hochselektive Extraktion verwenden geändert von False in True
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "DIA"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema geändert von Fehlend in "All Ions"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Isolationsbreite ist "Ergebnisse"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Dekonvolution ist "All Ions"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster ist Leer
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "TOF"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösungsvermögen geändert von Fehlend in "20000"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "3"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "TOF"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösungsvermögen geändert von Fehlend in "20000"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Anreicherung der Isotopenmarkierung geändert von Fehlend in "Standard"
+
+Undo Redo : Moleküleinstellungen -- Bibliothek > Bibliotheken : "Drosophila Lipids" wurde hinzugefügt
+Summary   : Einstellungen > Moleküleinstellungen -- Bibliothek > Bibliotheken : "Drosophila Lipids" wurde hinzugefügt
+All Info  :
+Moleküleinstellungen -- Bibliothek > Bibliotheken : "Drosophila Lipids" wurde hinzugefügt
+Einstellungen > Moleküleinstellungen -- Bibliothek > Bibliotheken : "Drosophila Lipids" wurde hinzugefügt
+Einstellungen > Moleküleinstellungen -- Bibliothek > Bibliotheken > "Drosophila Lipids" > Pfad ist "Drosophila_Lipids_Neg.blib"
+
+Undo Redo : Alle (38) Moleküle aus der Bibliothek "Drosophila Lipids" hinzugefügt
+Summary   : Alle (38) Moleküle aus der Bibliothek "Drosophila Lipids" hinzugefügt
+All Info  :
+Alle (38) Moleküle aus der Bibliothek "Drosophila Lipids" hinzugefügt
+
+Undo Redo : Ergebnisse aus 2 Dateien importiert
+Summary   : Ergebnisse aus 2 Dateien importiert
+All Info  :
+Ergebnisse aus 2 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Flies_Ctrl_F_A_018_Neg.d"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Flies_Ctrl_M_A_001_Neg.d"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Einstellungen für den Ergebnisimport > Entferntes Präfix ist "Flies_Ctrl_"
+Einstellungen für den Ergebnisimport > Entferntes Suffix ist "_Neg"
+Extra Info: Dateinamen = 
+[
+    "Flies_Ctrl_F_A_018_Neg.d",
+    "Flies_Ctrl_M_A_001_Neg.d"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele",
+Entferntes Präfix = "Flies_Ctrl_",
+Entferntes Suffix = "_Neg"
+
+Undo Redo : Übergangseinstellungen -- Ionenmobilität geändert
+Summary   : Einstellungen > Übergangseinstellungen -- Ionenmobilität geändert
+All Info  :
+Übergangseinstellungen -- Ionenmobilität geändert
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Ionenmobilitätswerte der Spektralbibliothek verwenden geändert von False in True
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Berechnungsart der Breite des Ionenmobilitäts-Filterfensters geändert von "Keine" in "Auflösungsvermögen"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Auflösungsvermögen geändert von "0" in "50"
+

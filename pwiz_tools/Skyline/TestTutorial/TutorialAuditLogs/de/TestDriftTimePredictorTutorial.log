@@ -1,0 +1,61 @@
+Undo Redo : Ergebnisse aus 2 Dateien importiert
+Summary   : Ergebnisse aus 2 Dateien importiert
+All Info  :
+Ergebnisse aus 2 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "BSA_Frag_100nM_18May15_Fir_15-04-02.d"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "BSA_Frag_100nM_18May15_Fir_15-04-02.d",
+    "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Notiz von K.TCVADESHAGCEK.S [76, 88] bearbeitet
+Summary   : Targets > gi|1351907|sp|P02769.4|ALBU_BOVIN > K.TCVADESHAGCEK.S [76, 88] > Notiz geändert in "Lost in yeast samples"
+All Info  :
+Notiz von K.TCVADESHAGCEK.S [76, 88] bearbeitet
+Targets > gi|1351907|sp|P02769.4|ALBU_BOVIN > K.TCVADESHAGCEK.S [76, 88] > Notiz geändert von Fehlend in "Lost in yeast samples"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Replikat Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01 entfernt
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Full-Scan > Typ des Retentionszeitfilters geändert von "Alle passenden Scans einschließen" in "Nur Scans im Zeitfenster der vorhergesagten RT verwenden"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "0" in "3"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Ionenmobilitätsbibliothek geändert von "None" in "BSA"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Ionenmobilitätsbibliothek > Dateipfad ist "BSA.imsdb"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Ionenmobilitätsbibliothek > Inhalt geändert > Hinzugefügte Elemente ist "38"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Ionenmobilitätsbibliothek > Inhalt geändert > LSID ist "urn:lsid:proteome.gs.washington.edu:ion_mobility_library:skyline:BSA:cbe3af36-a0d1-4d71-b556-49d0a6b4dfe0:1.1"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Ionenmobilitätsbibliothek > Inhalt geändert > Zeitstempel ist "2026-12-28T16:16:56-08:00"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Berechnungsart der Breite des Ionenmobilitäts-Filterfensters geändert von "Keine" in "Auflösungsvermögen"
+Einstellungen > Übergangseinstellungen -- Ionenmobilität > Auflösungsvermögen geändert von "0" in "50"
+
+Undo Redo : Ergebnisse aus "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d" importiert
+Summary   : Ergebnisse aus "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d" importiert
+All Info  :
+Ergebnisse aus "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Replikate für RT-Vorhersage auswählen > Replikate : enthält "BSA_Frag_100nM_18May15_Fir_15-04-02"
+Extra Info: Dateinamen = 
+[
+    "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+Replikate = 
+[
+    "BSA_Frag_100nM_18May15_Fir_15-04-02"
+]
+

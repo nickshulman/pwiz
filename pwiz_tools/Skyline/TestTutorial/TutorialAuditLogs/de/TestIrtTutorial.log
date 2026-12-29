@@ -1,0 +1,143 @@
+Undo Redo : Ergebnisse aus 2 Dateien importiert
+Summary   : Ergebnisse aus 2 Dateien importiert
+All Info  :
+Ergebnisse aus 2 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Einstellungen für den Ergebnisimport > Entferntes Präfix ist "A_D110907_SiRT_HELA_11_nsMRM_150selected_"
+Einstellungen für den Ergebnisimport > Entferntes Suffix ist "_30min-5-35"
+Extra Info: Dateinamen = 
+[
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML",
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele",
+Entferntes Präfix = "A_D110907_SiRT_HELA_11_nsMRM_150selected_",
+Entferntes Suffix = "_30min-5-35"
+
+Undo Redo : Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+Summary   : Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+All Info  :
+Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Rechner ist "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Rechner > Pfad der iRT-Datenbank ist "iRT-C18.irtdb"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Zeitfenster ist "10"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression ist Fehlend
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression automatisch berechnen ist True
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide ist Leer
+
+Undo Redo : Dokument "iRT-C18 Standard.sky" importiert
+Summary   : Dokument "iRT-C18 Standard.sky" importiert
+All Info  :
+Dokument "iRT-C18 Standard.sky" importiert
+
+Undo Redo : Targets verfeinert
+Summary   : Targets verfeinert
+All Info  :
+Targets verfeinert
+Erweiterte Verfeinerungseinstellungen > Markierungstyp entfernen ist "Heavy"
+Extra Info: Markierungstyp entfernen = "Heavy"
+
+Undo Redo : Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+Summary   : Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+All Info  :
+Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Rechner ist "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Rechner > Pfad der iRT-Datenbank ist "iRT-C18.irtdb"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Zeitfenster ist "5"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression ist Fehlend
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression automatisch berechnen ist True
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide ist Leer
+
+Undo Redo : Ergebnisse aus 2 Dateien importiert
+Summary   : Ergebnisse aus 2 Dateien importiert
+All Info  :
+Ergebnisse aus 2 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "Chromatogramme"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML",
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "Chromatogramme",
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Summary   : Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+All Info  :
+Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+
+Undo Redo : Target RBM39 > K.NSAQGNVYVK.C [468, 477] gelöscht
+Summary   : Target RBM39 > K.NSAQGNVYVK.C [468, 477] gelöscht
+All Info  :
+Target RBM39 > K.NSAQGNVYVK.C [468, 477] gelöscht
+
+Undo Redo : Peptideinstellungen -- Vorhersage geändert
+Summary   : Einstellungen > Peptideinstellungen -- Vorhersage geändert
+All Info  :
+Peptideinstellungen -- Vorhersage geändert
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Rechner ist "iRT-C18"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Rechner > Pfad der iRT-Datenbank ist "iRT-C18.irtdb"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Zeitfenster ist "5"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression > Steigung ist "0,15154321335222853"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression > Achsenabschnitt ist "15,093983970674559"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression automatisch berechnen ist False
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide ist Leer
+Einstellungen > Peptideinstellungen -- Vorhersage > Gemessene Retentionszeiten verwenden, falls vorhanden geändert von False in True
+Einstellungen > Peptideinstellungen -- Vorhersage > Zeitfenster geändert von "2" in "5"
+
+Undo Redo : Ergebnisse aus "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML" importiert
+Summary   : Ergebnisse aus "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML" importiert
+All Info  :
+Ergebnisse aus "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01",
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Alle Replikate entfernt
+
+Undo Redo : Ergebnisse aus "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML" importiert
+Summary   : Ergebnisse aus "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML" importiert
+All Info  :
+Ergebnisse aus "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE",
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : 2 RT-Ausreißer entfernt
+Summary   : 2 RT-Ausreißer entfernt
+All Info  :
+2 RT-Ausreißer entfernt
+

@@ -1,95 +1,95 @@
-Undo Redo : Transition Settings -- Integration > Integrate All changed to True
-Summary   : Settings > Transition Settings -- Integration > Integrate All changed to True
+Undo Redo : Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Summary   : Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
 All Info  :
-Transition Settings -- Integration > Integrate All changed to True
-Settings > Transition Settings -- Integration > Integrate All changed from False to True
+Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée de False à True
 
-Undo Redo : Added spectral library "DIA-QE-tutorial"
-Summary   : Added spectral library "DIA-QE-tutorial"
+Undo Redo : Bibliothèque spectrale "DIA-QE-tutorial" ajoutée
+Summary   : Bibliothèque spectrale "DIA-QE-tutorial" ajoutée
 All Info  :
-Added spectral library "DIA-QE-tutorial"
-Build Spectral Library > Search files : contains { File = "report-lib.parquet.skyline.speclib", Score type = "q-value", Score threshold = "0,01" }
-Build Spectral Library > iRT standard peptides is "Automatic"
-Build Spectral Library > Include ambiguous matches is False
-Build Spectral Library > Filter for document peptides is False
-Build Spectral Library > Workflow is "DIA"
-Build Spectral Library > Input File Type is "Search results (build library directly)"
-Extra Info: Search files = 
+Bibliothèque spectrale "DIA-QE-tutorial" ajoutée
+Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "report-lib.parquet.skyline.speclib", Type de score = "valeur q", Seuil de score = "0,01" }
+Créer une bibliothèque spectrale > Peptides standards iRT : "Automatique"
+Créer une bibliothèque spectrale > Inclure les correspondances ambiguës : False
+Créer une bibliothèque spectrale > Filtrer sur les peptides du document : False
+Créer une bibliothèque spectrale > Flux de travail : "DIA"
+Créer une bibliothèque spectrale > Type de fichier d'entrée : "Résultats de recherche (création directe de la bibliothèque)"
+Extra Info: Fichiers de recherche = 
 [
     {
-        File = "report-lib.parquet.skyline.speclib",
-        Score type = "q-value",
-        Score threshold = "0,01"
+        Fichier = "report-lib.parquet.skyline.speclib",
+        Type de score = "valeur q",
+        Seuil de score = "0,01"
     }
 ],
-iRT standard peptides = "Automatic",
-Include ambiguous matches = False,
-Filter for document peptides = False,
-Workflow = "DIA",
-Input File Type = "Search results (build library directly)"
+Peptides standards iRT = "Automatique",
+Inclure les correspondances ambiguës = False,
+Filtrer sur les peptides du document = False,
+Flux de travail = "DIA",
+Type de fichier d'entrée = "Résultats de recherche (création directe de la bibliothèque)"
 
-Undo Redo : Imported a peptide search
-Summary   : Imported a peptide search
+Undo Redo : Recherche de peptides importée
+Summary   : Recherche de peptides importée
 All Info  :
-Imported a peptide search
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_171-A.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_172-B.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_173-A.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_174-B.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_175-A.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_176-B.mzML"
-Import Peptide Search > Extract Chromatograms > Files to import simultaneously is "Many"
-Import Peptide Search > Extract Chromatograms > Removed prefix is "collinsb_X1803_17"
-Import Peptide Search > Configure Transition Settings > Precursor charges is "2, 3, 4"
-Import Peptide Search > Configure Transition Settings > Ion charges is "1, 2"
-Import Peptide Search > Configure Transition Settings > Ion types is "y, b"
-Import Peptide Search > Configure Transition Settings > Use DIA precursor window for exclusion is True
-Import Peptide Search > Configure Transition Settings > Ion match tolerance is "0,05" m/z
-Import Peptide Search > Configure Transition Settings > Pick min product ions is "6"
-Import Peptide Search > Configure Transition Settings > Pick product ions is "6"
-Import Peptide Search > Configure Transition Settings > Product ion selection start is "ion 3"
-Import Peptide Search > Configure Transition Settings > Product ion selection end is "last ion"
-Import Peptide Search > Configure Transition Settings > Max ion m/z is "2000"
-Import Peptide Search > Configure Full-Scan Settings > Acquisition method is "DIA"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme is "ETH QE (18 variable)"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "401", End = "429", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "429", End = "458", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "458", End = "482", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "482", End = "505", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "505", End = "530", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "530", End = "553", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "553", End = "575", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "575", End = "599", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "599", End = "623", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "623", End = "649", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "649", End = "675", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "675", End = "703", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "703", End = "734", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "734", End = "770", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "770", End = "809", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "809", End = "855", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "855", End = "913", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "913", End = "999", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "999", End = "1219", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Product mass analyzer is "Centroided"
-Import Peptide Search > Configure Full-Scan Settings > Mass accuracy is "20"
-Import Peptide Search > Configure Full-Scan Settings > Retention time filter type is "Use only scans within time frame of predicted RT"
-Import Peptide Search > Import FASTA > FASTA file is "target_protein_sequences.fasta"
-Import Peptide Search > Import FASTA > Decoy generation method is "Shuffle Sequence"
-Import Peptide Search > Import FASTA > Decoys per target is "1"
-Import Peptide Search > Associate Proteins > Group proteins is False
-Import Peptide Search > Associate Proteins > Find minimal protein list is False
-Import Peptide Search > Associate Proteins > Remove subset proteins is False
-Import Peptide Search > Associate Proteins > Shared peptides option is "Duplicated between proteins"
-Import Peptide Search > Associate Proteins > Min peptides per protein is "1"
-Import Peptide Search > Associate Proteins > Proteins mapped is "11"
-Import Peptide Search > Associate Proteins > Peptides mapped is "132"
-Import Peptide Search > Associate Proteins > Proteins unmapped is "1"
-Import Peptide Search > Associate Proteins > Protein targets is "11"
-Import Peptide Search > Associate Proteins > Peptide targets is "132"
-Extra Info: Extract Chromatograms = 
+Recherche de peptides importée
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_171-A.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_172-B.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_173-A.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_174-B.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_175-A.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_176-B.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers à importer simultanément : "Beaucoup"
+Importer une recherche de peptides > Extraire les chromatogrammes > Préfixe supprimé : "collinsb_X1803_17"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des précurseurs : "2, 3, 4"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des ions : "1, 2"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Types d'ions : "y, b"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Utiliser la fenêtre de précurseur DIA pour l'exclusion : True
+Importer une recherche de peptides > Configurer les paramètres des transitions > Tolérance de correspondance des ions : "0,05" m/z
+Importer une recherche de peptides > Configurer les paramètres des transitions > Nb min. d'ions produits à sélectionner : "6"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Sélectionner les ions produits : "6"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Début de la sélection des ions produits : "ion 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Fin de la sélection des ions produits : "dernier ion"
+Importer une recherche de peptides > Configurer les paramètres des transitions > m/z max. des ions : "2000"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Méthode d'acquisition : "DIA"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement : "ETH QE (18 variable)"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "401", Fin = "429", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "429", Fin = "458", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "458", Fin = "482", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "482", Fin = "505", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "505", Fin = "530", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "530", Fin = "553", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "553", Fin = "575", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "575", Fin = "599", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "599", Fin = "623", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "623", Fin = "649", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "649", Fin = "675", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "675", Fin = "703", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "703", Fin = "734", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "734", Fin = "770", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "770", Fin = "809", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "809", Fin = "855", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "855", Fin = "913", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "913", Fin = "999", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "999", Fin = "1219", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Analyseur de masse du produit : "Centroïde"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Exactitude de masse : "20"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Type de filtre de temps de rétention : "Utiliser uniquement les scans dans l'intervalle de temps du temps de rétention prédit"
+Importer une recherche de peptides > Importer un fichier FASTA > Fichier FASTA : "target_protein_sequences.fasta"
+Importer une recherche de peptides > Importer un fichier FASTA > Méthode de génération des leurres : "Séquence mélangée"
+Importer une recherche de peptides > Importer un fichier FASTA > Leurres par cible : "1"
+Importer une recherche de peptides > Associer les protéines > Grouper les protéines : False
+Importer une recherche de peptides > Associer les protéines > Trouver la liste minimale de protéines : False
+Importer une recherche de peptides > Associer les protéines > Supprimer les protéines sous-ensembles : False
+Importer une recherche de peptides > Associer les protéines > Option des peptides partagés : "Dupliqués entre les protéines"
+Importer une recherche de peptides > Associer les protéines > Nb min. de peptides par protéine : "1"
+Importer une recherche de peptides > Associer les protéines > Protéines associées : "11"
+Importer une recherche de peptides > Associer les protéines > Peptides associés : "132"
+Importer une recherche de peptides > Associer les protéines > Protéines non associées : "1"
+Importer une recherche de peptides > Associer les protéines > Protéines cibles : "11"
+Importer une recherche de peptides > Associer les protéines > Peptides cibles : "132"
+Extra Info: Extraire les chromatogrammes = 
 {
-    Found results files = 
+    Fichiers de résultats trouvés = 
     [
         "collinsb_X1803_171-A.mzML",
         "collinsb_X1803_172-B.mzML",
@@ -98,180 +98,180 @@ Extra Info: Extract Chromatograms =
         "collinsb_X1803_175-A.mzML",
         "collinsb_X1803_176-B.mzML"
     ],
-    Files to import simultaneously = "Many",
-    Removed prefix = "collinsb_X1803_17"
+    Fichiers à importer simultanément = "Beaucoup",
+    Préfixe supprimé = "collinsb_X1803_17"
 },
-Configure Transition Settings = 
+Configurer les paramètres des transitions = 
 {
-    Precursor charges = "2, 3, 4",
-    Ion charges = "1, 2",
-    Ion types = "y, b",
-    Use DIA precursor window for exclusion = True,
-    Ion match tolerance = "0,05" m/z,
-    Pick min product ions = "6",
-    Pick product ions = "6",
-    Product ion selection start = "ion 3",
-    Product ion selection end = "last ion",
-    Max ion m/z = "2000"
+    Charges des précurseurs = "2, 3, 4",
+    Charges des ions = "1, 2",
+    Types d'ions = "y, b",
+    Utiliser la fenêtre de précurseur DIA pour l'exclusion = True,
+    Tolérance de correspondance des ions = "0,05" m/z,
+    Nb min. d'ions produits à sélectionner = "6",
+    Sélectionner les ions produits = "6",
+    Début de la sélection des ions produits = "ion 3",
+    Fin de la sélection des ions produits = "dernier ion",
+    m/z max. des ions = "2000"
 },
-Configure Full-Scan Settings = 
+Configurer les paramètres de balayage complet = 
 {
-    Acquisition method = "DIA",
-    Isolation scheme = "ETH QE (18 variable)": 
+    Méthode d'acquisition = "DIA",
+    Schéma d'isolement = "ETH QE (18 variable)": 
 {
-        Prespecified isolation windows = 
+        Fenêtres d'isolement prédéfinies = 
         [
             {
-                Start = "401",
-                End = "429",
-                Margin = "1"
+                Accueil = "401",
+                Fin = "429",
+                Marge = "1"
             },
             {
-                Start = "429",
-                End = "458",
-                Margin = "1"
+                Accueil = "429",
+                Fin = "458",
+                Marge = "1"
             },
             {
-                Start = "458",
-                End = "482",
-                Margin = "1"
+                Accueil = "458",
+                Fin = "482",
+                Marge = "1"
             },
             {
-                Start = "482",
-                End = "505",
-                Margin = "1"
+                Accueil = "482",
+                Fin = "505",
+                Marge = "1"
             },
             {
-                Start = "505",
-                End = "530",
-                Margin = "1"
+                Accueil = "505",
+                Fin = "530",
+                Marge = "1"
             },
             {
-                Start = "530",
-                End = "553",
-                Margin = "1"
+                Accueil = "530",
+                Fin = "553",
+                Marge = "1"
             },
             {
-                Start = "553",
-                End = "575",
-                Margin = "1"
+                Accueil = "553",
+                Fin = "575",
+                Marge = "1"
             },
             {
-                Start = "575",
-                End = "599",
-                Margin = "1"
+                Accueil = "575",
+                Fin = "599",
+                Marge = "1"
             },
             {
-                Start = "599",
-                End = "623",
-                Margin = "1"
+                Accueil = "599",
+                Fin = "623",
+                Marge = "1"
             },
             {
-                Start = "623",
-                End = "649",
-                Margin = "1"
+                Accueil = "623",
+                Fin = "649",
+                Marge = "1"
             },
             {
-                Start = "649",
-                End = "675",
-                Margin = "1"
+                Accueil = "649",
+                Fin = "675",
+                Marge = "1"
             },
             {
-                Start = "675",
-                End = "703",
-                Margin = "1"
+                Accueil = "675",
+                Fin = "703",
+                Marge = "1"
             },
             {
-                Start = "703",
-                End = "734",
-                Margin = "1"
+                Accueil = "703",
+                Fin = "734",
+                Marge = "1"
             },
             {
-                Start = "734",
-                End = "770",
-                Margin = "1"
+                Accueil = "734",
+                Fin = "770",
+                Marge = "1"
             },
             {
-                Start = "770",
-                End = "809",
-                Margin = "1"
+                Accueil = "770",
+                Fin = "809",
+                Marge = "1"
             },
             {
-                Start = "809",
-                End = "855",
-                Margin = "1"
+                Accueil = "809",
+                Fin = "855",
+                Marge = "1"
             },
             {
-                Start = "855",
-                End = "913",
-                Margin = "1"
+                Accueil = "855",
+                Fin = "913",
+                Marge = "1"
             },
             {
-                Start = "913",
-                End = "999",
-                Margin = "1"
+                Accueil = "913",
+                Fin = "999",
+                Marge = "1"
             },
             {
-                Start = "999",
-                End = "1219",
-                Margin = "1"
+                Accueil = "999",
+                Fin = "1219",
+                Marge = "1"
             }
         ]
     },
-    Product mass analyzer = "Centroided",
-    Mass accuracy = "20",
-    Retention time filter type = "Use only scans within time frame of predicted RT"
+    Analyseur de masse du produit = "Centroïde",
+    Exactitude de masse = "20",
+    Type de filtre de temps de rétention = "Utiliser uniquement les scans dans l'intervalle de temps du temps de rétention prédit"
 },
-Import FASTA = 
+Importer un fichier FASTA = 
 {
-    FASTA file = "target_protein_sequences.fasta",
-    Decoy generation method = "Shuffle Sequence",
-    Decoys per target = "1"
+    Fichier FASTA = "target_protein_sequences.fasta",
+    Méthode de génération des leurres = "Séquence mélangée",
+    Leurres par cible = "1"
 },
-Associate Proteins = 
+Associer les protéines = 
 {
-    Group proteins = False,
-    Find minimal protein list = False,
-    Remove subset proteins = False,
-    Shared peptides option = "Duplicated between proteins",
-    Min peptides per protein = "1",
-    Proteins mapped = "11",
-    Peptides mapped = "132",
-    Proteins unmapped = "1",
-    Protein targets = "11",
-    Peptide targets = "132"
+    Grouper les protéines = False,
+    Trouver la liste minimale de protéines = False,
+    Supprimer les protéines sous-ensembles = False,
+    Option des peptides partagés = "Dupliqués entre les protéines",
+    Nb min. de peptides par protéine = "1",
+    Protéines associées = "11",
+    Peptides associés = "132",
+    Protéines non associées = "1",
+    Protéines cibles = "11",
+    Peptides cibles = "132"
 }
 
-Undo Redo : Annotations changed
-Summary   : Settings > Document Settings -- Annotations changed
+Undo Redo : Annotations : modification
+Summary   : Paramètres > Paramètres du document -- Annotations : modification
 All Info  :
-Annotations changed
-Settings > Document Settings -- Annotations : "Condition" was added
-Settings > Document Settings -- Annotations > "Condition" > Applies to is "replicate"
-Settings > Document Settings -- Annotations > "Condition" > Type is "Value List"
-Settings > Document Settings -- Annotations > "Condition" > Values : contains "A"
-Settings > Document Settings -- Annotations > "Condition" > Values : contains "B"
-Settings > Document Settings -- Annotations : "BioReplicate" was added
-Settings > Document Settings -- Annotations > "BioReplicate" > Applies to is "replicate"
-Settings > Document Settings -- Annotations > "BioReplicate" > Type is "Text"
+Annotations : modification
+Paramètres > Paramètres du document -- Annotations : ajout de "Condition"
+Paramètres > Paramètres du document -- Annotations > "Condition" > S'applique à : "replicate"
+Paramètres > Paramètres du document -- Annotations > "Condition" > Type : "Liste de valeurs"
+Paramètres > Paramètres du document -- Annotations > "Condition" > Valeurs : contient "A"
+Paramètres > Paramètres du document -- Annotations > "Condition" > Valeurs : contient "B"
+Paramètres > Paramètres du document -- Annotations : ajout de "BioReplicate"
+Paramètres > Paramètres du document -- Annotations > "BioReplicate" > S'applique à : "replicate"
+Paramètres > Paramètres du document -- Annotations > "BioReplicate" > Type : "Texte"
 
-Undo Redo : Pasted 12 values into the document grid
-Summary   : Pasted 12 values into the document grid
+Undo Redo : 12 valeurs collées dans la grille du document
+Summary   : 12 valeurs collées dans la grille du document
 All Info  :
-Pasted 12 values into the document grid
-Document grid > Report name is "Replicates"
-Set Condition of 1-A to "A"
-Set BioReplicate of 1-A to "1"
-Set Condition of 2-B to "B"
-Set BioReplicate of 2-B to "1"
-Set Condition of 3-A to "A"
-Set BioReplicate of 3-A to "2"
-Set Condition of 4-B to "B"
-Set BioReplicate of 4-B to "2"
-Set Condition of 5-A to "A"
-Set BioReplicate of 5-A to "3"
-Set Condition of 6-B to "B"
-Set BioReplicate of 6-B to "3"
+12 valeurs collées dans la grille du document
+Grille du document > Nom du rapport : "Réplicats"
+Valeur Condition de 1-A définie sur "A"
+Valeur BioReplicate de 1-A définie sur "1"
+Valeur Condition de 2-B définie sur "B"
+Valeur BioReplicate de 2-B définie sur "1"
+Valeur Condition de 3-A définie sur "A"
+Valeur BioReplicate de 3-A définie sur "2"
+Valeur Condition de 4-B définie sur "B"
+Valeur BioReplicate de 4-B définie sur "2"
+Valeur Condition de 5-A définie sur "A"
+Valeur BioReplicate de 5-A définie sur "3"
+Valeur Condition de 6-B définie sur "B"
+Valeur BioReplicate de 6-B définie sur "3"
 Extra Info: A	1
 B	1
 A	2
@@ -279,42 +279,42 @@ B	2
 A	3
 B	3
 
-Report name = "Replicates"
+Nom du rapport = "Réplicats"
 
-Undo Redo : Group Comparison : "By Condition" was added
-Summary   : Settings > Document Settings -- Group Comparisons : "By Condition" was added
+Undo Redo : Comparaison de groupes : ajout de "By Condition"
+Summary   : Paramètres > Paramètres du document -- Comparaisons de groupes : ajout de "By Condition"
 All Info  :
-Group Comparison : "By Condition" was added
-Settings > Document Settings -- Group Comparisons : "By Condition" was added
-Settings > Document Settings -- Group Comparisons > "By Condition" > Control group annotation is "Condition"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Control group value is "A"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Value to compare against is "B"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Identity Annotation is "BioReplicate"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Normalization method is "None"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Summary method is "Sum of transition areas"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Confidence level is "95"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Protein scope is False
-Settings > Document Settings -- Group Comparisons > "By Condition" > Use zero for missing peaks is False
-Settings > Document Settings -- Group Comparisons > "By Condition" > Q-value cutoff is "0,01"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Formatting rows is Empty
+Comparaison de groupes : ajout de "By Condition"
+Paramètres > Paramètres du document -- Comparaisons de groupes : ajout de "By Condition"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Annotation du groupe témoin : "Condition"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Valeur du groupe témoin : "A"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Valeur de comparaison : "B"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Annotation d'identité : "BioReplicate"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Méthode de normalisation : "Aucun"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Méthode de synthèse : "Somme des aires des transitions"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Niveau de confiance : "95"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Portée des protéines : False
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Utiliser zéro pour les pics manquants : False
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Seuil de valeur q : "0,01"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Lignes de mise en forme : Vide
 
-Undo Redo : Group Comparison > "By Condition" > Formatting rows changed
-Summary   : Settings > Document Settings -- Group Comparisons > "By Condition" > Formatting rows changed
+Undo Redo : Comparaison de groupes > "By Condition" > Lignes de mise en forme : modification
+Summary   : Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Lignes de mise en forme : modification
 All Info  :
-Group Comparison > "By Condition" > Formatting rows changed
-Settings > Document Settings -- Group Comparisons > "By Condition" > Formatting rows : { Expression = "ProteinName: ECOLI", Labeled = False, Size = "Normal", Symbol = "Circle", RGB = "128, 0, 255" } was added
-Settings > Document Settings -- Group Comparisons > "By Condition" > Formatting rows : { Expression = "ProteinName: YEAS", Labeled = False, Size = "Normal", Symbol = "Circle", RGB = "255, 128, 0" } was added
-Settings > Document Settings -- Group Comparisons > "By Condition" > Formatting rows : { Expression = "ProteinName: HUMAN", Labeled = False, Size = "Normal", Symbol = "Circle", RGB = "0, 128, 0" } was added
+Comparaison de groupes > "By Condition" > Lignes de mise en forme : modification
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Lignes de mise en forme : ajout de { Expression = "ProteinName: ECOLI", Marqué = False, Taille = "Normal", Symbole = "Cercle", RVB = "128, 0, 255" }
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Lignes de mise en forme : ajout de { Expression = "ProteinName: YEAS", Marqué = False, Taille = "Normal", Symbole = "Cercle", RVB = "255, 128, 0" }
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Lignes de mise en forme : ajout de { Expression = "ProteinName: HUMAN", Marqué = False, Taille = "Normal", Symbole = "Cercle", RVB = "0, 128, 0" }
 
-Undo Redo : Group Comparison > "By Condition" > Protein scope changed to True
-Summary   : Settings > Document Settings -- Group Comparisons > "By Condition" > Protein scope changed to True
+Undo Redo : Comparaison de groupes > "By Condition" > Portée des protéines : valeur changée en True
+Summary   : Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Portée des protéines : valeur changée en True
 All Info  :
-Group Comparison > "By Condition" > Protein scope changed to True
-Settings > Document Settings -- Group Comparisons > "By Condition" > Protein scope changed from False to True
+Comparaison de groupes > "By Condition" > Portée des protéines : valeur changée en True
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Portée des protéines : valeur changée de False à True
 
-Undo Redo : Group Comparison > "By Condition" > Summary method changed from "Sum of transition areas" to "Turkey's Median Polish"
-Summary   : Settings > Document Settings -- Group Comparisons > "By Condition" > Summary method changed from "Sum of transition areas" to "Turkey's Median Polish"
+Undo Redo : Comparaison de groupes > "By Condition" > Méthode de synthèse : valeur changée de "Somme des aires des transitions" à "Median polish de Tukey"
+Summary   : Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Méthode de synthèse : valeur changée de "Somme des aires des transitions" à "Median polish de Tukey"
 All Info  :
-Group Comparison > "By Condition" > Summary method changed from "Sum of transition areas" to "Turkey's Median Polish"
-Settings > Document Settings -- Group Comparisons > "By Condition" > Summary method changed from "Sum of transition areas" to "Turkey's Median Polish"
+Comparaison de groupes > "By Condition" > Méthode de synthèse : valeur changée de "Somme des aires des transitions" à "Median polish de Tukey"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "By Condition" > Méthode de synthèse : valeur changée de "Somme des aires des transitions" à "Median polish de Tukey"
 

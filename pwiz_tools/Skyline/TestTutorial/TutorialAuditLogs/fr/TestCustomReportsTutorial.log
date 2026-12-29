@@ -1,13 +1,13 @@
-Undo Redo : Set Precursor Replicate Note of light+++ to "Low signal"
-Summary   : Set Precursor Replicate Note of light+++ to "Low signal"
+Undo Redo : Valeur Note de réplicat du précurseur de light+++ définie sur "Low signal"
+Summary   : Valeur Note de réplicat du précurseur de light+++ définie sur "Low signal"
 All Info  :
-Set Precursor Replicate Note of light+++ to "Low signal"
+Valeur Note de réplicat du précurseur de light+++ définie sur "Low signal"
 
-Undo Redo : Annotation : "Tailing" was added
-Summary   : Settings > Document Settings -- Annotations : "Tailing" was added
+Undo Redo : Annotation : ajout de "Tailing"
+Summary   : Paramètres > Paramètres du document -- Annotations : ajout de "Tailing"
 All Info  :
-Annotation : "Tailing" was added
-Settings > Document Settings -- Annotations : "Tailing" was added
-Settings > Document Settings -- Annotations > "Tailing" > Applies to is "precursor_result"
-Settings > Document Settings -- Annotations > "Tailing" > Type is "True/False"
+Annotation : ajout de "Tailing"
+Paramètres > Paramètres du document -- Annotations : ajout de "Tailing"
+Paramètres > Paramètres du document -- Annotations > "Tailing" > S'applique à : "precursor_result"
+Paramètres > Paramètres du document -- Annotations > "Tailing" > Type : "Vrai/Faux"
 

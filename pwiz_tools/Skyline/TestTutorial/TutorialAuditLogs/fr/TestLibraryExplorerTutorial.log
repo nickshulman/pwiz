@@ -1,103 +1,103 @@
-Undo Redo : Peptide Settings -- Library > Libraries : "Experiment 15N" was added
-Summary   : Settings > Peptide Settings -- Library > Libraries : "Experiment 15N" was added
+Undo Redo : Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Experiment 15N"
+Summary   : Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Experiment 15N"
 All Info  :
-Peptide Settings -- Library > Libraries : "Experiment 15N" was added
-Settings > Peptide Settings -- Library > Libraries : "Experiment 15N" was added
-Settings > Peptide Settings -- Library > Libraries > "Experiment 15N" > Path is "labeled_15N.blib"
+Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Experiment 15N"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Experiment 15N"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Experiment 15N" > Chemin : "labeled_15N.blib"
 
-Undo Redo : Peptide Settings -- Modifications changed
-Summary   : Settings > Peptide Settings -- Modifications changed
+Undo Redo : Paramètres des peptides -- Modifications : modification
+Summary   : Paramètres > Paramètres des peptides -- Modifications : modification
 All Info  :
-Peptide Settings -- Modifications changed
-Settings > Peptide Settings -- Modifications > Structural modifications : "Gln->pyro-Glu (N-term Q)" was added
-Settings > Peptide Settings -- Modifications > Structural modifications > "Gln->pyro-Glu (N-term Q)" > Amino acid is "Q"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Gln->pyro-Glu (N-term Q)" > Terminus is "N"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Gln->pyro-Glu (N-term Q)" > Variable is True
-Settings > Peptide Settings -- Modifications > Structural modifications > "Gln->pyro-Glu (N-term Q)" > Chemical formula is "-H3N"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Gln->pyro-Glu (N-term Q)" > Monoisotopic mass is "-17,026549"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Gln->pyro-Glu (N-term Q)" > Average mass is "-17,03052"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:15N" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:15N" > 15N is True
+Paramètres des peptides -- Modifications : modification
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales : ajout de "Gln->pyro-Glu (N-term Q)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Gln->pyro-Glu (N-term Q)" > Acide aminé : "Q"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Gln->pyro-Glu (N-term Q)" > Extrémité : "N"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Gln->pyro-Glu (N-term Q)" > Variable : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Gln->pyro-Glu (N-term Q)" > Formule chimique : "-H3N"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Gln->pyro-Glu (N-term Q)" > Masse monoisotopique : "-17,026549"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Gln->pyro-Glu (N-term Q)" > Masse moyenne : "-17,03052"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:15N"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:15N" > 15N : True
 
-Undo Redo : Added peptide AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (missed 1) from library "Experiment 15N"
-Summary   : Added peptide AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (missed 1) from library "Experiment 15N"
+Undo Redo : Peptide AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
+Summary   : Peptide AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
 All Info  :
-Added peptide AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (missed 1) from library "Experiment 15N"
-Filter Peptides > Add to all matching proteins is True
-Filter Peptides > Add to a peptide list is True
-Filter Peptides > Include all peptides is True
-Extra Info: Add to all matching proteins = True,
-Add to a peptide list = True,
-Include all peptides = True
+Peptide AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
+Filtrer les peptides > Ajouter à toutes les protéines correspondantes : True
+Filtrer les peptides > Ajouter à une liste de peptides : True
+Filtrer les peptides > Inclure tous les peptides : True
+Extra Info: Ajouter à toutes les protéines correspondantes = True,
+Ajouter à une liste de peptides = True,
+Inclure tous les peptides = True
 
-Undo Redo : Added peptide DNAGAATEEFIK from library "Experiment 15N"
-Summary   : Added peptide DNAGAATEEFIK from library "Experiment 15N"
+Undo Redo : Peptide DNAGAATEEFIK de la bibliothèque "Experiment 15N" ajouté
+Summary   : Peptide DNAGAATEEFIK de la bibliothèque "Experiment 15N" ajouté
 All Info  :
-Added peptide DNAGAATEEFIK from library "Experiment 15N"
+Peptide DNAGAATEEFIK de la bibliothèque "Experiment 15N" ajouté
 
-Undo Redo : Added peptide DNAGAATEEFIKR (missed 1) from library "Experiment 15N"
-Summary   : Added peptide DNAGAATEEFIKR (missed 1) from library "Experiment 15N"
+Undo Redo : Peptide DNAGAATEEFIKR (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
+Summary   : Peptide DNAGAATEEFIKR (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
 All Info  :
-Added peptide DNAGAATEEFIKR (missed 1) from library "Experiment 15N"
-Filter Peptides > Add to all matching proteins is True
-Filter Peptides > Add to a peptide list is True
-Filter Peptides > Include all peptides is True
-Extra Info: Add to all matching proteins = True,
-Add to a peptide list = True,
-Include all peptides = True
+Peptide DNAGAATEEFIKR (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
+Filtrer les peptides > Ajouter à toutes les protéines correspondantes : True
+Filtrer les peptides > Ajouter à une liste de peptides : True
+Filtrer les peptides > Inclure tous les peptides : True
+Extra Info: Ajouter à toutes les protéines correspondantes = True,
+Ajouter à une liste de peptides = True,
+Inclure tous les peptides = True
 
-Undo Redo : Added peptide DNAGAATEEFIKR (missed 1) from library "Experiment 15N"
-Summary   : Added peptide DNAGAATEEFIKR (missed 1) from library "Experiment 15N"
+Undo Redo : Peptide DNAGAATEEFIKR (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
+Summary   : Peptide DNAGAATEEFIKR (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
 All Info  :
-Added peptide DNAGAATEEFIKR (missed 1) from library "Experiment 15N"
-Filter Peptides > Add to all matching proteins is True
-Filter Peptides > Add to a peptide list is True
-Filter Peptides > Include all peptides is True
-Extra Info: Add to all matching proteins = True,
-Add to a peptide list = True,
-Include all peptides = True
+Peptide DNAGAATEEFIKR (clivages manqués : 1) de la bibliothèque "Experiment 15N" ajouté
+Filtrer les peptides > Ajouter à toutes les protéines correspondantes : True
+Filtrer les peptides > Ajouter à une liste de peptides : True
+Filtrer les peptides > Inclure tous les peptides : True
+Extra Info: Ajouter à toutes les protéines correspondantes = True,
+Ajouter à une liste de peptides = True,
+Inclure tous les peptides = True
 
-Undo Redo : Peptide Settings changed
-Summary   : Settings > Peptide Settings changed
+Undo Redo : Paramètres des peptides : modification
+Summary   : Paramètres > Paramètres des peptides : modification
 All Info  :
-Peptide Settings changed
-Settings > Peptide Settings -- Library > Libraries : "Experiment 15N" was removed
-Settings > Peptide Settings -- Library > Libraries : "Human Phospho" was added
-Settings > Peptide Settings -- Library > Libraries > "Human Phospho" > Path is "phospho.blib"
-Settings > Peptide Settings -- Modifications > Structural modifications : "Gln->pyro-Glu (N-term Q)" was removed
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy": removed all
+Paramètres des peptides : modification
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : suppression de "Experiment 15N"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Human Phospho"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Human Phospho" > Chemin : "phospho.blib"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales : suppression de "Gln->pyro-Glu (N-term Q)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : tout supprimé
 
-Undo Redo : Peptide Settings -- Modifications > Structural modifications : "Phospho (ST)" was added
-Summary   : Settings > Peptide Settings -- Modifications > Structural modifications : "Phospho (ST)" was added
+Undo Redo : Paramètres des peptides -- Modifications > Modifications structurales : ajout de "Phospho (ST)"
+Summary   : Paramètres > Paramètres des peptides -- Modifications > Modifications structurales : ajout de "Phospho (ST)"
 All Info  :
-Peptide Settings -- Modifications > Structural modifications : "Phospho (ST)" was added
-Settings > Peptide Settings -- Modifications > Structural modifications : "Phospho (ST)" was added
-Settings > Peptide Settings -- Modifications > Structural modifications > "Phospho (ST)" > Amino acid is "S, T"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Phospho (ST)" > Variable is True
-Settings > Peptide Settings -- Modifications > Structural modifications > "Phospho (ST)" > Chemical formula is "HO3P"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Phospho (ST)" > Monoisotopic mass is "79,966331"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Phospho (ST)" > Average mass is "79,979901"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Phospho (ST)" > Neutral losses : contains { Neutral loss chemical formula = "H3O4P", Monoisotopic loss = "97,976896", Average loss = "97,995181", Include loss by default = "Matching Library" }
+Paramètres des peptides -- Modifications > Modifications structurales : ajout de "Phospho (ST)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales : ajout de "Phospho (ST)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Phospho (ST)" > Acide aminé : "S, T"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Phospho (ST)" > Variable : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Phospho (ST)" > Formule chimique : "HO3P"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Phospho (ST)" > Masse monoisotopique : "79,966331"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Phospho (ST)" > Masse moyenne : "79,979901"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Phospho (ST)" > Pertes de neutre : contient { Formule chimique de la perte de neutre = "H3O4P", Perte monoisotopique = "97,976896", Perte moyenne = "97,995181", Inclure la perte par défaut = "Selon la bibliothèque" }
 
-Undo Redo : Peptide Settings changed
-Summary   : Settings > Peptide Settings changed
+Undo Redo : Paramètres des peptides : modification
+Summary   : Paramètres > Paramètres des peptides : modification
 All Info  :
-Peptide Settings changed
-Settings > Peptide Settings -- Digestion > Max missed cleavages changed from "0" to "2"
-Settings > Peptide Settings > Background proteome changed from "None" to "Human (mini)"
-Settings > Peptide Settings > Background proteome > Background proteome database path is "human.protdb"
+Paramètres des peptides : modification
+Paramètres > Paramètres des peptides -- Digestion > Nb max. de clivages manqués : valeur changée de "0" à "2"
+Paramètres > Paramètres des peptides > Protéome de fond : valeur changée de "None" à "Human (mini)"
+Paramètres > Paramètres des peptides > Protéome de fond > Chemin de la base de données du protéome de fond : "human.protdb"
 
-Undo Redo : Added all (347) peptides from the library "Human Phospho"
-Summary   : Added all (347) peptides from the library "Human Phospho"
+Undo Redo : Tous les peptides (347) de la bibliothèque "Human Phospho" ajoutés
+Summary   : Tous les peptides (347) de la bibliothèque "Human Phospho" ajoutés
 All Info  :
-Added all (347) peptides from the library "Human Phospho"
-Spectral Library Explorer > Associate proteins is True
-Upgraded background proteome "Human (mini)"
-Filter Peptides > Add to only the first matching protein is True
-Filter Peptides > Add to a peptide list is True
-Filter Peptides > Include all peptides is True
-Extra Info: Associate proteins = True
-Add to only the first matching protein = True,
-Add to a peptide list = True,
-Include all peptides = True
+Tous les peptides (347) de la bibliothèque "Human Phospho" ajoutés
+Explorateur de bibliothèques spectrales > Associer les protéines : True
+Protéome de fond "Human (mini)" mis à niveau
+Filtrer les peptides > Ajouter uniquement à la première protéine correspondante : True
+Filtrer les peptides > Ajouter à une liste de peptides : True
+Filtrer les peptides > Inclure tous les peptides : True
+Extra Info: Associer les protéines = True
+Ajouter uniquement à la première protéine correspondante = True,
+Ajouter à une liste de peptides = True,
+Inclure tous les peptides = True
 

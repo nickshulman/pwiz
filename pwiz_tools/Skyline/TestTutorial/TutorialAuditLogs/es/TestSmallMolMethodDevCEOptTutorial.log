@@ -1,0 +1,197 @@
+Undo Redo : Se importó una lista de transiciones del Portapapeles
+Summary   : Se importó una lista de transiciones del Portapapeles
+All Info  :
+Se importó una lista de transiciones del Portapapeles
+Extra Info: 36 transiciones agregadas
+Columnas identificadas como 'Nombre de la lista de moléculas';'Nombre de la molécula';'Tipo de marcaje';'m/z del precursor';'Carga del precursor';'m/z del producto';'Carga del producto';'Voltaje de cono';'Energía de colisión explícita';'Tiempo de retención explícito'
+Molecule List Name;Precursor Name;Label Type;Precursor m/z;Precursor Charge;Product m/z;Product Charge;Cone Voltage;Explicit Collision Energy;Explicit Retention Time
+Central Metabolism;Acetyl-CoA;light;808;-1;408;-1;25;37;
+Central Metabolism;Acetyl-CoA;heavy;831;-1;418;-1;25;37;
+Central Metabolism;a-Ketoglutaric acid;light;145;-1;101;-1;25;5;
+Central Metabolism;a-Ketoglutaric acid;heavy;150;-1;105;-1;25;5;
+Central Metabolism;Dihydroxyacetone-P;light;169;-1;79;-1;25;29;
+Central Metabolism;Dihydroxyacetone-P;heavy;172;-1;79;-1;25;29;
+Central Metabolism;Fructose-1,6-Bisphosphate;light;339;-1;241;-1;25;16;
+Central Metabolism;Fructose-1,6-Bisphosphate;heavy;345;-1;247;-1;25;16;
+Central Metabolism;Hexose-P;light;259;-1;79;-1;25;53;
+Central Metabolism;Hexose-P;heavy;265;-1;79;-1;25;53;
+Central Metabolism;Malate;light;133;-1;115;-1;25;9;
+Central Metabolism;Malate;heavy;137;-1;119;-1;25;9;
+Central Metabolism;Pentose-P;light;229;-1;79;-1;25;45;
+Central Metabolism;Pentose-P;heavy;234;-1;79;-1;25;45;
+Central Metabolism;Phosphoenolpyruvate;light;167;-1;79;-1;25;29;
+Central Metabolism;Phosphoenolpyruvate;heavy;170;-1;79;-1;25;29;
+Central Metabolism;Seduheptulose 7-P;light;289;-1;97;-1;25;17;
+Central Metabolism;Seduheptulose 7-P;heavy;296;-1;97;-1;25;17;
+Central Metabolism;Succinate;light;117;-1;73;-1;25;13;
+Central Metabolism;Succinate;heavy;121;-1;76;-1;25;13;
+Central Metabolism;UDP-N-acetyl-D-Glucosamine;light;606;-1;385;-1;25;29;
+Central Metabolism;UDP-N-acetyl-D-Glucosamine;heavy;623;-1;394;-1;25;29;
+Cofactor metabolism;NAD;light;662;-1;540;-1;25;20;
+Cofactor metabolism;NAD;heavy;683;-1;555;-1;25;20;
+Cofactor metabolism;NADH;light;664;-1;408;-1;25;31;
+Cofactor metabolism;NADH;heavy;685;-1;418;-1;25;31;
+Cofactor metabolism;NADP;light;742;-1;620;-1;25;20;
+Cofactor metabolism;NADP;heavy;763;-1;635;-1;25;20;
+Cofactor metabolism;NADPH;light;744;-1;408;-1;25;30;
+Cofactor metabolism;NADPH;heavy;765;-1;418;-1;25;30;
+Nucleotide metabolism;Dihydroorotate;light;157;-1;113;-1;25;5;
+Nucleotide metabolism;Dihydroorotate;heavy;162;-1;117;-1;25;5;
+Nucleotide metabolism;Orotate;light;155;-1;111;-1;25;9;
+Nucleotide metabolism;Orotate;heavy;160;-1;115;-1;25;9;
+Nucleotide metabolism;UDP;light;403;-1;79;-1;25;69;
+Nucleotide metabolism;UDP;heavy;412;-1;79;-1;25;69;
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión se cambió de "Ninguno" a "Waters Xevo"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "2", Pendiente = "0,037", Ordenada en el origen = "-1,066" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "3", Pendiente = "0,036", Ordenada en el origen = "-1,328" }
+Configuración > Configuración de transiciones -- Filtro > Aductos de precursores de moléculas se cambió de "[M+H]" a "[M-]"
+Configuración > Configuración de transiciones -- Filtro > Aductos de fragmentos de moléculas se cambió de "[M+]" a "[M-]"
+
+Undo Redo : Se importaron resultados de 2 archivos
+Summary   : Se importaron resultados de 2 archivos
+All Info  :
+Se importaron resultados de 2 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33140_01a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33140_02a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Configuración de importación de resultados > Prefijo quitado es "ID33140_0"
+Configuración de importación de resultados > Sufijo quitado es "a_WAA253_4814_092017"
+Extra Info: Nombres de archivo = 
+[
+    "ID33140_01a_WAA253_4814_092017.mzML",
+    "ID33140_02a_WAA253_4814_092017.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos",
+Prefijo quitado = "ID33140_0",
+Sufijo quitado = "a_WAA253_4814_092017"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se cambió el nombre de la réplica 1 a 2 min
+Se cambió el nombre de la réplica 2 a 5 min
+
+Undo Redo : Configuración de moléculas -- Predicción > Ventana de tiempo se cambió a "1"
+Summary   : Configuración > Configuración de moléculas -- Predicción > Ventana de tiempo se cambió a "1"
+All Info  :
+Configuración de moléculas -- Predicción > Ventana de tiempo se cambió a "1"
+Configuración > Configuración de moléculas -- Predicción > Ventana de tiempo se cambió de "2" a "1"
+
+Undo Redo : Se importaron resultados de 3 archivos
+Summary   : Se importaron resultados de 3 archivos
+All Info  :
+Se importaron resultados de 3 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33140_03a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33141_03a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33142_03a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "ID33140_03a_WAA253_4814_092017.mzML",
+    "ID33141_03a_WAA253_4814_092017.mzML",
+    "ID33142_03a_WAA253_4814_092017.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se cambió el nombre de la réplica 5 min a 1:1_1
+Se cambió el nombre de la réplica ID33140_03a_WAA253_4814_092017 a 1:1_2
+Se cambió el nombre de la réplica ID33141_03a_WAA253_4814_092017 a 2:1_2
+Se cambió el nombre de la réplica ID33142_03a_WAA253_4814_092017 a 1:2_2
+Se quitó la réplica 2 min
+
+Undo Redo : Se estableció Tipo de muestra de 1:1_1 en "Estándar"
+Summary   : Se estableció Tipo de muestra de 1:1_1 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de 1:1_1 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de 1:1_1 en "1"
+Summary   : Se estableció Concentración del analito de 1:1_1 en "1"
+All Info  :
+Se estableció Concentración del analito de 1:1_1 en "1"
+
+Undo Redo : Se estableció Tipo de muestra de 1:1_2 en "Estándar"
+Summary   : Se estableció Tipo de muestra de 1:1_2 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de 1:1_2 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de 1:1_2 en "1"
+Summary   : Se estableció Concentración del analito de 1:1_2 en "1"
+All Info  :
+Se estableció Concentración del analito de 1:1_2 en "1"
+
+Undo Redo : Se estableció Tipo de muestra de 2:1_2 en "Estándar"
+Summary   : Se estableció Tipo de muestra de 2:1_2 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de 2:1_2 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de 2:1_2 en "2"
+Summary   : Se estableció Concentración del analito de 2:1_2 en "2"
+All Info  :
+Se estableció Concentración del analito de 2:1_2 en "2"
+
+Undo Redo : Se estableció Tipo de muestra de 1:2_2 en "Estándar"
+Summary   : Se estableció Tipo de muestra de 1:2_2 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de 1:2_2 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de 1:2_2 en "0,5"
+Summary   : Se estableció Concentración del analito de 1:2_2 en "0,5"
+All Info  :
+Se estableció Concentración del analito de 1:2_2 en "0,5"
+
+Undo Redo : Se cambió Configuración de moléculas -- Cuantificación
+Summary   : Se cambió Configuración > Configuración de moléculas -- Cuantificación
+All Info  :
+Se cambió Configuración de moléculas -- Cuantificación
+Configuración > Configuración de moléculas -- Cuantificación > Ajuste de regresión se cambió de "Ninguno" a "Lineal"
+Configuración > Configuración de moléculas -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con pesado"
+Configuración > Configuración de moléculas -- Cuantificación > Unidades se cambió de Faltante a "ratio to heavy"
+
+Undo Redo : Se cambió Configuración de transiciones -- Predicción
+Summary   : Se cambió Configuración > Configuración de transiciones -- Predicción
+All Info  :
+Se cambió Configuración de transiciones -- Predicción
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Tamaño de paso se cambió de "1" a "2"
+Configuración > Configuración de transiciones -- Predicción > Método de optimización se cambió de "Ninguno" a "Transición"
+Configuración > Configuración de transiciones -- Predicción > Usar valores de optimización si existen se cambió de False a True
+
+Undo Redo : Se importaron resultados de 5 archivos
+Summary   : Se importaron resultados de 5 archivos
+All Info  :
+Se importaron resultados de 5 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33144_01a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33144_02a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33144_03a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33144_04a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "ID33144_05a_WAA253_4814_092017.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "CE Optimization"
+Configuración de importación de resultados > Optimización es "Energía de colisión"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "ID33144_01a_WAA253_4814_092017.mzML",
+    "ID33144_02a_WAA253_4814_092017.mzML",
+    "ID33144_03a_WAA253_4814_092017.mzML",
+    "ID33144_04a_WAA253_4814_092017.mzML",
+    "ID33144_05a_WAA253_4814_092017.mzML"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "CE Optimization",
+Optimización = "Energía de colisión",
+Archivos para importar simultáneamente = "Muchos"
+

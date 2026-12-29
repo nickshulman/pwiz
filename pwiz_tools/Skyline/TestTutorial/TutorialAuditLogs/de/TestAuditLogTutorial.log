@@ -1,0 +1,139 @@
+Undo Redo : Übergangseinstellungen -- Filter geändert
+Summary   : Einstellungen > Übergangseinstellungen -- Filter geändert
+All Info  :
+Übergangseinstellungen -- Filter geändert
+Einstellungen > Übergangseinstellungen -- Filter > Beginn der Fragmentionenauswahl geändert von "m/z > Vorläufer" in "Ion 3"
+Einstellungen > Übergangseinstellungen -- Filter > Ende der Fragmentionenauswahl geändert von "3 Ionen" in "letztes Ion - 1"
+
+Undo Redo : Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Summary   : Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+All Info  :
+Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminosäure ist "K"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus ist "C"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopische Masse ist "8,014199"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Mittlere Masse ist "7,941847"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N ist True
+
+Undo Redo : Peptid IEAIPQIDK eingefügt
+Summary   : Peptid IEAIPQIDK eingefügt
+All Info  :
+Peptid IEAIPQIDK eingefügt
+Extra Info: Peptidsequenz	Proteinname	Proteinbeschreibung
+IEAIPQIDK	GST-tag	
+		
+
+Undo Redo : Ergebnisse aus 9 Dateien importiert
+Summary   : Ergebnisse aus 9 Dateien importiert
+All Info  :
+Ergebnisse aus 9 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "FOXN1-GST.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_4.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_5.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_6.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_7.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_8.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "FOXN1-GST.mzML",
+    "Standard_1.mzML",
+    "Standard_2.mzML",
+    "Standard_3.mzML",
+    "Standard_4.mzML",
+    "Standard_5.mzML",
+    "Standard_6.mzML",
+    "Standard_7.mzML",
+    "Standard_8.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Peptideinstellungen -- Quantifizierung geändert
+Summary   : Einstellungen > Peptideinstellungen -- Quantifizierung geändert
+All Info  :
+Peptideinstellungen -- Quantifizierung geändert
+Einstellungen > Peptideinstellungen -- Quantifizierung > Regressionsanpassung geändert von "Keine" in "Linear"
+Einstellungen > Peptideinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu schwer"
+Einstellungen > Peptideinstellungen -- Quantifizierung > Einheiten geändert von Fehlend in "fmol/ul"
+
+Undo Redo : 16 Werte in die Dokumenttabelle eingefügt
+Summary   : 16 Werte in die Dokumenttabelle eingefügt
+All Info  :
+16 Werte in die Dokumenttabelle eingefügt
+Dokumenttabelle > Berichtsname ist "Replikate"
+Probentyp von Standard_1 auf "Standard" gesetzt
+Analytkonzentration von Standard_1 auf "40" gesetzt
+Probentyp von Standard_2 auf "Standard" gesetzt
+Analytkonzentration von Standard_2 auf "12,5" gesetzt
+Probentyp von Standard_3 auf "Standard" gesetzt
+Analytkonzentration von Standard_3 auf "5" gesetzt
+Probentyp von Standard_4 auf "Standard" gesetzt
+Analytkonzentration von Standard_4 auf "2,5" gesetzt
+Probentyp von Standard_5 auf "Standard" gesetzt
+Analytkonzentration von Standard_5 auf "1" gesetzt
+Probentyp von Standard_6 auf "Standard" gesetzt
+Analytkonzentration von Standard_6 auf "0,5" gesetzt
+Probentyp von Standard_7 auf "Standard" gesetzt
+Analytkonzentration von Standard_7 auf "0,25" gesetzt
+Probentyp von Standard_8 auf "Standard" gesetzt
+Analytkonzentration von Standard_8 auf "0,1" gesetzt
+Extra Info: Standard	40
+Standard	12,5
+Standard	5
+Standard	2,5
+Standard	1
+Standard	0,5
+Standard	0,25
+Standard	0,1
+
+Berichtsname = "Replikate"
+
+Undo Redo : Peakgrenzen von GST-tag > IEAIPQIDK > 517,8022++ (heavy) geändert
+Summary   : Peakgrenzen von GST-tag > IEAIPQIDK > 517,8022++ (heavy) geändert
+All Info  :
+Peakgrenzen von GST-tag > IEAIPQIDK > 517,8022++ (heavy) geändert
+Startzeit aller Peaks von GST-tag > IEAIPQIDK > 517,8022++ (heavy) in "FOXN1-GST" von 20,54 in 20,64 geändert
+Endzeit aller Peaks von GST-tag > IEAIPQIDK > 517,8022++ (heavy) in "FOXN1-GST" von 21,08 in 21,15 geändert
+
+Reason Changed: Peakgrenzen von GST-tag > IEAIPQIDK > 517,8022++ (heavy) geändert 
+Reason: '' to 'Changed peak integration as instructed by the tutorial'
+
+Undo Redo : Peptid IEAIPQIDK, Replikat Standard_5 wird von der Kalibrierkurve ausgeschlossen
+Summary   : Peptid IEAIPQIDK, Replikat Standard_5 wird von der Kalibrierkurve ausgeschlossen
+All Info  :
+Peptid IEAIPQIDK, Replikat Standard_5 wird von der Kalibrierkurve ausgeschlossen
+
+Undo Redo : Peptid IEAIPQIDK, Replikat Standard_6 wird von der Kalibrierkurve ausgeschlossen
+Summary   : Peptid IEAIPQIDK, Replikat Standard_6 wird von der Kalibrierkurve ausgeschlossen
+All Info  :
+Peptid IEAIPQIDK, Replikat Standard_6 wird von der Kalibrierkurve ausgeschlossen
+
+Undo Redo : Peptid IEAIPQIDK, Replikat Standard_7 wird von der Kalibrierkurve ausgeschlossen
+Summary   : Peptid IEAIPQIDK, Replikat Standard_7 wird von der Kalibrierkurve ausgeschlossen
+All Info  :
+Peptid IEAIPQIDK, Replikat Standard_7 wird von der Kalibrierkurve ausgeschlossen
+
+Undo Redo : Peptid IEAIPQIDK, Replikat Standard_8 wird von der Kalibrierkurve ausgeschlossen
+Summary   : Peptid IEAIPQIDK, Replikat Standard_8 wird von der Kalibrierkurve ausgeschlossen
+All Info  :
+Peptid IEAIPQIDK, Replikat Standard_8 wird von der Kalibrierkurve ausgeschlossen
+
+Reason Changed: Peptid IEAIPQIDK, Replikat Standard_8 wird von der Kalibrierkurve ausgeschlossen 
+Reason: '' to 'Excluded standard below LOD'
+
+Reason Changed: Peptid IEAIPQIDK, Replikat Standard_7 wird von der Kalibrierkurve ausgeschlossen 
+Reason: '' to 'Excluded standard below LOD'
+
+Reason Changed: Peptid IEAIPQIDK, Replikat Standard_6 wird von der Kalibrierkurve ausgeschlossen 
+Reason: '' to 'Excluded standard below LOD'
+
+Reason Changed: Peptid IEAIPQIDK, Replikat Standard_5 wird von der Kalibrierkurve ausgeschlossen 
+Reason: '' to 'Excluded standard below LOD'
+

@@ -1,0 +1,182 @@
+Undo Redo : Se cambió Anotaciones
+Summary   : Se cambió Configuración > Configuración del documento -- Anotaciones
+All Info  :
+Se cambió Anotaciones
+Configuración > Configuración del documento -- Anotaciones : se agregó "SampleGroup"
+Configuración > Configuración del documento -- Anotaciones > "SampleGroup" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "SampleGroup" > Tipo es "Texto"
+Configuración > Configuración del documento -- Anotaciones : se agregó "Concentration"
+Configuración > Configuración del documento -- Anotaciones > "Concentration" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "Concentration" > Tipo es "Texto"
+Configuración > Configuración del documento -- Anotaciones : se agregó "IS Spike"
+Configuración > Configuración del documento -- Anotaciones > "IS Spike" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "IS Spike" > Tipo es "Texto"
+
+Undo Redo : Se pegaron 120 valores en la cuadrícula de documento
+Summary   : Se pegaron 120 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 120 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Replicates"
+Se estableció SampleGroup de 9-1_Site56B_A1_CalCurve_run_028 en "A"
+Se estableció Concentration de 9-1_Site56B_A1_CalCurve_run_028 en "0"
+Se estableció IS Spike de 9-1_Site56B_A1_CalCurve_run_028 en "10"
+Se estableció SampleGroup de 9-1_Site56B_A2_CalCurve_run_078 en "A"
+Se estableció Concentration de 9-1_Site56B_A2_CalCurve_run_078 en "0"
+Se estableció IS Spike de 9-1_Site56B_A2_CalCurve_run_078 en "10"
+Se estableció SampleGroup de 9-1_Site56B_A3_CalCurve_run_120 en "A"
+Se estableció Concentration de 9-1_Site56B_A3_CalCurve_run_120 en "0"
+Se estableció IS Spike de 9-1_Site56B_A3_CalCurve_run_120 en "10"
+Se estableció SampleGroup de 9-1_Site56B_A4_CalCurve_run_160 en "A"
+Se estableció Concentration de 9-1_Site56B_A4_CalCurve_run_160 en "0"
+Se estableció IS Spike de 9-1_Site56B_A4_CalCurve_run_160 en "10"
+Se estableció SampleGroup de 9-1_Site56B_B1_CalCurve_run_029 en "B"
+Se estableció Concentration de 9-1_Site56B_B1_CalCurve_run_029 en "0.001"
+Se estableció IS Spike de 9-1_Site56B_B1_CalCurve_run_029 en "10"
+Se estableció SampleGroup de 9-1_Site56B_B2_CalCurve_run_079 en "B"
+Se estableció Concentration de 9-1_Site56B_B2_CalCurve_run_079 en "0.001"
+Se estableció IS Spike de 9-1_Site56B_B2_CalCurve_run_079 en "10"
+Se estableció SampleGroup de 9-1_Site56B_B3_CalCurve_run_121 en "B"
+Se estableció Concentration de 9-1_Site56B_B3_CalCurve_run_121 en "0.001"
+Se estableció IS Spike de 9-1_Site56B_B3_CalCurve_run_121 en "10"
+Se estableció SampleGroup de 9-1_Site56B_B4_CalCurve_run_161 en "B"
+Se estableció Concentration de 9-1_Site56B_B4_CalCurve_run_161 en "0.001"
+Se estableció IS Spike de 9-1_Site56B_B4_CalCurve_run_161 en "10"
+Se estableció SampleGroup de 9-1_Site56B_C1_CalCurve_run_030 en "C"
+Se estableció Concentration de 9-1_Site56B_C1_CalCurve_run_030 en "0.004"
+Se estableció IS Spike de 9-1_Site56B_C1_CalCurve_run_030 en "10"
+Se estableció SampleGroup de 9-1_Site56B_C2_CalCurve_run_080 en "C"
+Se estableció Concentration de 9-1_Site56B_C2_CalCurve_run_080 en "0.004"
+Se estableció IS Spike de 9-1_Site56B_C2_CalCurve_run_080 en "10"
+Se estableció SampleGroup de 9-1_Site56B_C3_CalCurve_run_122 en "C"
+Se estableció Concentration de 9-1_Site56B_C3_CalCurve_run_122 en "0.004"
+Se estableció IS Spike de 9-1_Site56B_C3_CalCurve_run_122 en "10"
+Se estableció SampleGroup de 9-1_Site56B_C4_CalCurve_run_162 en "C"
+Se estableció Concentration de 9-1_Site56B_C4_CalCurve_run_162 en "0.004"
+Se estableció IS Spike de 9-1_Site56B_C4_CalCurve_run_162 en "10"
+Se estableció SampleGroup de 9-1_Site56B_D1_CalCurve_run_031 en "D"
+Se estableció Concentration de 9-1_Site56B_D1_CalCurve_run_031 en "0.018"
+Se estableció IS Spike de 9-1_Site56B_D1_CalCurve_run_031 en "10"
+Se estableció SampleGroup de 9-1_Site56B_D2_CalCurve_run_081 en "D"
+Se estableció Concentration de 9-1_Site56B_D2_CalCurve_run_081 en "0.018"
+Se estableció IS Spike de 9-1_Site56B_D2_CalCurve_run_081 en "10"
+Se estableció SampleGroup de 9-1_Site56B_D3_CalCurve_run_123 en "D"
+Se estableció Concentration de 9-1_Site56B_D3_CalCurve_run_123 en "0.018"
+Se estableció IS Spike de 9-1_Site56B_D3_CalCurve_run_123 en "10"
+Se estableció SampleGroup de 9-1_Site56B_D4_CalCurve_run_163 en "D"
+Se estableció Concentration de 9-1_Site56B_D4_CalCurve_run_163 en "0.018"
+Se estableció IS Spike de 9-1_Site56B_D4_CalCurve_run_163 en "10"
+Se estableció SampleGroup de 9-1_Site56B_E1_CalCurve_run_033 en "E"
+Se estableció Concentration de 9-1_Site56B_E1_CalCurve_run_033 en "0.075"
+Se estableció IS Spike de 9-1_Site56B_E1_CalCurve_run_033 en "10"
+Se estableció SampleGroup de 9-1_Site56B_E2_CalCurve_run_083 en "E"
+Se estableció Concentration de 9-1_Site56B_E2_CalCurve_run_083 en "0.075"
+Se estableció IS Spike de 9-1_Site56B_E2_CalCurve_run_083 en "10"
+Se estableció SampleGroup de 9-1_Site56B_E3_CalCurve_run_125 en "E"
+Se estableció Concentration de 9-1_Site56B_E3_CalCurve_run_125 en "0.075"
+Se estableció IS Spike de 9-1_Site56B_E3_CalCurve_run_125 en "10"
+Se estableció SampleGroup de 9-1_Site56B_E4_CalCurve_run_165 en "E"
+Se estableció Concentration de 9-1_Site56B_E4_CalCurve_run_165 en "0.075"
+Se estableció IS Spike de 9-1_Site56B_E4_CalCurve_run_165 en "10"
+Se estableció SampleGroup de 9-1_Site56B_F1_CalCurve_run_034 en "F"
+Se estableció Concentration de 9-1_Site56B_F1_CalCurve_run_034 en "0.316"
+Se estableció IS Spike de 9-1_Site56B_F1_CalCurve_run_034 en "10"
+Se estableció SampleGroup de 9-1_Site56B_F2_CalCurve_run_084 en "F"
+Se estableció Concentration de 9-1_Site56B_F2_CalCurve_run_084 en "0.316"
+Se estableció IS Spike de 9-1_Site56B_F2_CalCurve_run_084 en "10"
+Se estableció SampleGroup de 9-1_Site56B_F3_CalCurve_run_126 en "F"
+Se estableció Concentration de 9-1_Site56B_F3_CalCurve_run_126 en "0.316"
+Se estableció IS Spike de 9-1_Site56B_F3_CalCurve_run_126 en "10"
+Se estableció SampleGroup de 9-1_Site56B_F4_CalCurve_run_166 en "F"
+Se estableció Concentration de 9-1_Site56B_F4_CalCurve_run_166 en "0.316"
+Se estableció IS Spike de 9-1_Site56B_F4_CalCurve_run_166 en "10"
+Se estableció SampleGroup de 9-1_Site56B_G1_Calcurve_run_065 en "G"
+Se estableció Concentration de 9-1_Site56B_G1_Calcurve_run_065 en "1.33"
+Se estableció IS Spike de 9-1_Site56B_G1_Calcurve_run_065 en "10"
+Se estableció SampleGroup de 9-1_Site56B_G2_CalCurve_run_085 en "G"
+Se estableció Concentration de 9-1_Site56B_G2_CalCurve_run_085 en "1.33"
+Se estableció IS Spike de 9-1_Site56B_G2_CalCurve_run_085 en "10"
+Se estableció SampleGroup de 9-1_Site56B_G3_CalCurve_run_127 en "G"
+Se estableció Concentration de 9-1_Site56B_G3_CalCurve_run_127 en "1.33"
+Se estableció IS Spike de 9-1_Site56B_G3_CalCurve_run_127 en "10"
+Se estableció SampleGroup de 9-1_Site56B_G4_CalCurve_run_167 en "G"
+Se estableció Concentration de 9-1_Site56B_G4_CalCurve_run_167 en "1.33"
+Se estableció IS Spike de 9-1_Site56B_G4_CalCurve_run_167 en "10"
+Se estableció SampleGroup de 9-1_Site56B_H1_CalCurve_run_036 en "H"
+Se estableció Concentration de 9-1_Site56B_H1_CalCurve_run_036 en "5.62"
+Se estableció IS Spike de 9-1_Site56B_H1_CalCurve_run_036 en "10"
+Se estableció SampleGroup de 9-1_Site56B_H2_CalCurve_run_086 en "H"
+Se estableció Concentration de 9-1_Site56B_H2_CalCurve_run_086 en "5.62"
+Se estableció IS Spike de 9-1_Site56B_H2_CalCurve_run_086 en "10"
+Se estableció SampleGroup de 9-1_Site56B_H3_CalCurve_run_128 en "H"
+Se estableció Concentration de 9-1_Site56B_H3_CalCurve_run_128 en "5.62"
+Se estableció IS Spike de 9-1_Site56B_H3_CalCurve_run_128 en "10"
+Se estableció SampleGroup de 9-1_Site56B_H4_CalCurve_run_168 en "H"
+Se estableció Concentration de 9-1_Site56B_H4_CalCurve_run_168 en "5.62"
+Se estableció IS Spike de 9-1_Site56B_H4_CalCurve_run_168 en "10"
+Se estableció SampleGroup de 9-1_Site56B_I1_CalCurve_run_038 en "I"
+Se estableció Concentration de 9-1_Site56B_I1_CalCurve_run_038 en "23.71"
+Se estableció IS Spike de 9-1_Site56B_I1_CalCurve_run_038 en "10"
+Se estableció SampleGroup de 9-1_Site56B_I2_CalCurve_run_088 en "I"
+Se estableció Concentration de 9-1_Site56B_I2_CalCurve_run_088 en "23.71"
+Se estableció IS Spike de 9-1_Site56B_I2_CalCurve_run_088 en "10"
+Se estableció SampleGroup de 9-1_Site56B_I3_CalCurve_run_130 en "I"
+Se estableció Concentration de 9-1_Site56B_I3_CalCurve_run_130 en "23.71"
+Se estableció IS Spike de 9-1_Site56B_I3_CalCurve_run_130 en "10"
+Se estableció SampleGroup de 9-1_Site56B_I4_CalCurve_run_170 en "I"
+Se estableció Concentration de 9-1_Site56B_I4_CalCurve_run_170 en "23.71"
+Se estableció IS Spike de 9-1_Site56B_I4_CalCurve_run_170 en "10"
+Se estableció SampleGroup de 9-1_Site56B_J1_CalCurve_run_039 en "J"
+Se estableció Concentration de 9-1_Site56B_J1_CalCurve_run_039 en "100"
+Se estableció IS Spike de 9-1_Site56B_J1_CalCurve_run_039 en "10"
+Se estableció SampleGroup de 9-1_Site56B_J2_CalCurve_run_091 en "J"
+Se estableció Concentration de 9-1_Site56B_J2_CalCurve_run_091 en "100"
+Se estableció IS Spike de 9-1_Site56B_J2_CalCurve_run_091 en "10"
+Se estableció SampleGroup de 9-1_Site56B_J3_CalCurve_run_131 en "J"
+Se estableció Concentration de 9-1_Site56B_J3_CalCurve_run_131 en "100"
+Se estableció IS Spike de 9-1_Site56B_J3_CalCurve_run_131 en "10"
+Se estableció SampleGroup de 9-1_Site56B_J4_CalCurve_run_171 en "J"
+Se estableció Concentration de 9-1_Site56B_J4_CalCurve_run_171 en "100"
+Se estableció IS Spike de 9-1_Site56B_J4_CalCurve_run_171 en "10"
+Extra Info: A	0	10
+A	0	10
+A	0	10
+A	0	10
+B	0.001	10
+B	0.001	10
+B	0.001	10
+B	0.001	10
+C	0.004	10
+C	0.004	10
+C	0.004	10
+C	0.004	10
+D	0.018	10
+D	0.018	10
+D	0.018	10
+D	0.018	10
+E	0.075	10
+E	0.075	10
+E	0.075	10
+E	0.075	10
+F	0.316	10
+F	0.316	10
+F	0.316	10
+F	0.316	10
+G	1.33	10
+G	1.33	10
+G	1.33	10
+G	1.33	10
+H	5.62	10
+H	5.62	10
+H	5.62	10
+H	5.62	10
+I	23.71	10
+I	23.71	10
+I	23.71	10
+I	23.71	10
+J	100	10
+J	100	10
+J	100	10
+J	100	10
+
+Nombre del informe = "Replicates"
+

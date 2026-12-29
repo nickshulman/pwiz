@@ -1,21 +1,21 @@
-Undo Redo : Added 29 peptide decoys using Reverse Sequence method
-Summary   : Added 29 peptide decoys using Reverse Sequence method
+Undo Redo : 29 peptides leurres ajoutés avec la méthode Séquence inversée
+Summary   : 29 peptides leurres ajoutés avec la méthode Séquence inversée
 All Info  :
-Added 29 peptide decoys using Reverse Sequence method
+29 peptides leurres ajoutés avec la méthode Séquence inversée
 
-Undo Redo : Imported results from 5 files
-Summary   : Imported results from 5 files
+Undo Redo : Résultats importés depuis 5 fichiers
+Summary   : Résultats importés depuis 5 fichiers
 All Info  :
-Imported results from 5 files
-Import results settings > File names : contains "olgas_S130501_006_StC-DosR_B2.wiff"
-Import results settings > File names : contains "olgas_S130501_007_StC-DosR_C2.wiff"
-Import results settings > File names : contains "olgas_S130501_008_StC-DosR_A4.wiff"
-Import results settings > File names : contains "olgas_S130501_009_StC-DosR_B4.wiff"
-Import results settings > File names : contains "olgas_S130501_010_StC-DosR_C4.wiff"
-Import results settings > Add one new replicate is True
-Import results settings > Files to import simultaneously is "Many"
-Import results settings > Removed prefix is "olgas_S130501_0"
-Extra Info: File names = 
+Résultats importés depuis 5 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "olgas_S130501_006_StC-DosR_B2.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "olgas_S130501_007_StC-DosR_C2.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "olgas_S130501_008_StC-DosR_A4.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "olgas_S130501_009_StC-DosR_B4.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "olgas_S130501_010_StC-DosR_C4.wiff"
+Paramètres d'importation des résultats > Ajouter un nouveau réplicat : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Paramètres d'importation des résultats > Préfixe supprimé : "olgas_S130501_0"
+Extra Info: Noms des fichiers = 
 [
     "olgas_S130501_006_StC-DosR_B2.wiff",
     "olgas_S130501_007_StC-DosR_C2.wiff",
@@ -23,277 +23,277 @@ Extra Info: File names =
     "olgas_S130501_009_StC-DosR_B4.wiff",
     "olgas_S130501_010_StC-DosR_C4.wiff"
 ],
-Add one new replicate = True,
-Files to import simultaneously = "Many",
-Removed prefix = "olgas_S130501_0"
+Ajouter un nouveau réplicat = True,
+Fichiers à importer simultanément = "Beaucoup",
+Préfixe supprimé = "olgas_S130501_0"
 
-Undo Redo : Set standard type for IPVDSIYSPVLK
-Summary   : Targets > PosCtrl > IPVDSIYSPVLK > Standard type changed from Missing to "QC"
+Undo Redo : Type d'étalon défini pour IPVDSIYSPVLK
+Summary   : Cibles > PosCtrl > IPVDSIYSPVLK > Type d'étalon : valeur changée de Manquants à "QC"
 All Info  :
-Set standard type for IPVDSIYSPVLK
-Targets > PosCtrl > IPVDSIYSPVLK > Standard type changed from Missing to "QC"
+Type d'étalon défini pour IPVDSIYSPVLK
+Cibles > PosCtrl > IPVDSIYSPVLK > Type d'étalon : valeur changée de Manquants à "QC"
 
-Undo Redo : Set standard type for YFNDGDIVEGTIVK
-Summary   : Targets > PosCtrl > YFNDGDIVEGTIVK > Standard type changed from Missing to "QC"
+Undo Redo : Type d'étalon défini pour YFNDGDIVEGTIVK
+Summary   : Cibles > PosCtrl > YFNDGDIVEGTIVK > Type d'étalon : valeur changée de Manquants à "QC"
 All Info  :
-Set standard type for YFNDGDIVEGTIVK
-Targets > PosCtrl > YFNDGDIVEGTIVK > Standard type changed from Missing to "QC"
+Type d'étalon défini pour YFNDGDIVEGTIVK
+Cibles > PosCtrl > YFNDGDIVEGTIVK > Type d'étalon : valeur changée de Manquants à "QC"
 
-Undo Redo : Set standard type for DFDSLGTLR
-Summary   : Targets > PosCtrl > DFDSLGTLR > Standard type changed from Missing to "QC"
+Undo Redo : Type d'étalon défini pour DFDSLGTLR
+Summary   : Cibles > PosCtrl > DFDSLGTLR > Type d'étalon : valeur changée de Manquants à "QC"
 All Info  :
-Set standard type for DFDSLGTLR
-Targets > PosCtrl > DFDSLGTLR > Standard type changed from Missing to "QC"
+Type d'étalon défini pour DFDSLGTLR
+Cibles > PosCtrl > DFDSLGTLR > Type d'étalon : valeur changée de Manquants à "QC"
 
-Undo Redo : Set standard type for R.GGYAGMLVGSVGETVAQLAR.T [267, 286]
-Summary   : Targets > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Standard type changed from Missing to "QC"
+Undo Redo : Type d'étalon défini pour R.GGYAGMLVGSVGETVAQLAR.T [267, 286]
+Summary   : Cibles > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Type d'étalon : valeur changée de Manquants à "QC"
 All Info  :
-Set standard type for R.GGYAGMLVGSVGETVAQLAR.T [267, 286]
-Targets > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Standard type changed from Missing to "QC"
+Type d'étalon défini pour R.GGYAGMLVGSVGETVAQLAR.T [267, 286]
+Cibles > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Type d'étalon : valeur changée de Manquants à "QC"
 
-Undo Redo : Deleted target iRTpeptides > LGGNEQVTR
-Summary   : Deleted target iRTpeptides > LGGNEQVTR
+Undo Redo : Cible iRTpeptides > LGGNEQVTR supprimée
+Summary   : Cible iRTpeptides > LGGNEQVTR supprimée
 All Info  :
-Deleted target iRTpeptides > LGGNEQVTR
+Cible iRTpeptides > LGGNEQVTR supprimée
 
-Undo Redo : Deleted target Decoys > GGYAGMLVGSVGETVAQLAR
-Summary   : Deleted target Decoys > GGYAGMLVGSVGETVAQLAR
+Undo Redo : Cible Decoys > GGYAGMLVGSVGETVAQLAR supprimée
+Summary   : Cible Decoys > GGYAGMLVGSVGETVAQLAR supprimée
 All Info  :
-Deleted target Decoys > GGYAGMLVGSVGETVAQLAR
+Cible Decoys > GGYAGMLVGSVGETVAQLAR supprimée
 
-Undo Redo : Reintegrated peaks using "test1"
-Summary   : Reintegrated peaks using "test1"
+Undo Redo : Pics réintégrés à l'aide de "test1"
+Summary   : Pics réintégrés à l'aide de "test1"
 All Info  :
-Reintegrated peaks using "test1"
-Reintegrate > Peak scoring model is "test1"
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Intensity", Weight = "-0,109478368757285", Percentage Contribution = "-0,03" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Retention time difference", Weight = "-0,768944435803533", Percentage Contribution = "0,067" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Library intensity dot-product", Weight = "1,91473907688983", Percentage Contribution = "0,071" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Shape (weighted)", Weight = "0,964669685201429", Percentage Contribution = "0,064" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Co-elution (weighted)", Weight = "0,02650942606722", Percentage Contribution = "-0,023" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Co-elution count", Weight = "0,182160083950605", Percentage Contribution = "0,062" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Signal to noise", Weight = "0,222905461284023", Percentage Contribution = "0,053" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference intensity dot-product", Weight = "0,552864109927935", Percentage Contribution = "0,023" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference shape (weighted)", Weight = "6,54328846588002", Percentage Contribution = "0,406" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference co-elution (weighted)", Weight = "-0,0356701324564961", Percentage Contribution = "0,028" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference co-elution count", Weight = "0,528459143213594", Percentage Contribution = "0,099" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Standard Intensity", Weight = "0,65850313905602", Percentage Contribution = "0,181" }
-Reintegrate > Peak scoring model > Use decoys is True
-Reintegrate > Peak scoring model > Uses second best peaks is False
-Reintegrate > Integrate all peaks is True
-Reintegrate > Overwrite manual integration is True
-Extra Info: Peak scoring model = "test1": 
+Pics réintégrés à l'aide de "test1"
+Réintégrer > Modèle de score des pics : "test1"
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Intensité", Poids = "-0,10947836875728521", Contribution en pourcentage = "-0,03" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Différence de temps de rétention", Poids = "-0,76894443580353344", Contribution en pourcentage = "0,067" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Produit scalaire des intensités de la bibliothèque", Poids = "1,91473907688983", Contribution en pourcentage = "0,071" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Forme (pondérée)", Poids = "0,96466968520142871", Contribution en pourcentage = "0,064" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Coélution (pondérée)", Poids = "0,026509426067219982", Contribution en pourcentage = "-0,023" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Nombre de coélutions", Poids = "0,18216008395060473", Contribution en pourcentage = "0,062" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Rapport signal sur bruit", Poids = "0,22290546128402258", Contribution en pourcentage = "0,053" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Produit scalaire des intensités de référence", Poids = "0,55286410992793522", Contribution en pourcentage = "0,023" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Forme de référence (pondérée)", Poids = "6,5432884658800239", Contribution en pourcentage = "0,406" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Coélution de référence (pondérée)", Poids = "-0,035670132456496063", Contribution en pourcentage = "0,028" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Nombre de coélutions de référence", Poids = "0,52845914321359422", Contribution en pourcentage = "0,099" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Intensité de l'étalon", Poids = "0,65850313905602031", Contribution en pourcentage = "0,181" }
+Réintégrer > Modèle de score des pics > Utiliser les leurres : True
+Réintégrer > Modèle de score des pics > Utilise les deuxièmes meilleurs pics : False
+Réintégrer > Intégrer tous les pics : True
+Réintégrer > Remplacer l'intégration manuelle : True
+Extra Info: Modèle de score des pics = "test1": 
 {
-    Feature scores = 
+    Scores des caractéristiques = 
     [
         {
-            Score Name = "Intensity",
-            Weight = "-0,109478368757285",
-            Percentage Contribution = "-0,03"
+            Nom du score = "Intensité",
+            Poids = "-0,10947836875728521",
+            Contribution en pourcentage = "-0,03"
         },
         {
-            Score Name = "Retention time difference",
-            Weight = "-0,768944435803533",
-            Percentage Contribution = "0,067"
+            Nom du score = "Différence de temps de rétention",
+            Poids = "-0,76894443580353344",
+            Contribution en pourcentage = "0,067"
         },
         {
-            Score Name = "Library intensity dot-product",
-            Weight = "1,91473907688983",
-            Percentage Contribution = "0,071"
+            Nom du score = "Produit scalaire des intensités de la bibliothèque",
+            Poids = "1,91473907688983",
+            Contribution en pourcentage = "0,071"
         },
         {
-            Score Name = "Shape (weighted)",
-            Weight = "0,964669685201429",
-            Percentage Contribution = "0,064"
+            Nom du score = "Forme (pondérée)",
+            Poids = "0,96466968520142871",
+            Contribution en pourcentage = "0,064"
         },
         {
-            Score Name = "Co-elution (weighted)",
-            Weight = "0,02650942606722",
-            Percentage Contribution = "-0,023"
+            Nom du score = "Coélution (pondérée)",
+            Poids = "0,026509426067219982",
+            Contribution en pourcentage = "-0,023"
         },
         {
-            Score Name = "Co-elution count",
-            Weight = "0,182160083950605",
-            Percentage Contribution = "0,062"
+            Nom du score = "Nombre de coélutions",
+            Poids = "0,18216008395060473",
+            Contribution en pourcentage = "0,062"
         },
         {
-            Score Name = "Signal to noise",
-            Weight = "0,222905461284023",
-            Percentage Contribution = "0,053"
+            Nom du score = "Rapport signal sur bruit",
+            Poids = "0,22290546128402258",
+            Contribution en pourcentage = "0,053"
         },
         {
-            Score Name = "Reference intensity dot-product",
-            Weight = "0,552864109927935",
-            Percentage Contribution = "0,023"
+            Nom du score = "Produit scalaire des intensités de référence",
+            Poids = "0,55286410992793522",
+            Contribution en pourcentage = "0,023"
         },
         {
-            Score Name = "Reference shape (weighted)",
-            Weight = "6,54328846588002",
-            Percentage Contribution = "0,406"
+            Nom du score = "Forme de référence (pondérée)",
+            Poids = "6,5432884658800239",
+            Contribution en pourcentage = "0,406"
         },
         {
-            Score Name = "Reference co-elution (weighted)",
-            Weight = "-0,0356701324564961",
-            Percentage Contribution = "0,028"
+            Nom du score = "Coélution de référence (pondérée)",
+            Poids = "-0,035670132456496063",
+            Contribution en pourcentage = "0,028"
         },
         {
-            Score Name = "Reference co-elution count",
-            Weight = "0,528459143213594",
-            Percentage Contribution = "0,099"
+            Nom du score = "Nombre de coélutions de référence",
+            Poids = "0,52845914321359422",
+            Contribution en pourcentage = "0,099"
         },
         {
-            Score Name = "Standard Intensity",
-            Weight = "0,65850313905602",
-            Percentage Contribution = "0,181"
+            Nom du score = "Intensité de l'étalon",
+            Poids = "0,65850313905602031",
+            Contribution en pourcentage = "0,181"
         }
     ],
-    Use decoys = True,
-    Uses second best peaks = False
+    Utiliser les leurres = True,
+    Utilise les deuxièmes meilleurs pics = False
 },
-Integrate all peaks = True,
-Overwrite manual integration = True
+Intégrer tous les pics = True,
+Remplacer l'intégration manuelle = True
 
-Undo Redo : Reintegrated peaks using "test1"
-Summary   : Reintegrated peaks using "test1"
+Undo Redo : Pics réintégrés à l'aide de "test1"
+Summary   : Pics réintégrés à l'aide de "test1"
 All Info  :
-Reintegrated peaks using "test1"
-Reintegrate > Peak scoring model is "test1"
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Intensity", Weight = "-0,109478368757285", Percentage Contribution = "-0,03" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Retention time difference", Weight = "-0,768944435803533", Percentage Contribution = "0,067" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Library intensity dot-product", Weight = "1,91473907688983", Percentage Contribution = "0,071" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Shape (weighted)", Weight = "0,964669685201429", Percentage Contribution = "0,064" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Co-elution (weighted)", Weight = "0,02650942606722", Percentage Contribution = "-0,023" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Co-elution count", Weight = "0,182160083950605", Percentage Contribution = "0,062" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Signal to noise", Weight = "0,222905461284023", Percentage Contribution = "0,053" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference intensity dot-product", Weight = "0,552864109927935", Percentage Contribution = "0,023" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference shape (weighted)", Weight = "6,54328846588002", Percentage Contribution = "0,406" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference co-elution (weighted)", Weight = "-0,0356701324564961", Percentage Contribution = "0,028" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Reference co-elution count", Weight = "0,528459143213594", Percentage Contribution = "0,099" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Standard Intensity", Weight = "0,65850313905602", Percentage Contribution = "0,181" }
-Reintegrate > Peak scoring model > Use decoys is True
-Reintegrate > Peak scoring model > Uses second best peaks is False
-Reintegrate > Only integrate significant q values is True
-Reintegrate > Q value cutoff is "0,001"
-Reintegrate > Overwrite manual integration is True
-Extra Info: Peak scoring model = "test1": 
+Pics réintégrés à l'aide de "test1"
+Réintégrer > Modèle de score des pics : "test1"
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Intensité", Poids = "-0,10947836875728521", Contribution en pourcentage = "-0,03" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Différence de temps de rétention", Poids = "-0,76894443580353344", Contribution en pourcentage = "0,067" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Produit scalaire des intensités de la bibliothèque", Poids = "1,91473907688983", Contribution en pourcentage = "0,071" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Forme (pondérée)", Poids = "0,96466968520142871", Contribution en pourcentage = "0,064" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Coélution (pondérée)", Poids = "0,026509426067219982", Contribution en pourcentage = "-0,023" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Nombre de coélutions", Poids = "0,18216008395060473", Contribution en pourcentage = "0,062" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Rapport signal sur bruit", Poids = "0,22290546128402258", Contribution en pourcentage = "0,053" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Produit scalaire des intensités de référence", Poids = "0,55286410992793522", Contribution en pourcentage = "0,023" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Forme de référence (pondérée)", Poids = "6,5432884658800239", Contribution en pourcentage = "0,406" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Coélution de référence (pondérée)", Poids = "-0,035670132456496063", Contribution en pourcentage = "0,028" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Nombre de coélutions de référence", Poids = "0,52845914321359422", Contribution en pourcentage = "0,099" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Intensité de l'étalon", Poids = "0,65850313905602031", Contribution en pourcentage = "0,181" }
+Réintégrer > Modèle de score des pics > Utiliser les leurres : True
+Réintégrer > Modèle de score des pics > Utilise les deuxièmes meilleurs pics : False
+Réintégrer > Intégrer uniquement les valeurs q significatives : True
+Réintégrer > Seuil de valeur q : "0,001"
+Réintégrer > Remplacer l'intégration manuelle : True
+Extra Info: Modèle de score des pics = "test1": 
 {
-    Feature scores = 
+    Scores des caractéristiques = 
     [
         {
-            Score Name = "Intensity",
-            Weight = "-0,109478368757285",
-            Percentage Contribution = "-0,03"
+            Nom du score = "Intensité",
+            Poids = "-0,10947836875728521",
+            Contribution en pourcentage = "-0,03"
         },
         {
-            Score Name = "Retention time difference",
-            Weight = "-0,768944435803533",
-            Percentage Contribution = "0,067"
+            Nom du score = "Différence de temps de rétention",
+            Poids = "-0,76894443580353344",
+            Contribution en pourcentage = "0,067"
         },
         {
-            Score Name = "Library intensity dot-product",
-            Weight = "1,91473907688983",
-            Percentage Contribution = "0,071"
+            Nom du score = "Produit scalaire des intensités de la bibliothèque",
+            Poids = "1,91473907688983",
+            Contribution en pourcentage = "0,071"
         },
         {
-            Score Name = "Shape (weighted)",
-            Weight = "0,964669685201429",
-            Percentage Contribution = "0,064"
+            Nom du score = "Forme (pondérée)",
+            Poids = "0,96466968520142871",
+            Contribution en pourcentage = "0,064"
         },
         {
-            Score Name = "Co-elution (weighted)",
-            Weight = "0,02650942606722",
-            Percentage Contribution = "-0,023"
+            Nom du score = "Coélution (pondérée)",
+            Poids = "0,026509426067219982",
+            Contribution en pourcentage = "-0,023"
         },
         {
-            Score Name = "Co-elution count",
-            Weight = "0,182160083950605",
-            Percentage Contribution = "0,062"
+            Nom du score = "Nombre de coélutions",
+            Poids = "0,18216008395060473",
+            Contribution en pourcentage = "0,062"
         },
         {
-            Score Name = "Signal to noise",
-            Weight = "0,222905461284023",
-            Percentage Contribution = "0,053"
+            Nom du score = "Rapport signal sur bruit",
+            Poids = "0,22290546128402258",
+            Contribution en pourcentage = "0,053"
         },
         {
-            Score Name = "Reference intensity dot-product",
-            Weight = "0,552864109927935",
-            Percentage Contribution = "0,023"
+            Nom du score = "Produit scalaire des intensités de référence",
+            Poids = "0,55286410992793522",
+            Contribution en pourcentage = "0,023"
         },
         {
-            Score Name = "Reference shape (weighted)",
-            Weight = "6,54328846588002",
-            Percentage Contribution = "0,406"
+            Nom du score = "Forme de référence (pondérée)",
+            Poids = "6,5432884658800239",
+            Contribution en pourcentage = "0,406"
         },
         {
-            Score Name = "Reference co-elution (weighted)",
-            Weight = "-0,0356701324564961",
-            Percentage Contribution = "0,028"
+            Nom du score = "Coélution de référence (pondérée)",
+            Poids = "-0,035670132456496063",
+            Contribution en pourcentage = "0,028"
         },
         {
-            Score Name = "Reference co-elution count",
-            Weight = "0,528459143213594",
-            Percentage Contribution = "0,099"
+            Nom du score = "Nombre de coélutions de référence",
+            Poids = "0,52845914321359422",
+            Contribution en pourcentage = "0,099"
         },
         {
-            Score Name = "Standard Intensity",
-            Weight = "0,65850313905602",
-            Percentage Contribution = "0,181"
+            Nom du score = "Intensité de l'étalon",
+            Poids = "0,65850313905602031",
+            Contribution en pourcentage = "0,181"
         }
     ],
-    Use decoys = True,
-    Uses second best peaks = False
+    Utiliser les leurres = True,
+    Utilise les deuxièmes meilleurs pics = False
 },
-Only integrate significant q values = True,
-Q value cutoff = "0,001",
-Overwrite manual integration = True
+Intégrer uniquement les valeurs q significatives = True,
+Seuil de valeur q = "0,001",
+Remplacer l'intégration manuelle = True
 
-Undo Redo : Reintegrated peaks using "testDIA"
-Summary   : Reintegrated peaks using "testDIA"
+Undo Redo : Pics réintégrés à l'aide de "testDIA"
+Summary   : Pics réintégrés à l'aide de "testDIA"
 All Info  :
-Reintegrated peaks using "testDIA"
-Reintegrate > Peak scoring model is "testDIA"
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Intensity", Weight = "0,290033468085838", Percentage Contribution = "0,067" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Shape (weighted)", Weight = "5,98411479906022", Percentage Contribution = "0,519" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Co-elution (weighted)", Weight = "-0,0623805713290799", Percentage Contribution = "0,103" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Co-elution count", Weight = "0,668140904775243", Percentage Contribution = "0,15" }
-Reintegrate > Peak scoring model > Feature scores : contains { Score Name = "Signal to noise", Weight = "0,796767785174247", Percentage Contribution = "0,161" }
-Reintegrate > Peak scoring model > Use decoys is False
-Reintegrate > Peak scoring model > Uses second best peaks is True
-Reintegrate > Integrate all peaks is True
-Reintegrate > Overwrite manual integration is True
-Extra Info: Peak scoring model = "testDIA": 
+Pics réintégrés à l'aide de "testDIA"
+Réintégrer > Modèle de score des pics : "testDIA"
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Intensité", Poids = "0,29003346808583763", Contribution en pourcentage = "0,067" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Forme (pondérée)", Poids = "5,9841147990602224", Contribution en pourcentage = "0,519" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Coélution (pondérée)", Poids = "-0,062380571329079877", Contribution en pourcentage = "0,103" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Nombre de coélutions", Poids = "0,668140904775243", Contribution en pourcentage = "0,15" }
+Réintégrer > Modèle de score des pics > Scores des caractéristiques : contient { Nom du score = "Rapport signal sur bruit", Poids = "0,796767785174247", Contribution en pourcentage = "0,161" }
+Réintégrer > Modèle de score des pics > Utiliser les leurres : False
+Réintégrer > Modèle de score des pics > Utilise les deuxièmes meilleurs pics : True
+Réintégrer > Intégrer tous les pics : True
+Réintégrer > Remplacer l'intégration manuelle : True
+Extra Info: Modèle de score des pics = "testDIA": 
 {
-    Feature scores = 
+    Scores des caractéristiques = 
     [
         {
-            Score Name = "Intensity",
-            Weight = "0,290033468085838",
-            Percentage Contribution = "0,067"
+            Nom du score = "Intensité",
+            Poids = "0,29003346808583763",
+            Contribution en pourcentage = "0,067"
         },
         {
-            Score Name = "Shape (weighted)",
-            Weight = "5,98411479906022",
-            Percentage Contribution = "0,519"
+            Nom du score = "Forme (pondérée)",
+            Poids = "5,9841147990602224",
+            Contribution en pourcentage = "0,519"
         },
         {
-            Score Name = "Co-elution (weighted)",
-            Weight = "-0,0623805713290799",
-            Percentage Contribution = "0,103"
+            Nom du score = "Coélution (pondérée)",
+            Poids = "-0,062380571329079877",
+            Contribution en pourcentage = "0,103"
         },
         {
-            Score Name = "Co-elution count",
-            Weight = "0,668140904775243",
-            Percentage Contribution = "0,15"
+            Nom du score = "Nombre de coélutions",
+            Poids = "0,668140904775243",
+            Contribution en pourcentage = "0,15"
         },
         {
-            Score Name = "Signal to noise",
-            Weight = "0,796767785174247",
-            Percentage Contribution = "0,161"
+            Nom du score = "Rapport signal sur bruit",
+            Poids = "0,796767785174247",
+            Contribution en pourcentage = "0,161"
         }
     ],
-    Use decoys = False,
-    Uses second best peaks = True
+    Utiliser les leurres = False,
+    Utilise les deuxièmes meilleurs pics = True
 },
-Integrate all peaks = True,
-Overwrite manual integration = True
+Intégrer tous les pics = True,
+Remplacer l'intégration manuelle = True
 

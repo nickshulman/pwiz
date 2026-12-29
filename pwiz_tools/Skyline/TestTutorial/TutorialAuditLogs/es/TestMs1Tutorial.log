@@ -1,0 +1,193 @@
+Undo Redo : Se agregó la biblioteca espectral "Ms1FilterTutorial"
+Summary   : Se agregó la biblioteca espectral "Ms1FilterTutorial"
+All Info  :
+Se agregó la biblioteca espectral "Ms1FilterTutorial"
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "100803_0001_MCF7_TiB_L.group.xml", Tipo de puntuación = "Confianza de ProteinPilot", Umbral de puntuación = "0,95" }
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "100803_0005b_MCF7_TiTip3.group.xml", Tipo de puntuación = "Confianza de ProteinPilot", Umbral de puntuación = "0,95" }
+Crear biblioteca espectral > Péptidos estándar de iRT es Ninguno
+Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Crear biblioteca espectral > Flujo de trabajo es "DDA con filtrado de MS1"
+Crear biblioteca espectral > Tipo de archivo de entrada es "Resultados de búsqueda (crear biblioteca directamente)"
+Extra Info: Archivos de búsqueda = 
+[
+    {
+        Archivo = "100803_0001_MCF7_TiB_L.group.xml",
+        Tipo de puntuación = "Confianza de ProteinPilot",
+        Umbral de puntuación = "0,95"
+    },
+    {
+        Archivo = "100803_0005b_MCF7_TiTip3.group.xml",
+        Tipo de puntuación = "Confianza de ProteinPilot",
+        Umbral de puntuación = "0,95"
+    }
+],
+Péptidos estándar de iRT = Ninguno,
+Incluir coincidencias ambiguas = False,
+Filtrar por péptidos del documento = False,
+Flujo de trabajo = "DDA con filtrado de MS1",
+Tipo de archivo de entrada = "Resultados de búsqueda (crear biblioteca directamente)"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "100803_0001_MCF7_TiB_L.wiff"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "100803_0005b_MCF7_TiTip3.wiff"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Extraer cromatogramas > Prefijo quitado es "100803_000"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Oxidation (M) = M[16]"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Phospho (ST) = S, T[80]"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Phospho (Y) = Y[80]"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos isotópicos incluidos es "Recuento"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos es "3"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de precursores es "TOF"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Poder de resolución es "10000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Predeterminado"
+Importar búsqueda de péptidos > Importar FASTA > Máx. de cortes omitidos es "2"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "11_proteins.fasta"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "11"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "46"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "11"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "50"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "100803_0001_MCF7_TiB_L.wiff",
+        "100803_0005b_MCF7_TiTip3.wiff"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "100803_000"
+},
+Agregar modificaciones = 
+{
+    Modificaciones agregadas = 
+    [
+        "Oxidation (M) = M[16]",
+        "Phospho (ST) = S, T[80]",
+        "Phospho (Y) = Y[80]"
+    ]
+},
+Establecer configuración de barrido completo = 
+{
+    Picos isotópicos incluidos = "Recuento",
+    Picos = "3",
+    Analizador de masas de precursores = "TOF",
+    Poder de resolución = "10000",
+    Enriquecimiento del marcaje isotópico = "Predeterminado"
+},
+Importar FASTA = 
+{
+    Máx. de cortes omitidos = "2",
+    Archivo FASTA = "11_proteins.fasta"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "11",
+    Péptidos asignados = "46",
+    Dianas proteicas = "11",
+    Dianas peptídicas = "50"
+}
+
+Undo Redo : Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++
+Summary   : Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++
+All Info  :
+Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++
+Se cambió el tiempo inicial de todos los picos de sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++ en "1_MCF7_TiB_L" de 38,88 a 38,79
+Se cambió el tiempo final de todos los picos de sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++ en "1_MCF7_TiB_L" de 39,21 a 39,39
+
+Undo Redo : Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Summary   : Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+All Info  :
+Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Se cambió el tiempo inicial de todos los picos de sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ en "1_MCF7_TiB_L" de 36,79 a 36,50
+Se cambió el tiempo final de todos los picos de sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ en "1_MCF7_TiB_L" de 37,36 a 38,00
+
+Undo Redo : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "1_MCF7_TiB_L" en 40,5
+Summary   : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "1_MCF7_TiB_L" en 40,5
+All Info  :
+Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "1_MCF7_TiB_L" en 40,5
+
+Undo Redo : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "5b_MCF7_TiTip3" en 40,8
+Summary   : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "5b_MCF7_TiTip3" en 40,8
+All Info  :
+Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "5b_MCF7_TiTip3" en 40,8
+
+Undo Redo : Se seleccionaron 5 elementos secundarios para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Summary   : Se seleccionaron 5 elementos secundarios para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+All Info  :
+Se seleccionaron 5 elementos secundarios para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Se seleccionó el elemento secundario precursor - 732,3099+++ (irank 2) para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Se seleccionó el elemento secundario precursor [M+1] - 732,6442+++ (irank 1) para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Se seleccionó el elemento secundario precursor [M+2] - 732,9785+++ (irank 3) para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Se seleccionó el elemento secundario precursor [M+3] - 733,3127+++ (irank 4) para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+Se seleccionó el elemento secundario precursor [M+4] - 733,6468+++ (irank 5) para sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++
+
+Undo Redo : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "1_MCF7_TiB_L" en 37,0
+Summary   : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "1_MCF7_TiB_L" en 37,0
+All Info  :
+Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "1_MCF7_TiB_L" en 37,0
+
+Undo Redo : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "5b_MCF7_TiTip3" en 37,4
+Summary   : Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "5b_MCF7_TiTip3" en 37,4
+All Info  :
+Se seleccionó el pico sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (omitidos 1) > 732,3099+++ > precursor - 732,3099+++ (irank 2) en "5b_MCF7_TiTip3" en 37,4
+
+Undo Redo : Se seleccionaron 5 elementos secundarios para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Summary   : Se seleccionaron 5 elementos secundarios para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+All Info  :
+Se seleccionaron 5 elementos secundarios para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Se seleccionó el elemento secundario precursor - 693,2957+++ (irank 1) para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Se seleccionó el elemento secundario precursor [M+1] - 693,6300+++ (irank 2) para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Se seleccionó el elemento secundario precursor [M+2] - 693,9643+++ (irank 3) para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Se seleccionó el elemento secundario precursor [M+3] - 694,2985+++ (irank 4) para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Se seleccionó el elemento secundario precursor [M+4] - 694,6326+++ (irank 5) para sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+
+Undo Redo : Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Summary   : Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+All Info  :
+Se cambiaron los límites del pico de sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++
+Se cambió el tiempo inicial de todos los picos de sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++ en "5b_MCF7_TiTip3" de 37,34 a 37,34
+Se cambió el tiempo final de todos los picos de sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (omitidos 1) > 693,2957+++ en "5b_MCF7_TiTip3" de 39,33 a 38,07
+
+Undo Redo : Se seleccionaron 6 elementos secundarios para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+Summary   : Se seleccionaron 6 elementos secundarios para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+All Info  :
+Se seleccionaron 6 elementos secundarios para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+Se seleccionó el elemento secundario precursor - 838,3391+++ (irank 2) para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+Se seleccionó el elemento secundario precursor [M+1] - 838,6734+++ (irank 1) para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+Se seleccionó el elemento secundario precursor [M+2] - 839,0077+++ (irank 3) para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+Se seleccionó el elemento secundario precursor [M+3] - 839,3419+++ (irank 4) para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+Se seleccionó el elemento secundario precursor [M+4] - 839,6761+++ (irank 5) para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+Se seleccionó el elemento secundario precursor [M+5] - 840,0103+++ (irank 6) para sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (omitidos 1) > 838,3391+++
+
+Undo Redo : Se seleccionaron 8 elementos secundarios para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Summary   : Se seleccionaron 8 elementos secundarios para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+All Info  :
+Se seleccionaron 8 elementos secundarios para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor - 1065,9279++++ (irank 5) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor [M+1] - 1066,1786++++ (irank 2) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor [M+2] - 1066,4293++++ (irank 1) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor [M+3] - 1066,6800++++ (irank 3) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor [M+4] - 1066,9306++++ (irank 4) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor [M+5] - 1067,1813++++ (irank 6) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor [M+6] - 1067,4320++++ (irank 7) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+Se seleccionó el elemento secundario precursor [M+7] - 1067,6826++++ (irank 8) para sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (omitidos 2) > 1065,9279++++
+
+Undo Redo : Configuración de péptidos -- Predicción > Ventana de tiempo se cambió a "10"
+Summary   : Configuración > Configuración de péptidos -- Predicción > Ventana de tiempo se cambió a "10"
+All Info  :
+Configuración de péptidos -- Predicción > Ventana de tiempo se cambió a "10"
+Configuración > Configuración de péptidos -- Predicción > Ventana de tiempo se cambió de "2" a "10"
+

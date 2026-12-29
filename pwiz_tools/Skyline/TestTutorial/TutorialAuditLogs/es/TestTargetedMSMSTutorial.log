@@ -1,0 +1,269 @@
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion se cambió de "y, b" a "y, b, p"
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion de moléculas se cambió de "f" a "f, p"
+Configuración > Configuración de transiciones -- Biblioteca > Tolerancia de coincidencia de iones se cambió de "0,5" m/z a "0,7" m/z
+Configuración > Configuración de transiciones -- Barrido completo > Método de adquisición se cambió de "Ninguno" a "PRM"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de productos se cambió de "Ninguno" a "QIT"
+Configuración > Configuración de transiciones -- Barrido completo > Resolución se cambió de Faltante a "0,7"
+Configuración > Configuración de transiciones -- Barrido completo > Picos isotópicos incluidos se cambió de "Ninguno" a "Recuento"
+Configuración > Configuración de transiciones -- Barrido completo > Picos se cambió de Faltante a "1"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de precursores se cambió de "Ninguno" a "QIT"
+Configuración > Configuración de transiciones -- Barrido completo > Resolución se cambió de Faltante a "0,7"
+Configuración > Configuración de transiciones -- Barrido completo > Longitud del filtro de tiempo de retención se cambió de "5" a "2"
+
+Undo Redo : Se seleccionaron 7 elementos secundarios para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Summary   : Se seleccionaron 7 elementos secundarios para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+All Info  :
+Se seleccionaron 7 elementos secundarios para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Se seleccionó el elemento secundario precursor - 582,3190++ para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Se seleccionó el elemento secundario V [y9] - 1050,5466+ (rango 15) para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Se seleccionó el elemento secundario N [y8] - 951,4782+ (rango 1) para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Se seleccionó el elemento secundario E [y7] - 837,4353+ (rango 4) para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Se seleccionó el elemento secundario L [y6] - 708,3927+ (rango 2) para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Se seleccionó el elemento secundario T [y5] - 595,3086+ (rango 3) para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+Se seleccionó el elemento secundario A [b9] - 1017,5251+ (rango 11) para sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++
+
+Undo Redo : Se seleccionaron 14 elementos secundarios para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Summary   : Se seleccionaron 14 elementos secundarios para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+All Info  :
+Se seleccionaron 14 elementos secundarios para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario precursor - 473,9027+++ para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario F [y7] - 868,3869+ (rango 21) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario G [y6] - 721,3185+ (rango 1) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario D [y5] - 664,2971+ (rango 10) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario E [y4] - 549,2701+ (rango 5) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario L [y3] - 420,2275+ (rango 3) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario L [y11] - 444,8921+++ para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario L [b5] - 552,3140+ (rango 8) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario F [b6] - 699,3824+ (rango 6) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario G [b7] - 756,4039+ (rango 15) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario E [b9] - 1000,4734+ para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario E [b9] - 500,7404++ (rango 12) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario L [b10] - 557,2824++ (rango 22) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+Se seleccionó el elemento secundario C [b11] - 637,2977++ (rango 16) para sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++
+
+Undo Redo : Se seleccionaron 9 elementos secundarios para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Summary   : Se seleccionaron 9 elementos secundarios para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+All Info  :
+Se seleccionaron 9 elementos secundarios para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario precursor - 722,3247++ para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario C [y10] - 1167,4946+ (rango 2) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario D [y9] - 1007,4640+ (rango 3) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario N [y8] - 892,4371+ (rango 5) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario Q [y7] - 778,3941+ (rango 9) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario I [y11] - 640,7930++ (rango 13) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario C [y10] - 584,2510++ (rango 1) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario I [b9] - 1123,4725+ (rango 7) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+Se seleccionó el elemento secundario S [b11] - 649,2719++ (rango 21) para sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++
+
+Undo Redo : Se seleccionaron 8 elementos secundarios para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Summary   : Se seleccionaron 8 elementos secundarios para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+All Info  :
+Se seleccionaron 8 elementos secundarios para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario precursor - 653,3617++ para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario L [y10] - 1168,6572+ (rango 9) para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario V [y9] - 1055,5732+ (rango 1) para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario D [y8] - 956,5047+ (rango 3) para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario E [y7] - 841,4778+ (rango 5) para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario P [y6] - 712,4352+ (rango 4) para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario D [b4] - 465,2456+ (rango 7) para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+Se seleccionó el elemento secundario E [b5] - 594,2882+ (rango 6) para sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++
+
+Undo Redo : Se seleccionaron 7 elementos secundarios para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Summary   : Se seleccionaron 7 elementos secundarios para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+All Info  :
+Se seleccionaron 7 elementos secundarios para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Se seleccionó el elemento secundario precursor - 820,4725++ para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Se seleccionó el elemento secundario P [y13] - 1412,7744+ (rango 7) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Se seleccionó el elemento secundario V [y11] - 1187,6630+ (rango 4) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Se seleccionó el elemento secundario S [y10] - 1088,5946+ (rango 3) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Se seleccionó el elemento secundario P [y8] - 900,5149+ (rango 2) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Se seleccionó el elemento secundario V [y14] - 756,4250++ (rango 5) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+Se seleccionó el elemento secundario P [y13] - 706,8908++ (rango 1) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 820,4725++
+
+Undo Redo : Se seleccionaron 9 elementos secundarios para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Summary   : Se seleccionaron 9 elementos secundarios para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+All Info  :
+Se seleccionaron 9 elementos secundarios para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario precursor - 547,3174+++ para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario V [y5] - 589,3304+ (rango 3) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario E [y4] - 490,2620+ (rango 1) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario P [y8] - 450,7611++ (rango 4) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario S [b6] - 639,3824+ (rango 18) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario T [b7] - 740,4301+ (rango 7) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario L [b10] - 526,3109++ (rango 2) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario V [b11] - 575,8452++ (rango 5) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+Se seleccionó el elemento secundario E [b12] - 640,3665++ (rango 8) para sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (omitidos 1) > 547,3174+++
+
+Undo Redo : Se seleccionaron 8 elementos secundarios para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Summary   : Se seleccionaron 8 elementos secundarios para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+All Info  :
+Se seleccionaron 8 elementos secundarios para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario precursor - 523,7745++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario V [y6] - 775,4137+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario P [y2] - 263,1390+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario R [y7] - 466,2611++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario I [b5] - 647,3511+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario H [b6] - 784,4100+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario H [b6] - 392,7087++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+Se seleccionó el elemento secundario P [b7] - 441,2350++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 523,7745++
+
+Undo Redo : Se seleccionaron 8 elementos secundarios para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Summary   : Se seleccionaron 8 elementos secundarios para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+All Info  :
+Se seleccionaron 8 elementos secundarios para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario precursor - 563,7577++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario V [y6] - 855,3801+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario P [y2] - 263,1390+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario R [y7] - 506,2442++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario I [b5] - 727,3175+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario H [b6] - 864,3764+ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario H [b6] - 432,6918++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+Se seleccionó el elemento secundario P [b7] - 481,2182++ para sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (omitidos 1) > 563,7577++
+
+Undo Redo : Se seleccionaron 8 elementos secundarios para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Summary   : Se seleccionaron 8 elementos secundarios para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+All Info  :
+Se seleccionaron 8 elementos secundarios para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario precursor - 417,8946+++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario D [y4] - 455,1885+ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario P [y3] - 340,1615+ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario K [y10] - 569,7962++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario N [y9] - 505,7487++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario L [y8] - 448,7272++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario Q [b5] - 597,3719+ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+Se seleccionó el elemento secundario P [b9] - 505,2875++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 417,8946+++
+
+Undo Redo : Se seleccionaron 10 elementos secundarios para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Summary   : Se seleccionaron 10 elementos secundarios para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+All Info  :
+Se seleccionaron 10 elementos secundarios para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario precursor - 444,5500+++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario D [y4] - 455,1885+ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario P [y3] - 340,1615+ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario K [y10] - 609,7794++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario N [y9] - 545,7319++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario L [y8] - 488,7104++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario K [y10] - 406,8553+++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario Q [b5] - 597,3719+ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario D [b8] - 496,7443++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+Se seleccionó el elemento secundario P [b9] - 545,2706++ para sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (omitidos 1) > 444,5500+++
+
+Undo Redo : Se agregó la biblioteca espectral "BSA_Protea_label_free_meth3"
+Summary   : Se agregó la biblioteca espectral "BSA_Protea_label_free_meth3"
+All Info  :
+Se agregó la biblioteca espectral "BSA_Protea_label_free_meth3"
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml", Tipo de puntuación = "Valor q de Percolator", Umbral de puntuación = "0,01" }
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml", Tipo de puntuación = "Valor q de Percolator", Umbral de puntuación = "0,01" }
+Crear biblioteca espectral > Péptidos estándar de iRT es Ninguno
+Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Crear biblioteca espectral > Filtrar por péptidos del documento es True
+Crear biblioteca espectral > Flujo de trabajo es "PRM"
+Crear biblioteca espectral > Tipo de archivo de entrada es "Resultados de búsqueda (crear biblioteca directamente)"
+Extra Info: Archivos de búsqueda = 
+[
+    {
+        Archivo = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml",
+        Tipo de puntuación = "Valor q de Percolator",
+        Umbral de puntuación = "0,01"
+    },
+    {
+        Archivo = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml",
+        Tipo de puntuación = "Valor q de Percolator",
+        Umbral de puntuación = "0,01"
+    }
+],
+Péptidos estándar de iRT = Ninguno,
+Incluir coincidencias ambiguas = False,
+Filtrar por péptidos del documento = True,
+Flujo de trabajo = "PRM",
+Tipo de archivo de entrada = "Resultados de búsqueda (crear biblioteca directamente)"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Extraer cromatogramas > Prefijo quitado es "klc_20100329v_Protea_Peptide_Curve_"
+Importar búsqueda de péptidos > Extraer cromatogramas > Sufijo quitado es "_uL_tech1"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Inicio de selección de iones producto es "ion 1"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Fin de selección de iones producto es "último ion"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML",
+        "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "klc_20100329v_Protea_Peptide_Curve_",
+    Sufijo quitado = "_uL_tech1"
+},
+Establecer configuración de transiciones = 
+{
+    Seleccionar mín. de iones producto = "6",
+    Inicio de selección de iones producto = "ion 1",
+    Fin de selección de iones producto = "último ion"
+}
+
+Undo Redo : Se importaron resultados de "6-BSA-500fmol.mzML"
+Summary   : Se importaron resultados de "6-BSA-500fmol.mzML"
+All Info  :
+Se importaron resultados de "6-BSA-500fmol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "6-BSA-500fmol.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "6-BSA-500fmol.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion se cambió de "y, b" a "y, b, p"
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion de moléculas se cambió de "f" a "f, p"
+Configuración > Configuración de transiciones -- Barrido completo > Método de adquisición se cambió de "Ninguno" a "PRM"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de productos se cambió de "Ninguno" a "Centroide"
+Configuración > Configuración de transiciones -- Barrido completo > Exactitud de masa se cambió de Faltante a "20"
+Configuración > Configuración de transiciones -- Barrido completo > Picos isotópicos incluidos se cambió de "Ninguno" a "Recuento"
+Configuración > Configuración de transiciones -- Barrido completo > Picos se cambió de Faltante a "3"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de precursores se cambió de "Ninguno" a "Centroide"
+Configuración > Configuración de transiciones -- Barrido completo > Exactitud de masa se cambió de Faltante a "20"
+Configuración > Configuración de transiciones -- Barrido completo > Enriquecimiento del marcaje isotópico se cambió de Faltante a "Predeterminado"
+Configuración > Configuración de transiciones -- Barrido completo > Tipo de filtro de tiempo de retención se cambió de "Usar solo barridos dentro del intervalo de tiempo de las identificaciones MS/MS" a "Incluir todos los barridos coincidentes"
+Configuración > Configuración de transiciones -- Barrido completo > Longitud del filtro de tiempo de retención se cambió de "5" a "0"
+
+Undo Redo : Se importaron resultados de 6 archivos
+Summary   : Se importaron resultados de 6 archivos
+All Info  :
+Se importaron resultados de 6 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "1-BSA-50amol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "2-BSA-100amol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "3-BSA-1fmol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "4-BSA-10fmol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "5-BSA-100fmol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "6-BSA-500fmol.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "1-BSA-50amol.mzML",
+    "2-BSA-100amol.mzML",
+    "3-BSA-1fmol.mzML",
+    "4-BSA-10fmol.mzML",
+    "5-BSA-100fmol.mzML",
+    "6-BSA-500fmol.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+

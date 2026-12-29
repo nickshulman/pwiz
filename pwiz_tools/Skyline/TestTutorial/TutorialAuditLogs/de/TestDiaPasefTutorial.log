@@ -1,0 +1,330 @@
+Undo Redo : Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Summary   : Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+All Info  :
+Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+
+Undo Redo : Spektralbibliothek "DIA-PASEF-tutorial" hinzugefügt
+Summary   : Spektralbibliothek "DIA-PASEF-tutorial" hinzugefügt
+All Info  :
+Spektralbibliothek "DIA-PASEF-tutorial" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "interact.pep.xml", Score-Typ = "PeptideProphet-Konfidenz", Score-Schwellenwert = "0,95" }
+Spektralbibliothek erstellen > iRT-Standardpeptide ist "Automatisch"
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Spektralbibliothek erstellen > Workflow ist "DIA"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "interact.pep.xml",
+        Score-Typ = "PeptideProphet-Konfidenz",
+        Score-Schwellenwert = "0,95"
+    }
+],
+iRT-Standardpeptide = "Automatisch",
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentpeptiden filtern = False,
+Workflow = "DIA",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "A210331_bcc_1180_lfqbA_17min_dia_200ng.d"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "A210331_bcc_1181_lfqbB_17min_dia_200ng.d"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "A210331_bcc_1182_lfqbA_17min_dia_200ng.d"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "A210331_bcc_1183_lfqbB_17min_dia_200ng.d"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "A210331_bcc_1184_lfqbA_17min_dia_200ng.d"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "A210331_bcc_1185_lfqbB_17min_dia_200ng.d"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "A210331_bcc_118"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Suffix ist "_17min_dia_200ng"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Vorläuferladungen ist "2, 3, 4"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ionenladungen ist "1, 2"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ionentypen ist "y, b"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > DIA-Vorläuferfenster zum Ausschluss verwenden ist True
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Toleranz für Ionenzuordnung ist "0,05" m/z
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Min. Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Beginn der Fragmentionenauswahl ist "Ion 3"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ende der Fragmentionenauswahl ist "letztes Ion"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Max. Ionen-m/z ist "2000"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Aufnahmemethode ist "DIA"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema ist "diaPASEF (24 fixed)"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "400", Ende = "425" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "425", Ende = "450" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "450", Ende = "475" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "475", Ende = "500" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "500", Ende = "525" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "525", Ende = "550" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "550", Ende = "575" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "575", Ende = "600" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "600", Ende = "625" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "625", Ende = "650" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "650", Ende = "675" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "675", Ende = "700" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "700", Ende = "725" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "725", Ende = "750" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "750", Ende = "775" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "775", Ende = "800" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "800", Ende = "825" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "825", Ende = "850" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "850", Ende = "875" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "875", Ende = "900" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "900", Ende = "925" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "925", Ende = "950" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "950", Ende = "975" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "975", Ende = "1000" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Fragment-Massenanalysator ist "Centroidiert"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Massengenauigkeit ist "20"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Typ des Retentionszeitfilters ist "Nur Scans im Zeitfenster der vorhergesagten RT verwenden"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "target_protein_sequences.fasta"
+Peptidsuche importieren > FASTA importieren > Decoy-Generierungsmethode ist "Sequenz mischen"
+Peptidsuche importieren > FASTA importieren > Decoys pro Target ist "1"
+Peptidsuche importieren > FASTA importieren > mProphet-Modell automatisch trainieren ist True
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Zwischen Proteinen dupliziert"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "10"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "30"
+Peptidsuche importieren > Proteine zuordnen > Nicht zugeordnete Proteine ist "2"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "10"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "30"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "A210331_bcc_1180_lfqbA_17min_dia_200ng.d",
+        "A210331_bcc_1181_lfqbB_17min_dia_200ng.d",
+        "A210331_bcc_1182_lfqbA_17min_dia_200ng.d",
+        "A210331_bcc_1183_lfqbB_17min_dia_200ng.d",
+        "A210331_bcc_1184_lfqbA_17min_dia_200ng.d",
+        "A210331_bcc_1185_lfqbB_17min_dia_200ng.d"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "A210331_bcc_118",
+    Entferntes Suffix = "_17min_dia_200ng"
+},
+Übergangseinstellungen konfigurieren = 
+{
+    Vorläuferladungen = "2, 3, 4",
+    Ionenladungen = "1, 2",
+    Ionentypen = "y, b",
+    DIA-Vorläuferfenster zum Ausschluss verwenden = True,
+    Toleranz für Ionenzuordnung = "0,05" m/z,
+    Min. Fragmentionen auswählen = "6",
+    Fragmentionen auswählen = "6",
+    Beginn der Fragmentionenauswahl = "Ion 3",
+    Ende der Fragmentionenauswahl = "letztes Ion",
+    Max. Ionen-m/z = "2000"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Aufnahmemethode = "DIA",
+    Isolationsschema = "diaPASEF (24 fixed)": 
+{
+        Vordefinierte Isolationsfenster = 
+        [
+            {
+                Start = "400",
+                Ende = "425"
+            },
+            {
+                Start = "425",
+                Ende = "450"
+            },
+            {
+                Start = "450",
+                Ende = "475"
+            },
+            {
+                Start = "475",
+                Ende = "500"
+            },
+            {
+                Start = "500",
+                Ende = "525"
+            },
+            {
+                Start = "525",
+                Ende = "550"
+            },
+            {
+                Start = "550",
+                Ende = "575"
+            },
+            {
+                Start = "575",
+                Ende = "600"
+            },
+            {
+                Start = "600",
+                Ende = "625"
+            },
+            {
+                Start = "625",
+                Ende = "650"
+            },
+            {
+                Start = "650",
+                Ende = "675"
+            },
+            {
+                Start = "675",
+                Ende = "700"
+            },
+            {
+                Start = "700",
+                Ende = "725"
+            },
+            {
+                Start = "725",
+                Ende = "750"
+            },
+            {
+                Start = "750",
+                Ende = "775"
+            },
+            {
+                Start = "775",
+                Ende = "800"
+            },
+            {
+                Start = "800",
+                Ende = "825"
+            },
+            {
+                Start = "825",
+                Ende = "850"
+            },
+            {
+                Start = "850",
+                Ende = "875"
+            },
+            {
+                Start = "875",
+                Ende = "900"
+            },
+            {
+                Start = "900",
+                Ende = "925"
+            },
+            {
+                Start = "925",
+                Ende = "950"
+            },
+            {
+                Start = "950",
+                Ende = "975"
+            },
+            {
+                Start = "975",
+                Ende = "1000"
+            }
+        ]
+    },
+    Fragment-Massenanalysator = "Centroidiert",
+    Massengenauigkeit = "20",
+    Typ des Retentionszeitfilters = "Nur Scans im Zeitfenster der vorhergesagten RT verwenden"
+},
+FASTA importieren = 
+{
+    FASTA-Datei = "target_protein_sequences.fasta",
+    Decoy-Generierungsmethode = "Sequenz mischen",
+    Decoys pro Target = "1",
+    mProphet-Modell automatisch trainieren = True
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Zwischen Proteinen dupliziert",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "10",
+    Zugeordnete Peptide = "30",
+    Nicht zugeordnete Proteine = "2",
+    Protein-Targets = "10",
+    Peptid-Targets = "30"
+}
+
+Undo Redo : Annotationen geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen geändert
+All Info  :
+Annotationen geändert
+Einstellungen > Dokumenteinstellungen -- Annotationen : "Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Typ ist "Werteliste"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "A"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "B"
+Einstellungen > Dokumenteinstellungen -- Annotationen : "BioReplicate" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Typ ist "Text"
+
+Undo Redo : 12 Werte in die Dokumenttabelle eingefügt
+Summary   : 12 Werte in die Dokumenttabelle eingefügt
+All Info  :
+12 Werte in die Dokumenttabelle eingefügt
+Dokumenttabelle > Berichtsname ist "Replikate"
+Condition von 0_lfqbA auf "A" gesetzt
+BioReplicate von 0_lfqbA auf "1" gesetzt
+Condition von 1_lfqbB auf "B" gesetzt
+BioReplicate von 1_lfqbB auf "1" gesetzt
+Condition von 2_lfqbA auf "A" gesetzt
+BioReplicate von 2_lfqbA auf "2" gesetzt
+Condition von 3_lfqbB auf "B" gesetzt
+BioReplicate von 3_lfqbB auf "2" gesetzt
+Condition von 4_lfqbA auf "A" gesetzt
+BioReplicate von 4_lfqbA auf "3" gesetzt
+Condition von 5_lfqbB auf "B" gesetzt
+BioReplicate von 5_lfqbB auf "3" gesetzt
+Extra Info: A	1
+B	1
+A	2
+B	2
+A	3
+B	3
+
+Berichtsname = "Replikate"
+
+Undo Redo : Gruppenvergleich : "By Condition" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "By Condition" wurde hinzugefügt
+All Info  :
+Gruppenvergleich : "By Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "By Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Annotation der Kontrollgruppe ist "Condition"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Wert der Kontrollgruppe ist "A"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Vergleichswert ist "B"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Identitätsannotation ist "BioReplicate"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Normalisierungsmethode ist "Keine"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Zusammenfassungsmethode ist "Summe der Übergangsflächen"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Konfidenzniveau ist "95"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Protein-Geltungsbereich ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Null für fehlende Peaks verwenden ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > q-Wert-Schwellenwert ist "0,01"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen ist Leer
+
+Undo Redo : Gruppenvergleich > "By Condition" > Formatierungszeilen geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen geändert
+All Info  :
+Gruppenvergleich > "By Condition" > Formatierungszeilen geändert
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen : { Ausdruck = "ProteinName: ECOLI", Markiert = False, Größe = "Normal", Symbol = "Kreis", RGB = "128, 0, 255" } wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen : { Ausdruck = "ProteinName: YEAS", Markiert = False, Größe = "Normal", Symbol = "Kreis", RGB = "255, 128, 0" } wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen : { Ausdruck = "ProteinName: HUMAN", Markiert = False, Größe = "Normal", Symbol = "Kreis", RGB = "0, 128, 0" } wurde hinzugefügt
+
+Undo Redo : Gruppenvergleich > "By Condition" > Protein-Geltungsbereich geändert in True
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Protein-Geltungsbereich geändert in True
+All Info  :
+Gruppenvergleich > "By Condition" > Protein-Geltungsbereich geändert in True
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Protein-Geltungsbereich geändert von False in True
+
+Undo Redo : Gruppenvergleich > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+All Info  :
+Gruppenvergleich > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+

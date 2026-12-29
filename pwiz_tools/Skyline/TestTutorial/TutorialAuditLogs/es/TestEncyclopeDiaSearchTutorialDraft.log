@@ -1,0 +1,172 @@
+Undo Redo : Se agregó la biblioteca espectral "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib"
+Summary   : Se agregó la biblioteca espectral "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib"
+All Info  :
+Se agregó la biblioteca espectral "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib"
+Búsqueda de EncyclopeDIA > Configuración de FASTA > Máx. de cortes omitidos es "2"
+Búsqueda de EncyclopeDIA > Configuración de FASTA > Archivo FASTA es "20230123-abundant-proteins.fasta"
+Búsqueda de EncyclopeDIA > Configuración de Koina > NCE predeterminada es "33"
+Búsqueda de EncyclopeDIA > Configuración de Koina > Carga predeterminada es "3"
+Búsqueda de EncyclopeDIA > Configuración de Koina > Carga mín. es "2"
+Búsqueda de EncyclopeDIA > Configuración de Koina > Carga máx. es "3"
+Búsqueda de EncyclopeDIA > Configuración de Koina > Máx. de cortes omitidos es "2"
+Búsqueda de EncyclopeDIA > Resultados de ventanas estrechas : contiene "23aug2017_hela_serum_timecourse_4mz_narrow_1.mzML"
+Búsqueda de EncyclopeDIA > Resultados de ventanas estrechas : contiene "23aug2017_hela_serum_timecourse_4mz_narrow_2.mzML"
+Búsqueda de EncyclopeDIA > Resultados de ventanas anchas : contiene "23aug2017_hela_serum_timecourse_wide_1a.mzML"
+Búsqueda de EncyclopeDIA > Resultados de ventanas anchas : contiene "23aug2017_hela_serum_timecourse_wide_1b.mzML"
+Búsqueda de EncyclopeDIA > Configuración de EncyclopeDIA es { Enzyme = "Trypsin", Frag = "CID", Ptol = "10", PtolUnits = "PPM", Ftol = "10", FtolUnits = "PPM", Lftol = "10", LftolUnits = "PPM", Poffset = "0", Foffset = "0", PercolatorThreshold = "0,01", PercolatorTrainingSetSize = "500000", PercolatorTrainingFDR = "0", Acquisition = "DIA", NumberOfThreadsUsed = "1", ExpectedPeakWidth = "25", PrecursorWindowSize = "-1", NumberOfQuantitativePeaks = "5", MinNumOfQuantitativePeaks = "3", TopNTargetsUsed = "-1", QuantifyAcrossSamples = "False", NumberOfExtraDecoyLibrariesSearched = "0", VerifyModificationIons = "True", MinIntensity = "-1", RtWindowInMin = "-1", FilterPeaklists = "False", V2scoring = "True" }
+Búsqueda de EncyclopeDIA > Biblioteca de cromatogramas es "20230123-abundant-proteins-z3_nce33.elib"
+Búsqueda de EncyclopeDIA > Biblioteca de cuantificación es "20230123-abundant-proteins-z3_nce33-quant.elib"
+Extra Info: Configuración de FASTA = 
+{
+    Máx. de cortes omitidos = "2",
+    Archivo FASTA = "20230123-abundant-proteins.fasta"
+},
+Configuración de Koina = 
+{
+    NCE predeterminada = "33",
+    Carga predeterminada = "3",
+    Carga mín. = "2",
+    Carga máx. = "3",
+    Máx. de cortes omitidos = "2"
+},
+Resultados de ventanas estrechas = 
+[
+    "23aug2017_hela_serum_timecourse_4mz_narrow_1.mzML",
+    "23aug2017_hela_serum_timecourse_4mz_narrow_2.mzML"
+],
+Resultados de ventanas anchas = 
+[
+    "23aug2017_hela_serum_timecourse_wide_1a.mzML",
+    "23aug2017_hela_serum_timecourse_wide_1b.mzML"
+],
+Configuración de EncyclopeDIA = {
+Enzyme = "Trypsin",
+Frag = "CID",
+Ptol = "10",
+PtolUnits = "PPM",
+Ftol = "10",
+FtolUnits = "PPM",
+Lftol = "10",
+LftolUnits = "PPM",
+Poffset = "0",
+Foffset = "0",
+PercolatorThreshold = "0,01",
+PercolatorTrainingSetSize = "500000",
+PercolatorTrainingFDR = "0",
+Acquisition = "DIA",
+NumberOfThreadsUsed = "1",
+ExpectedPeakWidth = "25",
+PrecursorWindowSize = "-1",
+NumberOfQuantitativePeaks = "5",
+MinNumOfQuantitativePeaks = "3",
+TopNTargetsUsed = "-1",
+QuantifyAcrossSamples = "False",
+NumberOfExtraDecoyLibrariesSearched = "0",
+VerifyModificationIons = "True",
+MinIntensity = "-1",
+RtWindowInMin = "-1",
+FilterPeaklists = "False",
+V2scoring = "True"
+},
+Biblioteca de cromatogramas = "20230123-abundant-proteins-z3_nce33.elib",
+Biblioteca de cuantificación = "20230123-abundant-proteins-z3_nce33-quant.elib"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "23aug2017_hela_serum_timecourse_wide_1a.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "23aug2017_hela_serum_timecourse_wide_1b.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Extraer cromatogramas > Prefijo quitado es "23aug2017_hela_serum_timecourse_wide_1"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas del precursor es "2, 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas de iones es "1, 2"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tipos de ion es "y, b, p"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tolerancia de coincidencia de iones es "0,005" m/z
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar iones producto es "5"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Inicio de selección de iones producto es "ion 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Fin de selección de iones producto es "último ion"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > m/z máx. de iones es "2000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Método de adquisición es "DIA"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento es "Solo resultados"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ancho de aislamiento es "Resultados"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas es Vacío
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de productos es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "10"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos isotópicos incluidos es "Recuento"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos es "3"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de precursores es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "10"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Predeterminado"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Longitud del filtro de tiempo de retención es "2"
+Importar búsqueda de péptidos > Importar FASTA > Máx. de cortes omitidos es "2"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "20230123-abundant-proteins.fasta"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "366"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "662"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas sin asignar es "192"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "366"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "698"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "23aug2017_hela_serum_timecourse_wide_1a.mzML",
+        "23aug2017_hela_serum_timecourse_wide_1b.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "23aug2017_hela_serum_timecourse_wide_1"
+},
+Establecer configuración de transiciones = 
+{
+    Cargas del precursor = "2, 3",
+    Cargas de iones = "1, 2",
+    Tipos de ion = "y, b, p",
+    Tolerancia de coincidencia de iones = "0,005" m/z,
+    Seleccionar mín. de iones producto = "3",
+    Seleccionar iones producto = "5",
+    Inicio de selección de iones producto = "ion 3",
+    Fin de selección de iones producto = "último ion",
+    m/z máx. de iones = "2000"
+},
+Establecer configuración de barrido completo = 
+{
+    Método de adquisición = "DIA",
+    Esquema de aislamiento = "Solo resultados": 
+{
+        Ancho de aislamiento = "Resultados",
+        Ventanas de aislamiento predefinidas = Vacío
+    },
+    Analizador de masas de productos = "Centroide",
+    Exactitud de masa = "10",
+    Picos isotópicos incluidos = "Recuento",
+    Picos = "3",
+    Analizador de masas de precursores = "Centroide",
+    Exactitud de masa = "10",
+    Enriquecimiento del marcaje isotópico = "Predeterminado",
+    Longitud del filtro de tiempo de retención = "2"
+},
+Importar FASTA = 
+{
+    Máx. de cortes omitidos = "2",
+    Archivo FASTA = "20230123-abundant-proteins.fasta"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "366",
+    Péptidos asignados = "662",
+    Proteínas sin asignar = "192",
+    Dianas proteicas = "366",
+    Dianas peptídicas = "698"
+}
+

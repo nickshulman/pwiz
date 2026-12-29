@@ -1,0 +1,197 @@
+Undo Redo : Übergangsliste aus der Zwischenablage importiert
+Summary   : Übergangsliste aus der Zwischenablage importiert
+All Info  :
+Übergangsliste aus der Zwischenablage importiert
+Extra Info: 36 Übergänge hinzugefügt
+Spalten erkannt als 'Moleküllistenname';'Molekülname';'Markierungstyp';'Vorläufer-m/z';'Vorläuferladung';'Fragment-m/z';'Fragmentladung';'Cone-Spannung';'Explizite Kollisionsenergie';'Explizite Retentionszeit'
+Molecule List Name;Precursor Name;Label Type;Precursor m/z;Precursor Charge;Product m/z;Product Charge;Cone Voltage;Explicit Collision Energy;Explicit Retention Time
+Central Metabolism;Acetyl-CoA;light;808;-1;408;-1;25;37;
+Central Metabolism;Acetyl-CoA;heavy;831;-1;418;-1;25;37;
+Central Metabolism;a-Ketoglutaric acid;light;145;-1;101;-1;25;5;
+Central Metabolism;a-Ketoglutaric acid;heavy;150;-1;105;-1;25;5;
+Central Metabolism;Dihydroxyacetone-P;light;169;-1;79;-1;25;29;
+Central Metabolism;Dihydroxyacetone-P;heavy;172;-1;79;-1;25;29;
+Central Metabolism;Fructose-1,6-Bisphosphate;light;339;-1;241;-1;25;16;
+Central Metabolism;Fructose-1,6-Bisphosphate;heavy;345;-1;247;-1;25;16;
+Central Metabolism;Hexose-P;light;259;-1;79;-1;25;53;
+Central Metabolism;Hexose-P;heavy;265;-1;79;-1;25;53;
+Central Metabolism;Malate;light;133;-1;115;-1;25;9;
+Central Metabolism;Malate;heavy;137;-1;119;-1;25;9;
+Central Metabolism;Pentose-P;light;229;-1;79;-1;25;45;
+Central Metabolism;Pentose-P;heavy;234;-1;79;-1;25;45;
+Central Metabolism;Phosphoenolpyruvate;light;167;-1;79;-1;25;29;
+Central Metabolism;Phosphoenolpyruvate;heavy;170;-1;79;-1;25;29;
+Central Metabolism;Seduheptulose 7-P;light;289;-1;97;-1;25;17;
+Central Metabolism;Seduheptulose 7-P;heavy;296;-1;97;-1;25;17;
+Central Metabolism;Succinate;light;117;-1;73;-1;25;13;
+Central Metabolism;Succinate;heavy;121;-1;76;-1;25;13;
+Central Metabolism;UDP-N-acetyl-D-Glucosamine;light;606;-1;385;-1;25;29;
+Central Metabolism;UDP-N-acetyl-D-Glucosamine;heavy;623;-1;394;-1;25;29;
+Cofactor metabolism;NAD;light;662;-1;540;-1;25;20;
+Cofactor metabolism;NAD;heavy;683;-1;555;-1;25;20;
+Cofactor metabolism;NADH;light;664;-1;408;-1;25;31;
+Cofactor metabolism;NADH;heavy;685;-1;418;-1;25;31;
+Cofactor metabolism;NADP;light;742;-1;620;-1;25;20;
+Cofactor metabolism;NADP;heavy;763;-1;635;-1;25;20;
+Cofactor metabolism;NADPH;light;744;-1;408;-1;25;30;
+Cofactor metabolism;NADPH;heavy;765;-1;418;-1;25;30;
+Nucleotide metabolism;Dihydroorotate;light;157;-1;113;-1;25;5;
+Nucleotide metabolism;Dihydroorotate;heavy;162;-1;117;-1;25;5;
+Nucleotide metabolism;Orotate;light;155;-1;111;-1;25;9;
+Nucleotide metabolism;Orotate;heavy;160;-1;115;-1;25;9;
+Nucleotide metabolism;UDP;light;403;-1;79;-1;25;69;
+Nucleotide metabolism;UDP;heavy;412;-1;79;-1;25;69;
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert von "Keine" in "Waters Xevo"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "2", Steigung = "0,037", Achsenabschnitt = "-1,066" }
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "3", Steigung = "0,036", Achsenabschnitt = "-1,328" }
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Vorläuferaddukte geändert von "[M+H]" in "[M-]"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Fragmentaddukte geändert von "[M+]" in "[M-]"
+
+Undo Redo : Ergebnisse aus 2 Dateien importiert
+Summary   : Ergebnisse aus 2 Dateien importiert
+All Info  :
+Ergebnisse aus 2 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33140_01a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33140_02a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Einstellungen für den Ergebnisimport > Entferntes Präfix ist "ID33140_0"
+Einstellungen für den Ergebnisimport > Entferntes Suffix ist "a_WAA253_4814_092017"
+Extra Info: Dateinamen = 
+[
+    "ID33140_01a_WAA253_4814_092017.mzML",
+    "ID33140_02a_WAA253_4814_092017.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele",
+Entferntes Präfix = "ID33140_0",
+Entferntes Suffix = "a_WAA253_4814_092017"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Replikat 1 in 2 min umbenannt
+Replikat 2 in 5 min umbenannt
+
+Undo Redo : Moleküleinstellungen -- Vorhersage > Zeitfenster geändert in "1"
+Summary   : Einstellungen > Moleküleinstellungen -- Vorhersage > Zeitfenster geändert in "1"
+All Info  :
+Moleküleinstellungen -- Vorhersage > Zeitfenster geändert in "1"
+Einstellungen > Moleküleinstellungen -- Vorhersage > Zeitfenster geändert von "2" in "1"
+
+Undo Redo : Ergebnisse aus 3 Dateien importiert
+Summary   : Ergebnisse aus 3 Dateien importiert
+All Info  :
+Ergebnisse aus 3 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33140_03a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33141_03a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33142_03a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "ID33140_03a_WAA253_4814_092017.mzML",
+    "ID33141_03a_WAA253_4814_092017.mzML",
+    "ID33142_03a_WAA253_4814_092017.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Replikat 5 min in 1:1_1 umbenannt
+Replikat ID33140_03a_WAA253_4814_092017 in 1:1_2 umbenannt
+Replikat ID33141_03a_WAA253_4814_092017 in 2:1_2 umbenannt
+Replikat ID33142_03a_WAA253_4814_092017 in 1:2_2 umbenannt
+Replikat 2 min entfernt
+
+Undo Redo : Probentyp von 1:1_1 auf "Standard" gesetzt
+Summary   : Probentyp von 1:1_1 auf "Standard" gesetzt
+All Info  :
+Probentyp von 1:1_1 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von 1:1_1 auf "1" gesetzt
+Summary   : Analytkonzentration von 1:1_1 auf "1" gesetzt
+All Info  :
+Analytkonzentration von 1:1_1 auf "1" gesetzt
+
+Undo Redo : Probentyp von 1:1_2 auf "Standard" gesetzt
+Summary   : Probentyp von 1:1_2 auf "Standard" gesetzt
+All Info  :
+Probentyp von 1:1_2 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von 1:1_2 auf "1" gesetzt
+Summary   : Analytkonzentration von 1:1_2 auf "1" gesetzt
+All Info  :
+Analytkonzentration von 1:1_2 auf "1" gesetzt
+
+Undo Redo : Probentyp von 2:1_2 auf "Standard" gesetzt
+Summary   : Probentyp von 2:1_2 auf "Standard" gesetzt
+All Info  :
+Probentyp von 2:1_2 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von 2:1_2 auf "2" gesetzt
+Summary   : Analytkonzentration von 2:1_2 auf "2" gesetzt
+All Info  :
+Analytkonzentration von 2:1_2 auf "2" gesetzt
+
+Undo Redo : Probentyp von 1:2_2 auf "Standard" gesetzt
+Summary   : Probentyp von 1:2_2 auf "Standard" gesetzt
+All Info  :
+Probentyp von 1:2_2 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von 1:2_2 auf "0,5" gesetzt
+Summary   : Analytkonzentration von 1:2_2 auf "0,5" gesetzt
+All Info  :
+Analytkonzentration von 1:2_2 auf "0,5" gesetzt
+
+Undo Redo : Moleküleinstellungen -- Quantifizierung geändert
+Summary   : Einstellungen > Moleküleinstellungen -- Quantifizierung geändert
+All Info  :
+Moleküleinstellungen -- Quantifizierung geändert
+Einstellungen > Moleküleinstellungen -- Quantifizierung > Regressionsanpassung geändert von "Keine" in "Linear"
+Einstellungen > Moleküleinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu schwer"
+Einstellungen > Moleküleinstellungen -- Quantifizierung > Einheiten geändert von Fehlend in "ratio to heavy"
+
+Undo Redo : Übergangseinstellungen -- Vorhersage geändert
+Summary   : Einstellungen > Übergangseinstellungen -- Vorhersage geändert
+All Info  :
+Übergangseinstellungen -- Vorhersage geändert
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Schrittweite geändert von "1" in "2"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Optimierungsmethode geändert von "Keine" in "Übergang"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Optimierungswerte verwenden, falls vorhanden geändert von False in True
+
+Undo Redo : Ergebnisse aus 5 Dateien importiert
+Summary   : Ergebnisse aus 5 Dateien importiert
+All Info  :
+Ergebnisse aus 5 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33144_01a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33144_02a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33144_03a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33144_04a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID33144_05a_WAA253_4814_092017.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "CE Optimization"
+Einstellungen für den Ergebnisimport > Optimierung ist "Kollisionsenergie"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "ID33144_01a_WAA253_4814_092017.mzML",
+    "ID33144_02a_WAA253_4814_092017.mzML",
+    "ID33144_03a_WAA253_4814_092017.mzML",
+    "ID33144_04a_WAA253_4814_092017.mzML",
+    "ID33144_05a_WAA253_4814_092017.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "CE Optimization",
+Optimierung = "Kollisionsenergie",
+Gleichzeitig zu importierende Dateien = "Viele"
+

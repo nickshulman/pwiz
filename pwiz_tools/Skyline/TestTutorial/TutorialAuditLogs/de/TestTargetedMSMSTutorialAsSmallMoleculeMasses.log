@@ -1,0 +1,269 @@
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y, b" in "y, b, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "f, p"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Toleranz für Ionenzuordnung geändert von "0,5" m/z in "0,7" m/z
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "PRM"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "QIT"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösung geändert von Fehlend in "0,7"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "1"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "QIT"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösung geändert von Fehlend in "0,7"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "5" in "2"
+
+Undo Redo : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Summary   : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+All Info  :
+7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Untergeordnetes Element Vorläufer - 582,3190[M+2H] für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Untergeordnetes Element 1050,5466+ für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Untergeordnetes Element 951,4782+ für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Untergeordnetes Element 837,4353+ für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Untergeordnetes Element 708,3927+ für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Untergeordnetes Element 595,3086+ für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+Untergeordnetes Element 1017,5251+ für sp|P02769|ALBU_BOVIN > Molekül [1162,623390/1163,328090] > 582,3190[M+2H] ausgewählt
+
+Undo Redo : 14 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Summary   : 14 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+All Info  :
+14 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element Vorläufer - 473,9027[M+3H] für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 868,3869+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 721,3185+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 664,2971+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 549,2701+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 420,2275+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 444,8921+++ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 552,3140+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 699,3824+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 756,4039+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 1000,4734+ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 500,7404++ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 557,2824++ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+Untergeordnetes Element 637,2977++ für sp|P02769|ALBU_BOVIN > Molekül [1418,686401/1419,611020] > 473,9027[M+3H] ausgewählt
+
+Undo Redo : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Summary   : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+All Info  :
+9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element Vorläufer - 722,3247[M+2H] für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 1167,4946+ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 1007,4640+ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 892,4371+ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 778,3941+ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 640,7930++ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 584,2510++ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 1123,4725+ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+Untergeordnetes Element 649,2719++ für sp|P02769|ALBU_BOVIN > Molekül [1442,634759/1443,544310] > 722,3247[M+2H] ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element Vorläufer - 653,3617[M+2H] für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element 1168,6572+ für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element 1055,5732+ für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element 956,5047+ für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element 841,4778+ für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element 712,4352+ für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element 465,2456+ für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+Untergeordnetes Element 594,2882+ für sp|P02769|ALBU_BOVIN > Molekül [1304,708851/1305,487940] > 653,3617[M+2H] ausgewählt
+
+Undo Redo : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Summary   : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+All Info  :
+7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Untergeordnetes Element Vorläufer - 820,4725[M+2H] für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Untergeordnetes Element 1412,7744+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Untergeordnetes Element 1187,6630+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Untergeordnetes Element 1088,5946+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Untergeordnetes Element 900,5149+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Untergeordnetes Element 756,4250++ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+Untergeordnetes Element 706,8908++ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 820,4725[M+2H] ausgewählt
+
+Undo Redo : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Summary   : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+All Info  :
+9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element Vorläufer - 547,3174[M+3H] für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 589,3304+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 490,2620+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 450,7611++ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 639,3824+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 740,4301+ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 526,3109++ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 575,8452++ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+Untergeordnetes Element 640,3665++ für sp|P02769|ALBU_BOVIN > Molekül [1638,930471/1639,901840] > 547,3174[M+3H] ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element Vorläufer - 523,7745[M+2H] für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element 775,4137+ für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element 263,1390+ für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element 466,2611++ für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element 647,3511+ für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element 784,4100+ für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element 392,7087++ für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+Untergeordnetes Element 441,2350++ für sp|P01019|ANGT_HUMAN > Molekül [1045,534515/1046,186140] > 523,7745[M+2H] ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element Vorläufer - 563,7577[M+2H] für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element 855,3801+ für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element 263,1390+ für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element 506,2442++ für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element 727,3175+ für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element 864,3764+ für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element 432,6918++ für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+Untergeordnetes Element 481,2182++ für sp|P01019|ANGT_HUMAN > Molekül [1125,500846/1126,166041] > 563,7577[M+2H] ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element Vorläufer - 417,8946[M+3H] für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element 455,1885+ für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element 340,1615+ für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element 569,7962++ für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element 505,7487++ für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element 448,7272++ für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element 597,3719+ für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+Untergeordnetes Element 505,2875++ für sp|P41520|CCKN_BOVIN > Molekül [1250,661900/1251,396900] > 417,8946[M+3H] ausgewählt
+
+Undo Redo : 10 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Summary   : 10 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+All Info  :
+10 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element Vorläufer - 444,5500[M+3H] für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 455,1885+ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 340,1615+ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 609,7794++ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 545,7319++ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 488,7104++ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 406,8553+++ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 597,3719+ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 496,7443++ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+Untergeordnetes Element 545,2706++ für sp|P41520|CCKN_BOVIN > Molekül [1330,628231/1331,376801] > 444,5500[M+3H] ausgewählt
+
+Undo Redo : Spektralbibliothek "BSA_Protea_label_free_meth3.converted_to_small_molecules" hinzugefügt
+Summary   : Spektralbibliothek "BSA_Protea_label_free_meth3.converted_to_small_molecules" hinzugefügt
+All Info  :
+Spektralbibliothek "BSA_Protea_label_free_meth3.converted_to_small_molecules" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml", Score-Typ = "Percolator-q-Wert", Score-Schwellenwert = "0,01" }
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml", Score-Typ = "Percolator-q-Wert", Score-Schwellenwert = "0,01" }
+Spektralbibliothek erstellen > iRT-Standardmoleküle ist Keine
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentmolekülen filtern ist True
+Spektralbibliothek erstellen > Workflow ist "PRM"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml",
+        Score-Typ = "Percolator-q-Wert",
+        Score-Schwellenwert = "0,01"
+    },
+    {
+        Datei = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml",
+        Score-Typ = "Percolator-q-Wert",
+        Score-Schwellenwert = "0,01"
+    }
+],
+iRT-Standardmoleküle = Keine,
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentmolekülen filtern = True,
+Workflow = "PRM",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Molekülsuche importiert
+Summary   : Molekülsuche importiert
+All Info  :
+Molekülsuche importiert
+Molekülsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML"
+Molekülsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
+Molekülsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Molekülsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "klc_20100329v_Protea_Peptide_Curve_"
+Molekülsuche importieren > Chromatogramme extrahieren > Entferntes Suffix ist "_uL_tech1"
+Molekülsuche importieren > Übergangseinstellungen konfigurieren > Min. Fragmentionen auswählen ist "6"
+Molekülsuche importieren > Übergangseinstellungen konfigurieren > Beginn der Fragmentionenauswahl ist "Ion 1"
+Molekülsuche importieren > Übergangseinstellungen konfigurieren > Ende der Fragmentionenauswahl ist "letztes Ion"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML",
+        "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "klc_20100329v_Protea_Peptide_Curve_",
+    Entferntes Suffix = "_uL_tech1"
+},
+Übergangseinstellungen konfigurieren = 
+{
+    Min. Fragmentionen auswählen = "6",
+    Beginn der Fragmentionenauswahl = "Ion 1",
+    Ende der Fragmentionenauswahl = "letztes Ion"
+}
+
+Undo Redo : Ergebnisse aus "6-BSA-500fmol.mzML" importiert
+Summary   : Ergebnisse aus "6-BSA-500fmol.mzML" importiert
+All Info  :
+Ergebnisse aus "6-BSA-500fmol.mzML" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "6-BSA-500fmol.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "6-BSA-500fmol.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y, b" in "y, b, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "f, p"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "PRM"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "20"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "3"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "20"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Anreicherung der Isotopenmarkierung geändert von Fehlend in "Standard"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Typ des Retentionszeitfilters geändert von "Nur Scans im Zeitfenster der MS/MS-IDs verwenden" in "Alle passenden Scans einschließen"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "5" in "0"
+
+Undo Redo : Ergebnisse aus 6 Dateien importiert
+Summary   : Ergebnisse aus 6 Dateien importiert
+All Info  :
+Ergebnisse aus 6 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "1-BSA-50amol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "2-BSA-100amol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "3-BSA-1fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "4-BSA-10fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "5-BSA-100fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "6-BSA-500fmol.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "1-BSA-50amol.mzML",
+    "2-BSA-100amol.mzML",
+    "3-BSA-1fmol.mzML",
+    "4-BSA-10fmol.mzML",
+    "5-BSA-100fmol.mzML",
+    "6-BSA-500fmol.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+

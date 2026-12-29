@@ -25,6 +25,7 @@ using System.Linq;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using pwiz.Skyline;
 using pwiz.Common.CommandLine;
+using pwiz.Common.DataBinding;
 using pwiz.Common.SystemUtil;
 using Argument = pwiz.Common.CommandLine.Argument<pwiz.Skyline.CommandArgs>;
 using pwiz.Skyline.Model;
@@ -88,7 +89,7 @@ namespace pwiz.SkylineTestData
             // Remove the heavy precursor
             output = Run(CommandArgs.ARG_REFINE_LABEL_TYPE.GetArgumentTextWithValue(IsotopeLabelType.heavy.ToString()));
             AssertEx.Contains(output, PropertyNames.RefinementSettings,
-                PropertyNames.RefinementSettings_RefineLabelType, IsotopeLabelType.heavy.AuditLogText);
+                PropertyNames.RefinementSettings_RefineLabelType, LogMessage.Quote(IsotopeLabelType.heavy.Title));
             IsDocumentState(OutPath, 1, 4, 37, 0, 39, 334, output);
             // Remove everything but the heavy precursor
             minPeptides = 1.ToString();
@@ -96,7 +97,7 @@ namespace pwiz.SkylineTestData
                 CommandArgs.ARG_REFINE_LABEL_TYPE.GetArgumentTextWithValue(IsotopeLabelType.light.ToString()));
             AssertEx.Contains(output, PropertyNames.RefinementSettings,
                 PropertyNames.RefinementSettings_MinPeptidesPerProtein, LogMessage.Quote(minPeptides),
-                PropertyNames.RefinementSettings_RefineLabelType, IsotopeLabelType.light.AuditLogText);
+                PropertyNames.RefinementSettings_RefineLabelType, LogMessage.Quote(IsotopeLabelType.light.Title));
             IsDocumentState(OutPath, 0, 1, 1, 0, 1, 4, output);
             // Add back the light for the one remaining peptide
             output = RunCommand(CommandArgs.ARG_IN.GetArgumentTextWithValue(OutPath),
@@ -104,13 +105,13 @@ namespace pwiz.SkylineTestData
                 CommandArgs.ARG_REFINE_ADD_LABEL_TYPE.ArgumentText,
                 CommandArgs.ARG_SAVE.ArgumentText);
             AssertEx.Contains(output, PropertyNames.RefinementSettings, PropertyNames.RefinementSettings_AddRefineLabelType,
-                IsotopeLabelType.light.AuditLogText,
+                LogMessage.Quote(IsotopeLabelType.light.Title),
                 CommandLine.AddedText(0, 0, 0, 0, 1, 4));
             IsDocumentState(OutPath, 0, 1, 1, 0, 2, 8);
             // Perform the operation again without protein removal
             output = Run(CommandArgs.ARG_REFINE_LABEL_TYPE.GetArgumentTextWithValue(IsotopeLabelType.light.ToString()));
             AssertEx.Contains(output, PropertyNames.RefinementSettings,
-                PropertyNames.RefinementSettings_RefineLabelType, IsotopeLabelType.light.AuditLogText);
+                PropertyNames.RefinementSettings_RefineLabelType, LogMessage.Quote(IsotopeLabelType.light.Title));
             IsDocumentState(OutPath, 1, 4, 1, 0, 1, 4, output);
             // Remove repeated peptides
             output = Run(CommandArgs.ARG_REFINE_REMOVE_REPEATS.ArgumentText);
@@ -195,11 +196,13 @@ namespace pwiz.SkylineTestData
             IsResultsState(OutPath, 18, 18, 176, output);
 
             // Filter for dot product, ignoring nodes without results
-            string minDotp = Statistics.AngleToNormalizedContrastAngle(0.9).ToString(CultureInfo.CurrentCulture);
+            double minDotpValue = Statistics.AngleToNormalizedContrastAngle(0.9);
+            string minDotp = minDotpValue.ToString(CultureInfo.CurrentCulture);
             args[1] = CommandArgs.ARG_REFINE_MIN_DOTP.GetArgumentTextWithValue(minDotp);
             output = Run(args.ToArray());
             parts[3] = PropertyNames.RefinementSettings_DotProductThreshold;
-            parts.Add(LogMessage.Quote(minDotp));
+            // The audit log keeps the digits of the round-trip text it stored
+            parts.Add(LogMessage.Quote(RoundTripFormat.FormatOrNull(minDotpValue, @"R", CultureInfo.CurrentCulture)));
             AssertEx.Contains(output, parts.ToArray());
             IsDocumentState(OutPath, 1, 4, 32, 0, 35, 281, output);
 

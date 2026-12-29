@@ -1,0 +1,592 @@
+Undo Redo : Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Summary   : Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió a True
+All Info  :
+Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+
+Undo Redo : Se agregó la biblioteca espectral "DIA-TTOF-tutorial"
+Summary   : Se agregó la biblioteca espectral "DIA-TTOF-tutorial"
+All Info  :
+Se agregó la biblioteca espectral "DIA-TTOF-tutorial"
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "interact.pep.xml", Tipo de puntuación = "Confianza de PeptideProphet", Umbral de puntuación = "0,95" }
+Crear biblioteca espectral > Péptidos estándar de iRT es "Biognosys-11 (iRT-C18)"
+Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Crear biblioteca espectral > Flujo de trabajo es "DIA"
+Crear biblioteca espectral > Tipo de archivo de entrada es "Resultados de búsqueda (crear biblioteca directamente)"
+Extra Info: Archivos de búsqueda = 
+[
+    {
+        Archivo = "interact.pep.xml",
+        Tipo de puntuación = "Confianza de PeptideProphet",
+        Umbral de puntuación = "0,95"
+    }
+],
+Péptidos estándar de iRT = "Biognosys-11 (iRT-C18)",
+Incluir coincidencias ambiguas = False,
+Filtrar por péptidos del documento = False,
+Flujo de trabajo = "DIA",
+Tipo de archivo de entrada = "Resultados de búsqueda (crear biblioteca directamente)"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_I180316_001_SW-A.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_I180316_002_SW-B.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_I180316_003_SW-A.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_I180316_004_SW-B.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_I180316_005_SW-A.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_I180316_006_SW-B.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Extraer cromatogramas > Prefijo quitado es "collinsb_I180316_00"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas del precursor es "2, 3, 4"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas de iones es "1, 2"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tipos de ion es "y, b"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Usar la ventana de precursor DIA para la exclusión es True
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tolerancia de coincidencia de iones es "0,05" m/z
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Inicio de selección de iones producto es "ion 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Fin de selección de iones producto es "último ion"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > m/z máx. de iones es "2000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Método de adquisición es "DIA"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento es "ETH TTOF (64 variable)"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "400", Fin = "407,7", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "407,7", Fin = "415,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "415,3", Fin = "422,2", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "422,2", Fin = "429,2", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "429,2", Fin = "436,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "436,8", Fin = "444,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "444,3", Fin = "451,2", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "451,2", Fin = "458,2", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "458,2", Fin = "466,2", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "466,2", Fin = "472,9", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "472,9", Fin = "477,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "477,8", Fin = "484,9", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "484,9", Fin = "490,7", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "490,7", Fin = "497,2", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "497,2", Fin = "503,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "503,8", Fin = "510,7", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "510,7", Fin = "517,7", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "517,7", Fin = "524,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "524,8", Fin = "532,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "532,8", Fin = "539,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "539,8", Fin = "546,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "546,3", Fin = "554", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "554", Fin = "561,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "561,3", Fin = "567,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "567,8", Fin = "575,2", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "575,2", Fin = "581,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "581,8", Fin = "588,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "588,3", Fin = "595,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "595,3", Fin = "601,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "601,3", Fin = "608,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "608,4", Fin = "616,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "616,4", Fin = "624,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "624,3", Fin = "631,7", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "631,7", Fin = "640,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "640,3", Fin = "647,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "647,4", Fin = "654,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "654,3", Fin = "661", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "661", Fin = "669,8", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "669,8", Fin = "678,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "678,3", Fin = "687,3", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "687,3", Fin = "696,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "696,4", Fin = "706,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "706,4", Fin = "715,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "715,4", Fin = "725,7", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "725,7", Fin = "736,9", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "736,9", Fin = "746,1", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "746,1", Fin = "757", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "757", Fin = "767,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "767,4", Fin = "779", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "779", Fin = "792,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "792,4", Fin = "806,5", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "806,5", Fin = "819,5", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "819,5", Fin = "833,7", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "833,7", Fin = "848,9", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "848,9", Fin = "865,5", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "865,5", Fin = "883,9", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "883,9", Fin = "899,4", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "899,4", Fin = "918,5", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "918,5", Fin = "941,6", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "941,6", Fin = "971,1", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "971,1", Fin = "1005,5", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "1005,5", Fin = "1052,5", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "1052,5", Fin = "1110,1", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "1110,1", Fin = "1200", Margen = "0,5" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de productos es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "20"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Tipo de filtro de tiempo de retención es "Usar solo barridos dentro del intervalo de tiempo del RT predicho"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "napedro_3mixed_human_yeast_ecoli_20140403_iRT_reverse.fasta"
+Importar búsqueda de péptidos > Importar FASTA > Método de generación de señuelos es "Mezclar secuencia"
+Importar búsqueda de péptidos > Importar FASTA > Señuelos por diana es "1"
+Importar búsqueda de péptidos > Importar FASTA > Entrenar automáticamente el modelo mProphet es True
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Quitados (los péptidos deben ser únicos de una sola proteína)"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "2"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "4700"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "15956"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas sin asignar es "56404"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "2398"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "13072"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "collinsb_I180316_001_SW-A.mzML",
+        "collinsb_I180316_002_SW-B.mzML",
+        "collinsb_I180316_003_SW-A.mzML",
+        "collinsb_I180316_004_SW-B.mzML",
+        "collinsb_I180316_005_SW-A.mzML",
+        "collinsb_I180316_006_SW-B.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "collinsb_I180316_00"
+},
+Establecer configuración de transiciones = 
+{
+    Cargas del precursor = "2, 3, 4",
+    Cargas de iones = "1, 2",
+    Tipos de ion = "y, b",
+    Usar la ventana de precursor DIA para la exclusión = True,
+    Tolerancia de coincidencia de iones = "0,05" m/z,
+    Seleccionar mín. de iones producto = "6",
+    Seleccionar iones producto = "6",
+    Inicio de selección de iones producto = "ion 3",
+    Fin de selección de iones producto = "último ion",
+    m/z máx. de iones = "2000"
+},
+Establecer configuración de barrido completo = 
+{
+    Método de adquisición = "DIA",
+    Esquema de aislamiento = "ETH TTOF (64 variable)": 
+{
+        Ventanas de aislamiento predefinidas = 
+        [
+            {
+                Inicio = "400",
+                Fin = "407,7",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "407,7",
+                Fin = "415,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "415,3",
+                Fin = "422,2",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "422,2",
+                Fin = "429,2",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "429,2",
+                Fin = "436,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "436,8",
+                Fin = "444,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "444,3",
+                Fin = "451,2",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "451,2",
+                Fin = "458,2",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "458,2",
+                Fin = "466,2",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "466,2",
+                Fin = "472,9",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "472,9",
+                Fin = "477,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "477,8",
+                Fin = "484,9",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "484,9",
+                Fin = "490,7",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "490,7",
+                Fin = "497,2",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "497,2",
+                Fin = "503,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "503,8",
+                Fin = "510,7",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "510,7",
+                Fin = "517,7",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "517,7",
+                Fin = "524,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "524,8",
+                Fin = "532,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "532,8",
+                Fin = "539,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "539,8",
+                Fin = "546,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "546,3",
+                Fin = "554",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "554",
+                Fin = "561,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "561,3",
+                Fin = "567,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "567,8",
+                Fin = "575,2",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "575,2",
+                Fin = "581,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "581,8",
+                Fin = "588,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "588,3",
+                Fin = "595,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "595,3",
+                Fin = "601,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "601,3",
+                Fin = "608,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "608,4",
+                Fin = "616,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "616,4",
+                Fin = "624,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "624,3",
+                Fin = "631,7",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "631,7",
+                Fin = "640,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "640,3",
+                Fin = "647,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "647,4",
+                Fin = "654,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "654,3",
+                Fin = "661",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "661",
+                Fin = "669,8",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "669,8",
+                Fin = "678,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "678,3",
+                Fin = "687,3",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "687,3",
+                Fin = "696,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "696,4",
+                Fin = "706,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "706,4",
+                Fin = "715,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "715,4",
+                Fin = "725,7",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "725,7",
+                Fin = "736,9",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "736,9",
+                Fin = "746,1",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "746,1",
+                Fin = "757",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "757",
+                Fin = "767,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "767,4",
+                Fin = "779",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "779",
+                Fin = "792,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "792,4",
+                Fin = "806,5",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "806,5",
+                Fin = "819,5",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "819,5",
+                Fin = "833,7",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "833,7",
+                Fin = "848,9",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "848,9",
+                Fin = "865,5",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "865,5",
+                Fin = "883,9",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "883,9",
+                Fin = "899,4",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "899,4",
+                Fin = "918,5",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "918,5",
+                Fin = "941,6",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "941,6",
+                Fin = "971,1",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "971,1",
+                Fin = "1005,5",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "1005,5",
+                Fin = "1052,5",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "1052,5",
+                Fin = "1110,1",
+                Margen = "0,5"
+            },
+            {
+                Inicio = "1110,1",
+                Fin = "1200",
+                Margen = "0,5"
+            }
+        ]
+    },
+    Analizador de masas de productos = "Centroide",
+    Exactitud de masa = "20",
+    Tipo de filtro de tiempo de retención = "Usar solo barridos dentro del intervalo de tiempo del RT predicho"
+},
+Importar FASTA = 
+{
+    Archivo FASTA = "napedro_3mixed_human_yeast_ecoli_20140403_iRT_reverse.fasta",
+    Método de generación de señuelos = "Mezclar secuencia",
+    Señuelos por diana = "1",
+    Entrenar automáticamente el modelo mProphet = True
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Quitados (los péptidos deben ser únicos de una sola proteína)",
+    Mín. de péptidos por proteína = "2",
+    Proteínas asignadas = "4700",
+    Péptidos asignados = "15956",
+    Proteínas sin asignar = "56404",
+    Dianas proteicas = "2398",
+    Dianas peptídicas = "13072"
+}
+
+Undo Redo : Se cambió Anotaciones
+Summary   : Se cambió Configuración > Configuración del documento -- Anotaciones
+All Info  :
+Se cambió Anotaciones
+Configuración > Configuración del documento -- Anotaciones : se agregó "Condition"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Tipo es "Lista de valores"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "A"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "B"
+Configuración > Configuración del documento -- Anotaciones : se agregó "BioReplicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Tipo es "Texto"
+
+Undo Redo : Se pegaron 12 valores en la cuadrícula de documento
+Summary   : Se pegaron 12 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 12 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Réplicas"
+Se estableció Condition de 1_SW-A en "A"
+Se estableció BioReplicate de 1_SW-A en "1"
+Se estableció Condition de 2_SW-B en "B"
+Se estableció BioReplicate de 2_SW-B en "1"
+Se estableció Condition de 3_SW-A en "A"
+Se estableció BioReplicate de 3_SW-A en "2"
+Se estableció Condition de 4_SW-B en "B"
+Se estableció BioReplicate de 4_SW-B en "2"
+Se estableció Condition de 5_SW-A en "A"
+Se estableció BioReplicate de 5_SW-A en "3"
+Se estableció Condition de 6_SW-B en "B"
+Se estableció BioReplicate de 6_SW-B en "3"
+Extra Info: A	1
+B	1
+A	2
+B	2
+A	3
+B	3
+
+Nombre del informe = "Réplicas"
+
+Undo Redo : Comparación de grupos : se agregó "By Condition"
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "By Condition"
+All Info  :
+Comparación de grupos : se agregó "By Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "By Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Anotación del grupo de control es "Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Valor del grupo de control es "A"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Valor con el que comparar es "B"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Anotación de identidad es "BioReplicate"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de normalización es "Ninguno"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de resumen es "Suma de las áreas de las transiciones"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Nivel de confianza es "95"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Ámbito de proteína es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Usar cero para los picos ausentes es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Valor de corte del valor q es "0,01"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato es Vacío
+
+Undo Redo : Se cambió Comparación de grupos > "By Condition" > Filas de formato
+Summary   : Se cambió Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato
+All Info  :
+Se cambió Comparación de grupos > "By Condition" > Filas de formato
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato : se agregó { Expresión = "ProteinName: ECOLI", Con etiqueta = False, Tamaño = "Normal", Símbolo = "Círculo", RGB = "128, 0, 255" }
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato : se agregó { Expresión = "ProteinName: YEAS", Con etiqueta = False, Tamaño = "Normal", Símbolo = "Círculo", RGB = "255, 128, 0" }
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato : se agregó { Expresión = "ProteinName: HUMAN", Con etiqueta = False, Tamaño = "Normal", Símbolo = "Círculo", RGB = "0, 128, 0" }
+
+Undo Redo : Comparación de grupos > "By Condition" > Ámbito de proteína se cambió a True
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Ámbito de proteína se cambió a True
+All Info  :
+Comparación de grupos > "By Condition" > Ámbito de proteína se cambió a True
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Ámbito de proteína se cambió de False a True
+
+Undo Redo : Comparación de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+All Info  :
+Comparación de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+

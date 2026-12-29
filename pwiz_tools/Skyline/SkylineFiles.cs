@@ -2264,7 +2264,8 @@ namespace pwiz.Skyline
             }, docPair => AuditLogEntry.CreateSingleMessageEntry(new MessageInfo(
                 transitionCount == 1
                     ? MessageType.pasted_single_small_molecule_transition
-                    : MessageType.pasted_small_molecule_transition_list, docPair.NewDocumentType, transitionCount), csvText));
+                    : MessageType.pasted_small_molecule_transition_list, docPair.NewDocumentType, transitionCount),
+                GetDelimitedLogText(csvText)));
 
             if (modifyingDocumentException != null)
             {
@@ -2449,7 +2450,7 @@ namespace pwiz.Skyline
                 }
             }
             hasHeaders = importer.RowReader.Indices.Headers != null;
-            string gridValues = null;
+            ILocalizableText gridValues = null;
             // Allow the user to confirm/assign column types
             using (var columnDlg = new ImportTransitionListColumnSelectDlg(importer, docCurrent, inputs, insertPath, assayLibrary))
             {
@@ -2471,19 +2472,16 @@ namespace pwiz.Skyline
                 if (string.IsNullOrEmpty(inputs.InputFilename))
                 {
                     // Grab the final grid contents (may have been altered by Associate Proteins, or user additions/deletions
-                    var sb = new StringBuilder();
-                    if (columnDlg.Importer.RowReader.Indices.Headers != null &&
-                        columnDlg.Importer.RowReader.Indices.Headers.Any())
+                    var rowReader = columnDlg.Importer.RowReader;
+                    var lines = new List<string>();
+                    if (rowReader.Indices.Headers != null && rowReader.Indices.Headers.Any())
                     {
                         // Show the headers as the user sees them
-                        sb.AppendLine(string.Join(columnDlg.Importer.RowReader.Separator.ToString(), columnDlg.Importer.RowReader.Indices.Headers));
+                        lines.Add(string.Join(rowReader.Separator.ToString(), rowReader.Indices.Headers));
                     }
-                    foreach (var line in columnDlg.Importer.RowReader.Lines.Where(l => !string.IsNullOrEmpty(l)))
-                    {
-                        // Show the input lines as the user sees them
-                        sb.AppendLine(line);
-                    }
-                    gridValues = sb.ToString();
+                    // Show the input lines as the user sees them, but with numbers in the format of whoever reads the log
+                    lines.AddRange(rowReader.Lines.Where(l => !string.IsNullOrEmpty(l)));
+                    gridValues = AuditLogTextUtil.DelimitedText(lines, rowReader.Separator, columnDlg.Importer.FormatProvider);
                 }
             }
 
@@ -2589,16 +2587,17 @@ namespace pwiz.Skyline
                 // CONSIDER(brendanx): It would be better to use an object that subclasses AuditLogOperationSettings
                 var columnsUsed = (colSelections == null || colSelections.Count == 0)
                     ? null
-                    : string.Format(SkylineResources.SkylineWindow_ImportMassList_Columns_identified_as__0_, TextUtil.ToCsvLine(colSelections.Select(s => $@"'{s}'")));
+                    : AuditLogFormat.Format(SkylineResources.ResourceManager, nameof(SkylineResources.SkylineWindow_ImportMassList_Columns_identified_as__0_),
+                        new LocalizableList(colSelections.Select(s => ConcatenatedText.Concat(@"'", ImportTransitionListColumnSelectDlg.GetColumnTypeLogText(s), @"'"))));
 
-                var extraInfo = new List<string>
+                var extraInfo = new List<ILocalizableText>
                 {
-                    string.Format(SkylineResources.SkylineWindow_ImportMassList__0__transitions_added,
+                    AuditLogFormat.Format(SkylineResources.ResourceManager, nameof(SkylineResources.SkylineWindow_ImportMassList__0__transitions_added),
                         docPair.NewDoc.MoleculeTransitionCount - docPair.OldDoc.MoleculeTransitionCount)
                 };
                 if (isAssociateProteins)
                 {
-                    extraInfo.Add(SkylineResources.SkylineWindow_ImportMassList_Associate_Proteins_enabled);
+                    extraInfo.Add(AuditLogFormat.Format(SkylineResources.ResourceManager, nameof(SkylineResources.SkylineWindow_ImportMassList_Associate_Proteins_enabled)));
                 }
                 extraInfo.Add(columnsUsed);
 
@@ -2614,11 +2613,11 @@ namespace pwiz.Skyline
                 {
                     msgType = assayLibrary ? MessageType.imported_assay_library : MessageType.imported_transition_list;
                     args = Array.Empty<object>();
-                    extraInfo.Add(gridValues ?? inputs.InputText);
+                    extraInfo.Add(gridValues ?? new ConstantText(inputs.InputText));
                 }
 
                 return AuditLogEntry.CreateSingleMessageEntry(new MessageInfo(msgType, docPair.NewDocumentType, args), 
-                    TextUtil.LineSeparate(extraInfo.Where(s => !string.IsNullOrEmpty(s)))).Merge(docPair, entryCreators);
+                    AuditLogTextUtil.LineSeparate(extraInfo.Where(s => !ConstantText.IsNullOrEmpty(s)))).Merge(docPair, entryCreators);
             });
 
             if (selectPath != null)
@@ -2632,6 +2631,17 @@ namespace pwiz.Skyline
             {
                 Settings.Default.SpectralLibraryList = Settings.Default.SpectralLibraryList.ChangeInsert(0, docLibrarySpec);
             }
+        }
+
+        /// <summary>
+        /// Audit log text for pasted delimited text, with the separator and number format
+        /// detected the same way the import reads it.
+        /// </summary>
+        private static ILocalizableText GetDelimitedLogText(string text)
+        {
+            var lines = MassListInputs.ReadLinesFromText(text);
+            var inputs = new MassListInputs(lines);
+            return AuditLogTextUtil.DelimitedText(lines, inputs.Separator, inputs.FormatProvider);
         }
 
         public string AssayLibraryFileName

@@ -1,0 +1,115 @@
+Undo Redo : Peptideinstellungen -- Modifikationen > Interne Standardtypen : "Heavy" wurde entfernt
+Summary   : Einstellungen > Peptideinstellungen -- Modifikationen > Interne Standardtypen : "Heavy" wurde entfernt
+All Info  :
+Peptideinstellungen -- Modifikationen > Interne Standardtypen : "Heavy" wurde entfernt
+Einstellungen > Peptideinstellungen -- Modifikationen > Interne Standardtypen: alle entfernt
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML", Score-Typ = "q-Wert", Score-Schwellenwert = "0,01" }
+Peptidsuche importieren > Spektralbibliothek erstellen > iRT-Standardpeptide ist Keine
+Peptidsuche importieren > Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Peptidsuche importieren > Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Peptidsuche importieren > Spektralbibliothek erstellen > Workflow ist "DDA mit MS1-Filterung"
+Peptidsuche importieren > Spektralbibliothek erstellen > Eingabedateityp ist "DDA-Rohdaten (suchen und Bibliothek erstellen)"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "QE_140221_01_UPS1_100fmolspiked.mz5"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Carbamidomethyl (C) = C[57] (fest)"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Label:13C(6)15N(2) (C-term K) = K[8] (Isotopenmarkierung)"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Label:13C(6)15N(4) (C-term R) = R[10] (Isotopenmarkierung)"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Oxidation (M) = M[16] (variabel)"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Einbezogene Isotopenpeaks ist "Anzahl"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Peaks ist "3"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Vorläufer-Massenanalysator ist "Centroidiert"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Massengenauigkeit ist "20"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Standard"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "2014_01_HUMAN_UPS.fasta"
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Dem ersten Protein zugeordnet"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "8721"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "5216"
+Peptidsuche importieren > Proteine zuordnen > Nicht zugeordnete Proteine ist "79806"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "2624"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "5273"
+Peptidsuche importieren > DDA-Sucheinstellungen > Suchmaschine ist "MSFragger"
+Peptidsuche importieren > DDA-Sucheinstellungen > Vorläufertoleranz ist "5" ppm
+Peptidsuche importieren > DDA-Sucheinstellungen > Fragmenttoleranz ist "10" ppm
+Peptidsuche importieren > DDA-Sucheinstellungen > Max. variable Modifikationen pro Peptid ist "3"
+Peptidsuche importieren > DDA-Sucheinstellungen > Fragmentionentypen ist "b,y"
+Peptidsuche importieren > DDA-Sucheinstellungen > Score-Typ ist "Max. q-Wert"
+Peptidsuche importieren > DDA-Sucheinstellungen > Score-Schwellenwert ist "0,01"
+Extra Info: Spektralbibliothek erstellen = 
+{
+    Suchdateien = 
+    [
+        {
+            Datei = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML",
+            Score-Typ = "q-Wert",
+            Score-Schwellenwert = "0,01"
+        }
+    ],
+    iRT-Standardpeptide = Keine,
+    Mehrdeutige Übereinstimmungen einschließen = False,
+    Nach Dokumentpeptiden filtern = False,
+    Workflow = "DDA mit MS1-Filterung",
+    Eingabedateityp = "DDA-Rohdaten (suchen und Bibliothek erstellen)"
+},
+Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "QE_140221_01_UPS1_100fmolspiked.mz5"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele"
+},
+Modifikationen hinzufügen = 
+{
+    Hinzugefügte Modifikationen = 
+    [
+        "Carbamidomethyl (C) = C[57] (fest)",
+        "Label:13C(6)15N(2) (C-term K) = K[8] (Isotopenmarkierung)",
+        "Label:13C(6)15N(4) (C-term R) = R[10] (Isotopenmarkierung)",
+        "Oxidation (M) = M[16] (variabel)"
+    ]
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Einbezogene Isotopenpeaks = "Anzahl",
+    Peaks = "3",
+    Vorläufer-Massenanalysator = "Centroidiert",
+    Massengenauigkeit = "20",
+    Anreicherung der Isotopenmarkierung = "Standard"
+},
+FASTA importieren = 
+{
+    FASTA-Datei = "2014_01_HUMAN_UPS.fasta"
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Dem ersten Protein zugeordnet",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "8721",
+    Zugeordnete Peptide = "5216",
+    Nicht zugeordnete Proteine = "79806",
+    Protein-Targets = "2624",
+    Peptid-Targets = "5273"
+},
+DDA-Sucheinstellungen = 
+{
+    Suchmaschine = "MSFragger",
+    Vorläufertoleranz = "5" ppm,
+    Fragmenttoleranz = "10" ppm,
+    Max. variable Modifikationen pro Peptid = "3",
+    Fragmentionentypen = "b,y",
+    Score-Typ = "Max. q-Wert",
+    Score-Schwellenwert = "0,01"
+}
+

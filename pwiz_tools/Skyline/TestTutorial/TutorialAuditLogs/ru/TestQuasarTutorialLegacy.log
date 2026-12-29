@@ -1,0 +1,182 @@
+Undo Redo : Изменено: Аннотации
+Summary   : Изменено: Настройки > Настройки документа -- Аннотации
+All Info  :
+Изменено: Аннотации
+Настройки > Настройки документа -- Аннотации : добавлено "SampleGroup"
+Настройки > Настройки документа -- Аннотации > "SampleGroup" > Применяется к: "replicate"
+Настройки > Настройки документа -- Аннотации > "SampleGroup" > Тип: "Текст"
+Настройки > Настройки документа -- Аннотации : добавлено "Concentration"
+Настройки > Настройки документа -- Аннотации > "Concentration" > Применяется к: "replicate"
+Настройки > Настройки документа -- Аннотации > "Concentration" > Тип: "Текст"
+Настройки > Настройки документа -- Аннотации : добавлено "IS Spike"
+Настройки > Настройки документа -- Аннотации > "IS Spike" > Применяется к: "replicate"
+Настройки > Настройки документа -- Аннотации > "IS Spike" > Тип: "Текст"
+
+Undo Redo : Вставлено значений в таблицу документа: 120
+Summary   : Вставлено значений в таблицу документа: 120
+All Info  :
+Вставлено значений в таблицу документа: 120
+Таблица документа > Имя отчета: "Replicates"
+Для 9-1_Site56B_A1_CalCurve_run_028 в столбце SampleGroup задано значение "A"
+Для 9-1_Site56B_A1_CalCurve_run_028 в столбце Concentration задано значение "0"
+Для 9-1_Site56B_A1_CalCurve_run_028 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_A2_CalCurve_run_078 в столбце SampleGroup задано значение "A"
+Для 9-1_Site56B_A2_CalCurve_run_078 в столбце Concentration задано значение "0"
+Для 9-1_Site56B_A2_CalCurve_run_078 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_A3_CalCurve_run_120 в столбце SampleGroup задано значение "A"
+Для 9-1_Site56B_A3_CalCurve_run_120 в столбце Concentration задано значение "0"
+Для 9-1_Site56B_A3_CalCurve_run_120 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_A4_CalCurve_run_160 в столбце SampleGroup задано значение "A"
+Для 9-1_Site56B_A4_CalCurve_run_160 в столбце Concentration задано значение "0"
+Для 9-1_Site56B_A4_CalCurve_run_160 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_B1_CalCurve_run_029 в столбце SampleGroup задано значение "B"
+Для 9-1_Site56B_B1_CalCurve_run_029 в столбце Concentration задано значение "0.001"
+Для 9-1_Site56B_B1_CalCurve_run_029 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_B2_CalCurve_run_079 в столбце SampleGroup задано значение "B"
+Для 9-1_Site56B_B2_CalCurve_run_079 в столбце Concentration задано значение "0.001"
+Для 9-1_Site56B_B2_CalCurve_run_079 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_B3_CalCurve_run_121 в столбце SampleGroup задано значение "B"
+Для 9-1_Site56B_B3_CalCurve_run_121 в столбце Concentration задано значение "0.001"
+Для 9-1_Site56B_B3_CalCurve_run_121 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_B4_CalCurve_run_161 в столбце SampleGroup задано значение "B"
+Для 9-1_Site56B_B4_CalCurve_run_161 в столбце Concentration задано значение "0.001"
+Для 9-1_Site56B_B4_CalCurve_run_161 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_C1_CalCurve_run_030 в столбце SampleGroup задано значение "C"
+Для 9-1_Site56B_C1_CalCurve_run_030 в столбце Concentration задано значение "0.004"
+Для 9-1_Site56B_C1_CalCurve_run_030 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_C2_CalCurve_run_080 в столбце SampleGroup задано значение "C"
+Для 9-1_Site56B_C2_CalCurve_run_080 в столбце Concentration задано значение "0.004"
+Для 9-1_Site56B_C2_CalCurve_run_080 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_C3_CalCurve_run_122 в столбце SampleGroup задано значение "C"
+Для 9-1_Site56B_C3_CalCurve_run_122 в столбце Concentration задано значение "0.004"
+Для 9-1_Site56B_C3_CalCurve_run_122 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_C4_CalCurve_run_162 в столбце SampleGroup задано значение "C"
+Для 9-1_Site56B_C4_CalCurve_run_162 в столбце Concentration задано значение "0.004"
+Для 9-1_Site56B_C4_CalCurve_run_162 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_D1_CalCurve_run_031 в столбце SampleGroup задано значение "D"
+Для 9-1_Site56B_D1_CalCurve_run_031 в столбце Concentration задано значение "0.018"
+Для 9-1_Site56B_D1_CalCurve_run_031 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_D2_CalCurve_run_081 в столбце SampleGroup задано значение "D"
+Для 9-1_Site56B_D2_CalCurve_run_081 в столбце Concentration задано значение "0.018"
+Для 9-1_Site56B_D2_CalCurve_run_081 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_D3_CalCurve_run_123 в столбце SampleGroup задано значение "D"
+Для 9-1_Site56B_D3_CalCurve_run_123 в столбце Concentration задано значение "0.018"
+Для 9-1_Site56B_D3_CalCurve_run_123 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_D4_CalCurve_run_163 в столбце SampleGroup задано значение "D"
+Для 9-1_Site56B_D4_CalCurve_run_163 в столбце Concentration задано значение "0.018"
+Для 9-1_Site56B_D4_CalCurve_run_163 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_E1_CalCurve_run_033 в столбце SampleGroup задано значение "E"
+Для 9-1_Site56B_E1_CalCurve_run_033 в столбце Concentration задано значение "0.075"
+Для 9-1_Site56B_E1_CalCurve_run_033 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_E2_CalCurve_run_083 в столбце SampleGroup задано значение "E"
+Для 9-1_Site56B_E2_CalCurve_run_083 в столбце Concentration задано значение "0.075"
+Для 9-1_Site56B_E2_CalCurve_run_083 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_E3_CalCurve_run_125 в столбце SampleGroup задано значение "E"
+Для 9-1_Site56B_E3_CalCurve_run_125 в столбце Concentration задано значение "0.075"
+Для 9-1_Site56B_E3_CalCurve_run_125 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_E4_CalCurve_run_165 в столбце SampleGroup задано значение "E"
+Для 9-1_Site56B_E4_CalCurve_run_165 в столбце Concentration задано значение "0.075"
+Для 9-1_Site56B_E4_CalCurve_run_165 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_F1_CalCurve_run_034 в столбце SampleGroup задано значение "F"
+Для 9-1_Site56B_F1_CalCurve_run_034 в столбце Concentration задано значение "0.316"
+Для 9-1_Site56B_F1_CalCurve_run_034 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_F2_CalCurve_run_084 в столбце SampleGroup задано значение "F"
+Для 9-1_Site56B_F2_CalCurve_run_084 в столбце Concentration задано значение "0.316"
+Для 9-1_Site56B_F2_CalCurve_run_084 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_F3_CalCurve_run_126 в столбце SampleGroup задано значение "F"
+Для 9-1_Site56B_F3_CalCurve_run_126 в столбце Concentration задано значение "0.316"
+Для 9-1_Site56B_F3_CalCurve_run_126 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_F4_CalCurve_run_166 в столбце SampleGroup задано значение "F"
+Для 9-1_Site56B_F4_CalCurve_run_166 в столбце Concentration задано значение "0.316"
+Для 9-1_Site56B_F4_CalCurve_run_166 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_G1_Calcurve_run_065 в столбце SampleGroup задано значение "G"
+Для 9-1_Site56B_G1_Calcurve_run_065 в столбце Concentration задано значение "1.33"
+Для 9-1_Site56B_G1_Calcurve_run_065 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_G2_CalCurve_run_085 в столбце SampleGroup задано значение "G"
+Для 9-1_Site56B_G2_CalCurve_run_085 в столбце Concentration задано значение "1.33"
+Для 9-1_Site56B_G2_CalCurve_run_085 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_G3_CalCurve_run_127 в столбце SampleGroup задано значение "G"
+Для 9-1_Site56B_G3_CalCurve_run_127 в столбце Concentration задано значение "1.33"
+Для 9-1_Site56B_G3_CalCurve_run_127 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_G4_CalCurve_run_167 в столбце SampleGroup задано значение "G"
+Для 9-1_Site56B_G4_CalCurve_run_167 в столбце Concentration задано значение "1.33"
+Для 9-1_Site56B_G4_CalCurve_run_167 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_H1_CalCurve_run_036 в столбце SampleGroup задано значение "H"
+Для 9-1_Site56B_H1_CalCurve_run_036 в столбце Concentration задано значение "5.62"
+Для 9-1_Site56B_H1_CalCurve_run_036 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_H2_CalCurve_run_086 в столбце SampleGroup задано значение "H"
+Для 9-1_Site56B_H2_CalCurve_run_086 в столбце Concentration задано значение "5.62"
+Для 9-1_Site56B_H2_CalCurve_run_086 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_H3_CalCurve_run_128 в столбце SampleGroup задано значение "H"
+Для 9-1_Site56B_H3_CalCurve_run_128 в столбце Concentration задано значение "5.62"
+Для 9-1_Site56B_H3_CalCurve_run_128 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_H4_CalCurve_run_168 в столбце SampleGroup задано значение "H"
+Для 9-1_Site56B_H4_CalCurve_run_168 в столбце Concentration задано значение "5.62"
+Для 9-1_Site56B_H4_CalCurve_run_168 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_I1_CalCurve_run_038 в столбце SampleGroup задано значение "I"
+Для 9-1_Site56B_I1_CalCurve_run_038 в столбце Concentration задано значение "23.71"
+Для 9-1_Site56B_I1_CalCurve_run_038 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_I2_CalCurve_run_088 в столбце SampleGroup задано значение "I"
+Для 9-1_Site56B_I2_CalCurve_run_088 в столбце Concentration задано значение "23.71"
+Для 9-1_Site56B_I2_CalCurve_run_088 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_I3_CalCurve_run_130 в столбце SampleGroup задано значение "I"
+Для 9-1_Site56B_I3_CalCurve_run_130 в столбце Concentration задано значение "23.71"
+Для 9-1_Site56B_I3_CalCurve_run_130 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_I4_CalCurve_run_170 в столбце SampleGroup задано значение "I"
+Для 9-1_Site56B_I4_CalCurve_run_170 в столбце Concentration задано значение "23.71"
+Для 9-1_Site56B_I4_CalCurve_run_170 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_J1_CalCurve_run_039 в столбце SampleGroup задано значение "J"
+Для 9-1_Site56B_J1_CalCurve_run_039 в столбце Concentration задано значение "100"
+Для 9-1_Site56B_J1_CalCurve_run_039 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_J2_CalCurve_run_091 в столбце SampleGroup задано значение "J"
+Для 9-1_Site56B_J2_CalCurve_run_091 в столбце Concentration задано значение "100"
+Для 9-1_Site56B_J2_CalCurve_run_091 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_J3_CalCurve_run_131 в столбце SampleGroup задано значение "J"
+Для 9-1_Site56B_J3_CalCurve_run_131 в столбце Concentration задано значение "100"
+Для 9-1_Site56B_J3_CalCurve_run_131 в столбце IS Spike задано значение "10"
+Для 9-1_Site56B_J4_CalCurve_run_171 в столбце SampleGroup задано значение "J"
+Для 9-1_Site56B_J4_CalCurve_run_171 в столбце Concentration задано значение "100"
+Для 9-1_Site56B_J4_CalCurve_run_171 в столбце IS Spike задано значение "10"
+Extra Info: A	0	10
+A	0	10
+A	0	10
+A	0	10
+B	0.001	10
+B	0.001	10
+B	0.001	10
+B	0.001	10
+C	0.004	10
+C	0.004	10
+C	0.004	10
+C	0.004	10
+D	0.018	10
+D	0.018	10
+D	0.018	10
+D	0.018	10
+E	0.075	10
+E	0.075	10
+E	0.075	10
+E	0.075	10
+F	0.316	10
+F	0.316	10
+F	0.316	10
+F	0.316	10
+G	1.33	10
+G	1.33	10
+G	1.33	10
+G	1.33	10
+H	5.62	10
+H	5.62	10
+H	5.62	10
+H	5.62	10
+I	23.71	10
+I	23.71	10
+I	23.71	10
+I	23.71	10
+J	100	10
+J	100	10
+J	100	10
+J	100	10
+
+Имя отчета = "Replicates"
+

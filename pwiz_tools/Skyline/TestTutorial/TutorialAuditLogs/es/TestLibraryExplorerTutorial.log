@@ -1,0 +1,103 @@
+Undo Redo : Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Experiment 15N"
+Summary   : Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Experiment 15N"
+All Info  :
+Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Experiment 15N"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Experiment 15N"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "Experiment 15N" > Ruta es "labeled_15N.blib"
+
+Undo Redo : Se cambió Configuración de péptidos -- Modificaciones
+Summary   : Se cambió Configuración > Configuración de péptidos -- Modificaciones
+All Info  :
+Se cambió Configuración de péptidos -- Modificaciones
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se agregó "Gln->pyro-Glu (N-term Q)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Gln->pyro-Glu (N-term Q)" > Aminoácido es "Q"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Gln->pyro-Glu (N-term Q)" > Extremo es "N"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Gln->pyro-Glu (N-term Q)" > Variable es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Gln->pyro-Glu (N-term Q)" > Fórmula química es "-H3N"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Gln->pyro-Glu (N-term Q)" > Masa monoisotópica es "-17,026549"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Gln->pyro-Glu (N-term Q)" > Masa promedio es "-17,03052"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:15N"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:15N" > 15N es True
+
+Undo Redo : Se agregó el péptido AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+Summary   : Se agregó el péptido AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+All Info  :
+Se agregó el péptido AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+Filtrar péptidos > Agregar a todas las proteínas coincidentes es True
+Filtrar péptidos > Agregar a una lista de péptidos es True
+Filtrar péptidos > Incluir todos los péptidos es True
+Extra Info: Agregar a todas las proteínas coincidentes = True,
+Agregar a una lista de péptidos = True,
+Incluir todos los péptidos = True
+
+Undo Redo : Se agregó el péptido DNAGAATEEFIK de la biblioteca "Experiment 15N"
+Summary   : Se agregó el péptido DNAGAATEEFIK de la biblioteca "Experiment 15N"
+All Info  :
+Se agregó el péptido DNAGAATEEFIK de la biblioteca "Experiment 15N"
+
+Undo Redo : Se agregó el péptido DNAGAATEEFIKR (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+Summary   : Se agregó el péptido DNAGAATEEFIKR (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+All Info  :
+Se agregó el péptido DNAGAATEEFIKR (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+Filtrar péptidos > Agregar a todas las proteínas coincidentes es True
+Filtrar péptidos > Agregar a una lista de péptidos es True
+Filtrar péptidos > Incluir todos los péptidos es True
+Extra Info: Agregar a todas las proteínas coincidentes = True,
+Agregar a una lista de péptidos = True,
+Incluir todos los péptidos = True
+
+Undo Redo : Se agregó el péptido DNAGAATEEFIKR (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+Summary   : Se agregó el péptido DNAGAATEEFIKR (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+All Info  :
+Se agregó el péptido DNAGAATEEFIKR (cortes omitidos: 1) de la biblioteca "Experiment 15N"
+Filtrar péptidos > Agregar a todas las proteínas coincidentes es True
+Filtrar péptidos > Agregar a una lista de péptidos es True
+Filtrar péptidos > Incluir todos los péptidos es True
+Extra Info: Agregar a todas las proteínas coincidentes = True,
+Agregar a una lista de péptidos = True,
+Incluir todos los péptidos = True
+
+Undo Redo : Se cambió Configuración de péptidos
+Summary   : Se cambió Configuración > Configuración de péptidos
+All Info  :
+Se cambió Configuración de péptidos
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se quitó "Experiment 15N"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Human Phospho"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "Human Phospho" > Ruta es "phospho.blib"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se quitó "Gln->pyro-Glu (N-term Q)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy": se quitó todo
+
+Undo Redo : Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se agregó "Phospho (ST)"
+Summary   : Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se agregó "Phospho (ST)"
+All Info  :
+Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se agregó "Phospho (ST)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se agregó "Phospho (ST)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Phospho (ST)" > Aminoácido es "S, T"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Phospho (ST)" > Variable es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Phospho (ST)" > Fórmula química es "HO3P"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Phospho (ST)" > Masa monoisotópica es "79,966331"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Phospho (ST)" > Masa promedio es "79,979901"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Phospho (ST)" > Pérdidas neutras : contiene { Fórmula química de la pérdida neutra = "H3O4P", Pérdida monoisotópica = "97,976896", Pérdida promedio = "97,995181", Incluir pérdida de forma predeterminada = "Coincidencia con la biblioteca" }
+
+Undo Redo : Se cambió Configuración de péptidos
+Summary   : Se cambió Configuración > Configuración de péptidos
+All Info  :
+Se cambió Configuración de péptidos
+Configuración > Configuración de péptidos -- Digestión > Máx. de cortes omitidos se cambió de "0" a "2"
+Configuración > Configuración de péptidos > Proteoma de fondo se cambió de "None" a "Human (mini)"
+Configuración > Configuración de péptidos > Proteoma de fondo > Ruta de la base de datos del proteoma de fondo es "human.protdb"
+
+Undo Redo : Se agregaron todos los péptidos (347) de la biblioteca "Human Phospho"
+Summary   : Se agregaron todos los péptidos (347) de la biblioteca "Human Phospho"
+All Info  :
+Se agregaron todos los péptidos (347) de la biblioteca "Human Phospho"
+Explorador de bibliotecas espectrales > Asociar proteínas es True
+Se actualizó el proteoma de fondo "Human (mini)"
+Filtrar péptidos > Agregar solo a la primera proteína coincidente es True
+Filtrar péptidos > Agregar a una lista de péptidos es True
+Filtrar péptidos > Incluir todos los péptidos es True
+Extra Info: Asociar proteínas = True
+Agregar solo a la primera proteína coincidente = True,
+Agregar a una lista de péptidos = True,
+Incluir todos los péptidos = True
+

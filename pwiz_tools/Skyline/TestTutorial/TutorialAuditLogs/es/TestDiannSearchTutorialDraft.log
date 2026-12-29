@@ -1,0 +1,146 @@
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "diann-output-lib.parquet", Tipo de puntuación = "Valor q", Umbral de puntuación = "0,01" }
+Importar búsqueda de péptidos > Crear biblioteca espectral > Péptidos estándar de iRT es Ninguno
+Importar búsqueda de péptidos > Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Importar búsqueda de péptidos > Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Importar búsqueda de péptidos > Crear biblioteca espectral > Flujo de trabajo es "DIA"
+Importar búsqueda de péptidos > Crear biblioteca espectral > Tipo de archivo de entrada es "Datos DIA sin procesar (buscar y crear biblioteca)"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_01.half.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_02.half.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_01.half.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_02.half.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Extraer cromatogramas > Prefijo quitado es "LFQ_Orbitrap_AIF_Condition_"
+Importar búsqueda de péptidos > Extraer cromatogramas > Sufijo quitado es ".half"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Carbamidomethyl (C) = C[57] (fija)"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Oxidation (M) = M[16] (variable)"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tipos de ion es "y, p"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tolerancia de coincidencia de iones es "0,05" m/z
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Inicio de selección de iones producto es "ion 1"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Fin de selección de iones producto es "último ion"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > m/z máx. de iones es "2000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Método de adquisición es "DIA"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento es "Solo resultados"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ancho de aislamiento es "Resultados"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas es Vacío
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de productos es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "10"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos isotópicos incluidos es "Recuento"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos es "3"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de precursores es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "10"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Predeterminado"
+Importar búsqueda de péptidos > Importar FASTA > Enzima es "Trypsin/P [KR | -]"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "ProteoBenchFASTA_MixedSpecies_HYE_identified.fasta"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "8550"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "28483"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas sin asignar es "3009"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "8550"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "33119"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Motor de búsqueda es "DIA-NN"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tolerancia de precursor es "0" ppm
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tolerancia de fragmentos es "0" ppm
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Máx. de modificaciones variables por péptido es "2"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tipo de puntuación es "Valor q máx."
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Umbral de puntuación es "0,01"
+Extra Info: Crear biblioteca espectral = 
+{
+    Archivos de búsqueda = 
+    [
+        {
+            Archivo = "diann-output-lib.parquet",
+            Tipo de puntuación = "Valor q",
+            Umbral de puntuación = "0,01"
+        }
+    ],
+    Péptidos estándar de iRT = Ninguno,
+    Incluir coincidencias ambiguas = False,
+    Filtrar por péptidos del documento = False,
+    Flujo de trabajo = "DIA",
+    Tipo de archivo de entrada = "Datos DIA sin procesar (buscar y crear biblioteca)"
+},
+Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_01.half.mzML",
+        "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_02.half.mzML",
+        "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_01.half.mzML",
+        "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_02.half.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "LFQ_Orbitrap_AIF_Condition_",
+    Sufijo quitado = ".half"
+},
+Agregar modificaciones = 
+{
+    Modificaciones agregadas = 
+    [
+        "Carbamidomethyl (C) = C[57] (fija)",
+        "Oxidation (M) = M[16] (variable)"
+    ]
+},
+Establecer configuración de transiciones = 
+{
+    Tipos de ion = "y, p",
+    Tolerancia de coincidencia de iones = "0,05" m/z,
+    Seleccionar mín. de iones producto = "6",
+    Seleccionar iones producto = "6",
+    Inicio de selección de iones producto = "ion 1",
+    Fin de selección de iones producto = "último ion",
+    m/z máx. de iones = "2000"
+},
+Establecer configuración de barrido completo = 
+{
+    Método de adquisición = "DIA",
+    Esquema de aislamiento = "Solo resultados": 
+{
+        Ancho de aislamiento = "Resultados",
+        Ventanas de aislamiento predefinidas = Vacío
+    },
+    Analizador de masas de productos = "Centroide",
+    Exactitud de masa = "10",
+    Picos isotópicos incluidos = "Recuento",
+    Picos = "3",
+    Analizador de masas de precursores = "Centroide",
+    Exactitud de masa = "10",
+    Enriquecimiento del marcaje isotópico = "Predeterminado"
+},
+Importar FASTA = 
+{
+    Enzima = "Trypsin/P [KR | -]",
+    Archivo FASTA = "ProteoBenchFASTA_MixedSpecies_HYE_identified.fasta"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "8550",
+    Péptidos asignados = "28483",
+    Proteínas sin asignar = "3009",
+    Dianas proteicas = "8550",
+    Dianas peptídicas = "33119"
+},
+Configuración de búsqueda DDA = 
+{
+    Motor de búsqueda = "DIA-NN",
+    Tolerancia de precursor = "0" ppm,
+    Tolerancia de fragmentos = "0" ppm,
+    Máx. de modificaciones variables por péptido = "2",
+    Tipo de puntuación = "Valor q máx.",
+    Umbral de puntuación = "0,01"
+}
+

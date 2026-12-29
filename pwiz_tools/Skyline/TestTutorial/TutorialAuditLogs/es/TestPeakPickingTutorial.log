@@ -1,0 +1,299 @@
+Undo Redo : Se agregaron 29 señuelos de péptidos con el método Invertir secuencia
+Summary   : Se agregaron 29 señuelos de péptidos con el método Invertir secuencia
+All Info  :
+Se agregaron 29 señuelos de péptidos con el método Invertir secuencia
+
+Undo Redo : Se importaron resultados de 5 archivos
+Summary   : Se importaron resultados de 5 archivos
+All Info  :
+Se importaron resultados de 5 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "olgas_S130501_006_StC-DosR_B2.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "olgas_S130501_007_StC-DosR_C2.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "olgas_S130501_008_StC-DosR_A4.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "olgas_S130501_009_StC-DosR_B4.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "olgas_S130501_010_StC-DosR_C4.wiff"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Configuración de importación de resultados > Prefijo quitado es "olgas_S130501_0"
+Extra Info: Nombres de archivo = 
+[
+    "olgas_S130501_006_StC-DosR_B2.wiff",
+    "olgas_S130501_007_StC-DosR_C2.wiff",
+    "olgas_S130501_008_StC-DosR_A4.wiff",
+    "olgas_S130501_009_StC-DosR_B4.wiff",
+    "olgas_S130501_010_StC-DosR_C4.wiff"
+],
+Agregar una réplica nueva = True,
+Archivos para importar simultáneamente = "Muchos",
+Prefijo quitado = "olgas_S130501_0"
+
+Undo Redo : Se estableció el tipo de estándar para IPVDSIYSPVLK
+Summary   : Dianas > PosCtrl > IPVDSIYSPVLK > Tipo de estándar se cambió de Faltante a "QC"
+All Info  :
+Se estableció el tipo de estándar para IPVDSIYSPVLK
+Dianas > PosCtrl > IPVDSIYSPVLK > Tipo de estándar se cambió de Faltante a "QC"
+
+Undo Redo : Se estableció el tipo de estándar para YFNDGDIVEGTIVK
+Summary   : Dianas > PosCtrl > YFNDGDIVEGTIVK > Tipo de estándar se cambió de Faltante a "QC"
+All Info  :
+Se estableció el tipo de estándar para YFNDGDIVEGTIVK
+Dianas > PosCtrl > YFNDGDIVEGTIVK > Tipo de estándar se cambió de Faltante a "QC"
+
+Undo Redo : Se estableció el tipo de estándar para DFDSLGTLR
+Summary   : Dianas > PosCtrl > DFDSLGTLR > Tipo de estándar se cambió de Faltante a "QC"
+All Info  :
+Se estableció el tipo de estándar para DFDSLGTLR
+Dianas > PosCtrl > DFDSLGTLR > Tipo de estándar se cambió de Faltante a "QC"
+
+Undo Redo : Se estableció el tipo de estándar para R.GGYAGMLVGSVGETVAQLAR.T [267, 286]
+Summary   : Dianas > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Tipo de estándar se cambió de Faltante a "QC"
+All Info  :
+Se estableció el tipo de estándar para R.GGYAGMLVGSVGETVAQLAR.T [267, 286]
+Dianas > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Tipo de estándar se cambió de Faltante a "QC"
+
+Undo Redo : Se eliminó la diana iRTpeptides > LGGNEQVTR
+Summary   : Se eliminó la diana iRTpeptides > LGGNEQVTR
+All Info  :
+Se eliminó la diana iRTpeptides > LGGNEQVTR
+
+Undo Redo : Se eliminó la diana Decoys > GGYAGMLVGSVGETVAQLAR
+Summary   : Se eliminó la diana Decoys > GGYAGMLVGSVGETVAQLAR
+All Info  :
+Se eliminó la diana Decoys > GGYAGMLVGSVGETVAQLAR
+
+Undo Redo : Se reintegraron los picos con "test1"
+Summary   : Se reintegraron los picos con "test1"
+All Info  :
+Se reintegraron los picos con "test1"
+Reintegrar > Modelo de puntuación de picos es "test1"
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Intensidad", Peso = "-0,10947836875728521", Contribución porcentual = "-0,03" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Diferencia de tiempo de retención", Peso = "-0,76894443580353344", Contribución porcentual = "0,067" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Producto escalar de intensidades de la biblioteca", Peso = "1,91473907688983", Contribución porcentual = "0,071" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Forma (ponderada)", Peso = "0,96466968520142871", Contribución porcentual = "0,064" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Coelución (ponderada)", Peso = "0,026509426067219982", Contribución porcentual = "-0,023" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Número de coeluciones", Peso = "0,18216008395060473", Contribución porcentual = "0,062" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Relación señal/ruido", Peso = "0,22290546128402258", Contribución porcentual = "0,053" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Producto escalar de intensidades de referencia", Peso = "0,55286410992793522", Contribución porcentual = "0,023" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Forma de referencia (ponderada)", Peso = "6,5432884658800239", Contribución porcentual = "0,406" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Coelución de referencia (ponderada)", Peso = "-0,035670132456496063", Contribución porcentual = "0,028" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Número de coeluciones de referencia", Peso = "0,52845914321359422", Contribución porcentual = "0,099" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Intensidad del estándar", Peso = "0,65850313905602031", Contribución porcentual = "0,181" }
+Reintegrar > Modelo de puntuación de picos > Usar señuelos es True
+Reintegrar > Modelo de puntuación de picos > Usa los segundos mejores picos es False
+Reintegrar > Integrar todos los picos es True
+Reintegrar > Sobrescribir integración manual es True
+Extra Info: Modelo de puntuación de picos = "test1": 
+{
+    Puntuaciones de características = 
+    [
+        {
+            Nombre de la puntuación = "Intensidad",
+            Peso = "-0,10947836875728521",
+            Contribución porcentual = "-0,03"
+        },
+        {
+            Nombre de la puntuación = "Diferencia de tiempo de retención",
+            Peso = "-0,76894443580353344",
+            Contribución porcentual = "0,067"
+        },
+        {
+            Nombre de la puntuación = "Producto escalar de intensidades de la biblioteca",
+            Peso = "1,91473907688983",
+            Contribución porcentual = "0,071"
+        },
+        {
+            Nombre de la puntuación = "Forma (ponderada)",
+            Peso = "0,96466968520142871",
+            Contribución porcentual = "0,064"
+        },
+        {
+            Nombre de la puntuación = "Coelución (ponderada)",
+            Peso = "0,026509426067219982",
+            Contribución porcentual = "-0,023"
+        },
+        {
+            Nombre de la puntuación = "Número de coeluciones",
+            Peso = "0,18216008395060473",
+            Contribución porcentual = "0,062"
+        },
+        {
+            Nombre de la puntuación = "Relación señal/ruido",
+            Peso = "0,22290546128402258",
+            Contribución porcentual = "0,053"
+        },
+        {
+            Nombre de la puntuación = "Producto escalar de intensidades de referencia",
+            Peso = "0,55286410992793522",
+            Contribución porcentual = "0,023"
+        },
+        {
+            Nombre de la puntuación = "Forma de referencia (ponderada)",
+            Peso = "6,5432884658800239",
+            Contribución porcentual = "0,406"
+        },
+        {
+            Nombre de la puntuación = "Coelución de referencia (ponderada)",
+            Peso = "-0,035670132456496063",
+            Contribución porcentual = "0,028"
+        },
+        {
+            Nombre de la puntuación = "Número de coeluciones de referencia",
+            Peso = "0,52845914321359422",
+            Contribución porcentual = "0,099"
+        },
+        {
+            Nombre de la puntuación = "Intensidad del estándar",
+            Peso = "0,65850313905602031",
+            Contribución porcentual = "0,181"
+        }
+    ],
+    Usar señuelos = True,
+    Usa los segundos mejores picos = False
+},
+Integrar todos los picos = True,
+Sobrescribir integración manual = True
+
+Undo Redo : Se reintegraron los picos con "test1"
+Summary   : Se reintegraron los picos con "test1"
+All Info  :
+Se reintegraron los picos con "test1"
+Reintegrar > Modelo de puntuación de picos es "test1"
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Intensidad", Peso = "-0,10947836875728521", Contribución porcentual = "-0,03" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Diferencia de tiempo de retención", Peso = "-0,76894443580353344", Contribución porcentual = "0,067" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Producto escalar de intensidades de la biblioteca", Peso = "1,91473907688983", Contribución porcentual = "0,071" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Forma (ponderada)", Peso = "0,96466968520142871", Contribución porcentual = "0,064" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Coelución (ponderada)", Peso = "0,026509426067219982", Contribución porcentual = "-0,023" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Número de coeluciones", Peso = "0,18216008395060473", Contribución porcentual = "0,062" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Relación señal/ruido", Peso = "0,22290546128402258", Contribución porcentual = "0,053" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Producto escalar de intensidades de referencia", Peso = "0,55286410992793522", Contribución porcentual = "0,023" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Forma de referencia (ponderada)", Peso = "6,5432884658800239", Contribución porcentual = "0,406" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Coelución de referencia (ponderada)", Peso = "-0,035670132456496063", Contribución porcentual = "0,028" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Número de coeluciones de referencia", Peso = "0,52845914321359422", Contribución porcentual = "0,099" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Intensidad del estándar", Peso = "0,65850313905602031", Contribución porcentual = "0,181" }
+Reintegrar > Modelo de puntuación de picos > Usar señuelos es True
+Reintegrar > Modelo de puntuación de picos > Usa los segundos mejores picos es False
+Reintegrar > Integrar solo valores q significativos es True
+Reintegrar > Valor de corte del valor q es "0,001"
+Reintegrar > Sobrescribir integración manual es True
+Extra Info: Modelo de puntuación de picos = "test1": 
+{
+    Puntuaciones de características = 
+    [
+        {
+            Nombre de la puntuación = "Intensidad",
+            Peso = "-0,10947836875728521",
+            Contribución porcentual = "-0,03"
+        },
+        {
+            Nombre de la puntuación = "Diferencia de tiempo de retención",
+            Peso = "-0,76894443580353344",
+            Contribución porcentual = "0,067"
+        },
+        {
+            Nombre de la puntuación = "Producto escalar de intensidades de la biblioteca",
+            Peso = "1,91473907688983",
+            Contribución porcentual = "0,071"
+        },
+        {
+            Nombre de la puntuación = "Forma (ponderada)",
+            Peso = "0,96466968520142871",
+            Contribución porcentual = "0,064"
+        },
+        {
+            Nombre de la puntuación = "Coelución (ponderada)",
+            Peso = "0,026509426067219982",
+            Contribución porcentual = "-0,023"
+        },
+        {
+            Nombre de la puntuación = "Número de coeluciones",
+            Peso = "0,18216008395060473",
+            Contribución porcentual = "0,062"
+        },
+        {
+            Nombre de la puntuación = "Relación señal/ruido",
+            Peso = "0,22290546128402258",
+            Contribución porcentual = "0,053"
+        },
+        {
+            Nombre de la puntuación = "Producto escalar de intensidades de referencia",
+            Peso = "0,55286410992793522",
+            Contribución porcentual = "0,023"
+        },
+        {
+            Nombre de la puntuación = "Forma de referencia (ponderada)",
+            Peso = "6,5432884658800239",
+            Contribución porcentual = "0,406"
+        },
+        {
+            Nombre de la puntuación = "Coelución de referencia (ponderada)",
+            Peso = "-0,035670132456496063",
+            Contribución porcentual = "0,028"
+        },
+        {
+            Nombre de la puntuación = "Número de coeluciones de referencia",
+            Peso = "0,52845914321359422",
+            Contribución porcentual = "0,099"
+        },
+        {
+            Nombre de la puntuación = "Intensidad del estándar",
+            Peso = "0,65850313905602031",
+            Contribución porcentual = "0,181"
+        }
+    ],
+    Usar señuelos = True,
+    Usa los segundos mejores picos = False
+},
+Integrar solo valores q significativos = True,
+Valor de corte del valor q = "0,001",
+Sobrescribir integración manual = True
+
+Undo Redo : Se reintegraron los picos con "testDIA"
+Summary   : Se reintegraron los picos con "testDIA"
+All Info  :
+Se reintegraron los picos con "testDIA"
+Reintegrar > Modelo de puntuación de picos es "testDIA"
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Intensidad", Peso = "0,29003346808583763", Contribución porcentual = "0,067" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Forma (ponderada)", Peso = "5,9841147990602224", Contribución porcentual = "0,519" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Coelución (ponderada)", Peso = "-0,062380571329079877", Contribución porcentual = "0,103" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Número de coeluciones", Peso = "0,668140904775243", Contribución porcentual = "0,15" }
+Reintegrar > Modelo de puntuación de picos > Puntuaciones de características : contiene { Nombre de la puntuación = "Relación señal/ruido", Peso = "0,796767785174247", Contribución porcentual = "0,161" }
+Reintegrar > Modelo de puntuación de picos > Usar señuelos es False
+Reintegrar > Modelo de puntuación de picos > Usa los segundos mejores picos es True
+Reintegrar > Integrar todos los picos es True
+Reintegrar > Sobrescribir integración manual es True
+Extra Info: Modelo de puntuación de picos = "testDIA": 
+{
+    Puntuaciones de características = 
+    [
+        {
+            Nombre de la puntuación = "Intensidad",
+            Peso = "0,29003346808583763",
+            Contribución porcentual = "0,067"
+        },
+        {
+            Nombre de la puntuación = "Forma (ponderada)",
+            Peso = "5,9841147990602224",
+            Contribución porcentual = "0,519"
+        },
+        {
+            Nombre de la puntuación = "Coelución (ponderada)",
+            Peso = "-0,062380571329079877",
+            Contribución porcentual = "0,103"
+        },
+        {
+            Nombre de la puntuación = "Número de coeluciones",
+            Peso = "0,668140904775243",
+            Contribución porcentual = "0,15"
+        },
+        {
+            Nombre de la puntuación = "Relación señal/ruido",
+            Peso = "0,796767785174247",
+            Contribución porcentual = "0,161"
+        }
+    ],
+    Usar señuelos = False,
+    Usa los segundos mejores picos = True
+},
+Integrar todos los picos = True,
+Sobrescribir integración manual = True
+

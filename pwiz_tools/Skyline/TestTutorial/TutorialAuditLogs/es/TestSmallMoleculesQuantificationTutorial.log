@@ -1,0 +1,402 @@
+Undo Redo : Se importó una lista de transiciones del Portapapeles
+Summary   : Se importó una lista de transiciones del Portapapeles
+All Info  :
+Se importó una lista de transiciones del Portapapeles
+Extra Info: 2 transiciones agregadas
+Columnas identificadas como 'Nombre de la lista de moléculas';'Nombre de la molécula';'Tipo de marcaje';'m/z del precursor';'Carga del precursor';'m/z del producto';'Carga del producto';'Voltaje de cono';'Energía de colisión explícita';'Tiempo de retención explícito'
+DrugX;Drug;light;283,04;1;129,96;1;26;16;2,7
+DrugX;Drug;heavy;286,04;1;133,00;1;26;16;2,7
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión se cambió de "Ninguno" a "Waters Xevo"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "2", Pendiente = "0,037", Ordenada en el origen = "-1,066" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "3", Pendiente = "0,036", Ordenada en el origen = "-1,328" }
+Configuración > Configuración de transiciones -- Predicción > Método de optimización se cambió de "Ninguno" a "Transición"
+Configuración > Configuración de transiciones -- Predicción > Usar valores de optimización si existen se cambió de False a True
+Configuración > Configuración de transiciones -- Instrumento > Tolerancia de m/z del método se cambió de "0,055" a "0,02"
+
+Undo Redo : Se importaron resultados de 47 archivos
+Summary   : Se importaron resultados de 47 archivos
+All Info  :
+Se importaron resultados de 47 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "80_0_1_1_00_1021523383.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "81_0_1_1_00_1021523466.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "82_0_1_1_00_1021523549.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "83_0_1_1_00_1021523621.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "84_0_1_1_00_1021523704.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "87_0_1_1_00_1021522990.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "88_0_1_1_00_1021523073.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "89_0_1_1_00_1021523156.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "90_0_1_1_00_1021523239.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "91_0_1_1_00_1021523311.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "92_0_1_1_00_1021523398.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "93_0_1_1_00_1021523471.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "94_0_1_1_00_1021523553.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "95_0_1_1_00_1021523636.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "96_0_1_1_00_1021523719.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Blank_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Blank_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Blank_03.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_1_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_1_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_2_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_2_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_3_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_3_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_4_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_4_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_5_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_5_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_6_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_6_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_7_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Cal_7_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "DoubleBlank1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "DoubleBlank2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "DoubleBlank3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_High_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_High_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_High_03.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_Low_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_Low_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_Low_03.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_Mid_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_Mid_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "QC_Mid_03.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "SPQC_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "SPQC_02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "SPQC_03.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "80_0_1_1_00_1021523383.mzML",
+    "81_0_1_1_00_1021523466.mzML",
+    "82_0_1_1_00_1021523549.mzML",
+    "83_0_1_1_00_1021523621.mzML",
+    "84_0_1_1_00_1021523704.mzML",
+    "87_0_1_1_00_1021522990.mzML",
+    "88_0_1_1_00_1021523073.mzML",
+    "89_0_1_1_00_1021523156.mzML",
+    "90_0_1_1_00_1021523239.mzML",
+    "91_0_1_1_00_1021523311.mzML",
+    "92_0_1_1_00_1021523398.mzML",
+    "93_0_1_1_00_1021523471.mzML",
+    "94_0_1_1_00_1021523553.mzML",
+    "95_0_1_1_00_1021523636.mzML",
+    "96_0_1_1_00_1021523719.mzML",
+    "Blank_01.mzML",
+    "Blank_02.mzML",
+    "Blank_03.mzML",
+    "Cal_1_01.mzML",
+    "Cal_1_02.mzML",
+    "Cal_2_01.mzML",
+    "Cal_2_02.mzML",
+    "Cal_3_01.mzML",
+    "Cal_3_02.mzML",
+    "Cal_4_01.mzML",
+    "Cal_4_02.mzML",
+    "Cal_5_01.mzML",
+    "Cal_5_02.mzML",
+    "Cal_6_01.mzML",
+    "Cal_6_02.mzML",
+    "Cal_7_01.mzML",
+    "Cal_7_02.mzML",
+    "DoubleBlank1.mzML",
+    "DoubleBlank2.mzML",
+    "DoubleBlank3.mzML",
+    "QC_High_01.mzML",
+    "QC_High_02.mzML",
+    "QC_High_03.mzML",
+    "QC_Low_01.mzML",
+    "QC_Low_02.mzML",
+    "QC_Low_03.mzML",
+    "QC_Mid_01.mzML",
+    "QC_Mid_02.mzML",
+    "QC_Mid_03.mzML",
+    "SPQC_01.mzML",
+    "SPQC_02.mzML",
+    "SPQC_03.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+Summary   : Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+All Info  :
+Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+Se cambió el tiempo inicial de todos los picos de DrugX > Drug > 283,0400+ en "DoubleBlank2" de 2,48 a 2,94
+Se cambió el tiempo final de todos los picos de DrugX > Drug > 283,0400+ en "DoubleBlank2" de 2,50 a 2,94
+
+Undo Redo : Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+Summary   : Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+All Info  :
+Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+Se cambió el tiempo inicial de todos los picos de DrugX > Drug > 283,0400+ en "DoubleBlank3" de 2,74 a 2,94
+Se cambió el tiempo final de todos los picos de DrugX > Drug > 283,0400+ en "DoubleBlank3" de 2,75 a 2,94
+
+Undo Redo : Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+Summary   : Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+All Info  :
+Se cambiaron los límites del pico de DrugX > Drug > 283,0400+
+Se cambió el tiempo inicial de todos los picos de DrugX > Drug > 283,0400+ en "DoubleBlank1" de 2,85 a 2,94
+Se cambió el tiempo final de todos los picos de DrugX > Drug > 283,0400+ en "DoubleBlank1" de 2,86 a 2,94
+
+Undo Redo : Se cambió Configuración de moléculas -- Cuantificación
+Summary   : Se cambió Configuración > Configuración de moléculas -- Cuantificación
+All Info  :
+Se cambió Configuración de moléculas -- Cuantificación
+Configuración > Configuración de moléculas -- Cuantificación > Ponderación de la regresión se cambió de "Ninguno" a "1 / (x * x)"
+Configuración > Configuración de moléculas -- Cuantificación > Ajuste de regresión se cambió de "Ninguno" a "Lineal"
+Configuración > Configuración de moléculas -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con pesado"
+Configuración > Configuración de moléculas -- Cuantificación > Unidades se cambió de Faltante a "uM"
+
+Undo Redo : Se pegaron 52 valores en la cuadrícula de documento
+Summary   : Se pegaron 52 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 52 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Réplicas"
+Se estableció Tipo de muestra de Blank_01 en "Muestra cero"
+Se estableció Tipo de muestra de Blank_02 en "Muestra cero"
+Se estableció Tipo de muestra de Blank_03 en "Muestra cero"
+Se estableció Tipo de muestra de Cal_1_01 en "Estándar"
+Se estableció Concentración del analito de Cal_1_01 en "10"
+Se estableció Tipo de muestra de Cal_1_02 en "Estándar"
+Se estableció Concentración del analito de Cal_1_02 en "10"
+Se estableció Tipo de muestra de Cal_2_01 en "Estándar"
+Se estableció Concentración del analito de Cal_2_01 en "20"
+Se estableció Tipo de muestra de Cal_2_02 en "Estándar"
+Se estableció Concentración del analito de Cal_2_02 en "20"
+Se estableció Tipo de muestra de Cal_3_01 en "Estándar"
+Se estableció Concentración del analito de Cal_3_01 en "100"
+Se estableció Tipo de muestra de Cal_3_02 en "Estándar"
+Se estableció Concentración del analito de Cal_3_02 en "100"
+Se estableció Tipo de muestra de Cal_4_01 en "Estándar"
+Se estableció Concentración del analito de Cal_4_01 en "200"
+Se estableció Tipo de muestra de Cal_4_02 en "Estándar"
+Se estableció Concentración del analito de Cal_4_02 en "200"
+Se estableció Tipo de muestra de Cal_5_01 en "Estándar"
+Se estableció Concentración del analito de Cal_5_01 en "400"
+Se estableció Tipo de muestra de Cal_5_02 en "Estándar"
+Se estableció Concentración del analito de Cal_5_02 en "400"
+Se estableció Tipo de muestra de Cal_6_01 en "Estándar"
+Se estableció Concentración del analito de Cal_6_01 en "600"
+Se estableció Tipo de muestra de Cal_6_02 en "Estándar"
+Se estableció Concentración del analito de Cal_6_02 en "600"
+Se estableció Tipo de muestra de Cal_7_01 en "Estándar"
+Se estableció Concentración del analito de Cal_7_01 en "800"
+Se estableció Tipo de muestra de Cal_7_02 en "Estándar"
+Se estableció Concentración del analito de Cal_7_02 en "800"
+Se estableció Tipo de muestra de DoubleBlank1 en "Doble blanco"
+Se estableció Tipo de muestra de DoubleBlank2 en "Doble blanco"
+Se estableció Tipo de muestra de DoubleBlank3 en "Doble blanco"
+Se estableció Tipo de muestra de QC_High_01 en "Control de calidad"
+Se estableció Concentración del analito de QC_High_01 en "589"
+Se estableció Tipo de muestra de QC_High_02 en "Control de calidad"
+Se estableció Concentración del analito de QC_High_02 en "589"
+Se estableció Tipo de muestra de QC_High_03 en "Control de calidad"
+Se estableció Concentración del analito de QC_High_03 en "589"
+Se estableció Tipo de muestra de QC_Low_01 en "Control de calidad"
+Se estableció Concentración del analito de QC_Low_01 en "121"
+Se estableció Tipo de muestra de QC_Low_02 en "Control de calidad"
+Se estableció Concentración del analito de QC_Low_02 en "121"
+Se estableció Tipo de muestra de QC_Low_03 en "Control de calidad"
+Se estableció Concentración del analito de QC_Low_03 en "121"
+Se estableció Tipo de muestra de QC_Mid_01 en "Control de calidad"
+Se estableció Concentración del analito de QC_Mid_01 en "346"
+Se estableció Tipo de muestra de QC_Mid_02 en "Control de calidad"
+Se estableció Concentración del analito de QC_Mid_02 en "346"
+Se estableció Tipo de muestra de QC_Mid_03 en "Control de calidad"
+Se estableció Concentración del analito de QC_Mid_03 en "346"
+Extra Info: Blank_01	Muestra cero	
+Blank_02	Muestra cero	
+Blank_03	Muestra cero	
+Cal_1_01	Estándar	10
+Cal_1_02	Estándar	10
+Cal_2_01	Estándar	20
+Cal_2_02	Estándar	20
+Cal_3_01	Estándar	100
+Cal_3_02	Estándar	100
+Cal_4_01	Estándar	200
+Cal_4_02	Estándar	200
+Cal_5_01	Estándar	400
+Cal_5_02	Estándar	400
+Cal_6_01	Estándar	600
+Cal_6_02	Estándar	600
+Cal_7_01	Estándar	800
+Cal_7_02	Estándar	800
+DoubleBlank1	Doble blanco	
+DoubleBlank2	Doble blanco	
+DoubleBlank3	Doble blanco	
+QC_High_01	Control de calidad	589
+QC_High_02	Control de calidad	589
+QC_High_03	Control de calidad	589
+QC_Low_01	Control de calidad	121
+QC_Low_02	Control de calidad	121
+QC_Low_03	Control de calidad	121
+QC_Mid_01	Control de calidad	346
+QC_Mid_02	Control de calidad	346
+QC_Mid_03	Control de calidad	346
+SPQC_01	Desconocido	
+SPQC_02	Desconocido	
+SPQC_03	Desconocido	
+
+Nombre del informe = "Réplicas"
+
+Undo Redo : Se estableció Excluir de la calibración de Drug en True
+Summary   : Se estableció Excluir de la calibración de Drug en True
+All Info  :
+Se estableció Excluir de la calibración de Drug en True
+
+Undo Redo : Se estableció Excluir de la calibración de Drug en True
+Summary   : Se estableció Excluir de la calibración de Drug en True
+All Info  :
+Se estableció Excluir de la calibración de Drug en True
+
+Undo Redo : Se importaron resultados de 66 archivos
+Summary   : Se importaron resultados de 66 archivos
+All Info  :
+Se importaron resultados de 66 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "04_0_1_1_00_1021523001.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "05_0_1_1_00_1021523088.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "06_0_1_1_00_1021523161.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "07_0_1_1_00_1021523243.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "08_0_1_1_00_1021523326.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "09_0_1_1_00_1021523409.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "10_0_1_1_00_1021523485.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "11_0_1_1_00_1021523568.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "12_0_1_1_00_1021523641.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "16_0_1_1_00_1021523016.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "17_0_1_1_00_1021523092.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "18_0_1_1_00_1021523175.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "19_0_1_1_00_1021523258.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "20_0_1_1_00_1021523331.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "21_0_1_1_00_1021523413.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "22_0_1_1_00_1021523490.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "23_0_1_1_00_1021523572.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "24_0_1_1_00_1021523655.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "27_0_1_1_00_1007791731.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "28_0_1_1_00_1021523021.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "29_0_1_1_00_1021523103.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "30_0_1_1_00_1021523180.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "31_0_1_1_00_1021523262.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "32_0_1_1_00_1021523345.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "33_0_1_1_00_1021523428.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "34_0_1_1_00_1021523501.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "35_0_1_1_00_1021523587.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "36_0_1_1_00_1021523660.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "39_0_1_1_00_1007791731.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "40_0_1_1_00_1021523035.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "41_0_1_1_00_1021523118.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "42_0_1_1_00_1021523194.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "43_0_1_1_00_1021523277.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "44_0_1_1_00_1021523350.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "45_0_1_1_00_1021523432.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "46_0_1_1_00_1021523515.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "47_0_1_1_00_1021523591.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "48_0_1_1_00_1021523674.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "51_0_1_1_00_1021522966.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "52_0_1_1_00_1021523040.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "53_0_1_1_00_1021523122.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "54_0_1_1_00_1021523205.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "55_0_1_1_00_1021523281.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "56_0_1_1_00_1021523364.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "57_0_1_1_00_1021523447.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "58_0_1_1_00_1021523520.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "59_0_1_1_00_1021523602.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "60_0_1_1_00_1021523689.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "63_0_1_1_00_1021522971.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "64_0_1_1_00_1021523054.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "65_0_1_1_00_1021523137.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "66_0_1_1_00_1021523210.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "67_0_1_1_00_1021523296.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "68_0_1_1_00_1021523379.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "69_0_1_1_00_1021523451.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "70_0_1_1_00_1021523534.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "71_0_1_1_00_1021523617.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "72_0_1_1_00_1021523693.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "74_0_1_1_00_1021520658.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "74_0_1_2_00_1021520658.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "74_0_1_3_00_1021520658.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "75_0_1_1_00_1021522985.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "76_0_1_1_00_1021523069.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "77_0_1_1_00_1021523141.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "78_0_1_1_00_1021523224.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "79_0_1_1_00_1021523307.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "04_0_1_1_00_1021523001.mzML",
+    "05_0_1_1_00_1021523088.mzML",
+    "06_0_1_1_00_1021523161.mzML",
+    "07_0_1_1_00_1021523243.mzML",
+    "08_0_1_1_00_1021523326.mzML",
+    "09_0_1_1_00_1021523409.mzML",
+    "10_0_1_1_00_1021523485.mzML",
+    "11_0_1_1_00_1021523568.mzML",
+    "12_0_1_1_00_1021523641.mzML",
+    "16_0_1_1_00_1021523016.mzML",
+    "17_0_1_1_00_1021523092.mzML",
+    "18_0_1_1_00_1021523175.mzML",
+    "19_0_1_1_00_1021523258.mzML",
+    "20_0_1_1_00_1021523331.mzML",
+    "21_0_1_1_00_1021523413.mzML",
+    "22_0_1_1_00_1021523490.mzML",
+    "23_0_1_1_00_1021523572.mzML",
+    "24_0_1_1_00_1021523655.mzML",
+    "27_0_1_1_00_1007791731.mzML",
+    "28_0_1_1_00_1021523021.mzML",
+    "29_0_1_1_00_1021523103.mzML",
+    "30_0_1_1_00_1021523180.mzML",
+    "31_0_1_1_00_1021523262.mzML",
+    "32_0_1_1_00_1021523345.mzML",
+    "33_0_1_1_00_1021523428.mzML",
+    "34_0_1_1_00_1021523501.mzML",
+    "35_0_1_1_00_1021523587.mzML",
+    "36_0_1_1_00_1021523660.mzML",
+    "39_0_1_1_00_1007791731.mzML",
+    "40_0_1_1_00_1021523035.mzML",
+    "41_0_1_1_00_1021523118.mzML",
+    "42_0_1_1_00_1021523194.mzML",
+    "43_0_1_1_00_1021523277.mzML",
+    "44_0_1_1_00_1021523350.mzML",
+    "45_0_1_1_00_1021523432.mzML",
+    "46_0_1_1_00_1021523515.mzML",
+    "47_0_1_1_00_1021523591.mzML",
+    "48_0_1_1_00_1021523674.mzML",
+    "51_0_1_1_00_1021522966.mzML",
+    "52_0_1_1_00_1021523040.mzML",
+    "53_0_1_1_00_1021523122.mzML",
+    "54_0_1_1_00_1021523205.mzML",
+    "55_0_1_1_00_1021523281.mzML",
+    "56_0_1_1_00_1021523364.mzML",
+    "57_0_1_1_00_1021523447.mzML",
+    "58_0_1_1_00_1021523520.mzML",
+    "59_0_1_1_00_1021523602.mzML",
+    "60_0_1_1_00_1021523689.mzML",
+    "63_0_1_1_00_1021522971.mzML",
+    "64_0_1_1_00_1021523054.mzML",
+    "65_0_1_1_00_1021523137.mzML",
+    "66_0_1_1_00_1021523210.mzML",
+    "67_0_1_1_00_1021523296.mzML",
+    "68_0_1_1_00_1021523379.mzML",
+    "69_0_1_1_00_1021523451.mzML",
+    "70_0_1_1_00_1021523534.mzML",
+    "71_0_1_1_00_1021523617.mzML",
+    "72_0_1_1_00_1021523693.mzML",
+    "74_0_1_1_00_1021520658.mzML",
+    "74_0_1_2_00_1021520658.mzML",
+    "74_0_1_3_00_1021520658.mzML",
+    "75_0_1_1_00_1021522985.mzML",
+    "76_0_1_1_00_1021523069.mzML",
+    "77_0_1_1_00_1021523141.mzML",
+    "78_0_1_1_00_1021523224.mzML",
+    "79_0_1_1_00_1021523307.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+

@@ -558,7 +558,7 @@ namespace pwiz.Skyline.UtilUI
                         foreach (var c in cgv.Columns)
                         {
                             var col = c as DataGridViewColumn;
-                            if (col != null && TRANSLATION_TABLE.Any(kvp => col.HeaderText.Contains(kvp.Value)))
+                            if (col != null && TranslationTable.Any(kvp => col.HeaderText.Contains(kvp.Value)))
                             {
                                 xlate = false;
                                 break;

@@ -1,0 +1,407 @@
+Undo Redo : Se cambió Configuración de péptidos
+Summary   : Se cambió Configuración > Configuración de péptidos
+All Info  :
+Se cambió Configuración de péptidos
+Configuración > Configuración de péptidos -- Digestión > Máx. de cortes omitidos se cambió de "0" a "1"
+Configuración > Configuración de péptidos > Proteoma de fondo se cambió de "None" a "mouse-proteome"
+Configuración > Configuración de péptidos > Proteoma de fondo > Ruta de la base de datos del proteoma de fondo es "mouse-proteome.protdb"
+Configuración > Configuración de péptidos -- Predicción > Ventana de tiempo se cambió de "2" a "5"
+Configuración > Configuración de péptidos -- Filtro > Excluir AA N-terminales se cambió de "25" a "0"
+Configuración > Configuración de péptidos -- Filtro > Longitud mín. se cambió de "8" a "7"
+Configuración > Configuración de péptidos -- Filtro > Longitud máx. se cambió de "25" a "26"
+Configuración > Configuración de péptidos -- Filtro > Unicidad de péptidos se cambió de "ninguno" a "proteína"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "shotgun"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "shotgun" > Ruta es "shotgun.blib"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "heavy"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "heavy" > Ruta es "heavy.blib"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminoácido es "K"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extremo es "C"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa monoisotópica es "8,014199"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa promedio es "7,941847"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(4) (C-term R)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Aminoácido es "R"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Extremo es "C"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masa monoisotópica es "10,008269"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masa promedio es "9,928665"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N es True
+Configuración > Configuración de péptidos -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con pesado"
+Configuración > Configuración de péptidos -- Cuantificación > Nivel de MS se cambió de Faltante a "2"
+Configuración > Configuración de péptidos -- Cuantificación > Unidades se cambió de Faltante a "fmol"
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Filtro > Cargas de precursores de péptidos se cambió de "2" a "2, 3"
+Configuración > Configuración de transiciones -- Filtro > Cargas de iones de péptidos se cambió de "1" a "1, 2"
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion se cambió de "y" a "y, b"
+Configuración > Configuración de transiciones -- Filtro > Inicio de selección de iones producto se cambió de "m/z > precursor" a "ion 1"
+Configuración > Configuración de transiciones -- Filtro > Fin de selección de iones producto se cambió de "3 iones" a "último ion"
+Configuración > Configuración de transiciones -- Filtro > Iones especiales: se quitó todo
+Configuración > Configuración de transiciones -- Filtro > Ventana de exclusión de m/z del precursor se cambió de "0" a "5"
+Configuración > Configuración de transiciones -- Biblioteca > Tolerancia de coincidencia de iones se cambió de "0,5" m/z a "0,05" m/z
+Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió de "0" a "3"
+Configuración > Configuración de transiciones -- Biblioteca > Iones producto se cambió de "3" a "10"
+Configuración > Configuración de transiciones -- Biblioteca > Selección se cambió de "De cargas y tipos de ion filtrados" a "De iones producto filtrados"
+Configuración > Configuración de transiciones -- Instrumento > m/z mín. se cambió de "50" a "340"
+Configuración > Configuración de transiciones -- Instrumento > m/z máx. se cambió de "1500" a "1200"
+Configuración > Configuración de transiciones -- Barrido completo > Método de adquisición se cambió de "Ninguno" a "PRM"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de productos se cambió de "Ninguno" a "Centroide"
+Configuración > Configuración de transiciones -- Barrido completo > Exactitud de masa se cambió de Faltante a "10"
+Configuración > Configuración de transiciones -- Barrido completo > Tipo de filtro de tiempo de retención se cambió de "Usar solo barridos dentro del intervalo de tiempo de las identificaciones MS/MS" a "Incluir todos los barridos coincidentes"
+Configuración > Configuración de transiciones -- Barrido completo > Longitud del filtro de tiempo de retención se cambió de "5" a "0"
+
+Undo Redo : Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Summary   : Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió a True
+All Info  :
+Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+
+Undo Redo : Se insertaron 31 péptidos
+Summary   : Se insertaron 31 péptidos
+All Info  :
+Se insertaron 31 péptidos
+Extra Info: Secuencia del péptido	Nombre de la proteína	Descripción de la proteína
+GVDC[+57]QEVSQEK	sp|Q61687|ATRX_MOUSE	Transcriptional regulator ATRX OS=Mus musculus GN=Atrx PE=1 SV=3
+VVEATNSMTAVR	sp|Q61687|ATRX_MOUSE	Transcriptional regulator ATRX OS=Mus musculus GN=Atrx PE=1 SV=3
+TSQSGLNTLSQR	sp|O70126|AURKB_MOUSE	Aurora kinase B OS=Mus musculus GN=Aurkb PE=1 SV=2
+IADFGWSVHAPSLR	sp|O70126|AURKB_MOUSE	Aurora kinase B OS=Mus musculus GN=Aurkb PE=1 SV=2
+AMQAVQQEGAGGQQEEK	sp|Q9Z1S0|BUB1B_MOUSE	Mitotic checkpoint serine/threonine-protein kinase BUB1 beta OS=Mus musculus GN=Bub1b PE=1 SV=2
+SPATGGPQVLNAQR	sp|Q9Z1S0|BUB1B_MOUSE	Mitotic checkpoint serine/threonine-protein kinase BUB1 beta OS=Mus musculus GN=Bub1b PE=1 SV=2
+DAGSALLSLHQEDQENVNPEK	sp|P51943|CCNA2_MOUSE	Cyclin-A2 OS=Mus musculus GN=Ccna2 PE=1 SV=2
+QLEEEQSVRPK	sp|P24860|CCNB1_MOUSE	G2/mitotic-specific cyclin-B1 OS=Mus musculus GN=Ccnb1 PE=1 SV=3
+LSGKPQNAPEGYQNR	sp|Q9JJ66|CDC20_MOUSE	Cell division cycle protein 20 homolog OS=Mus musculus GN=Cdc20 PE=1 SV=2
+GSISENEAQGASTQDTAK	sp|Q6RT24|CENPE_MOUSE	Centromere-associated protein E OS=Mus musculus GN=Cenpe PE=1 SV=1
+FIQPNIGELPTALK	sp|A2AGT5|CKAP5_MOUSE	Cytoskeleton-associated protein 5 OS=Mus musculus GN=Ckap5 PE=1 SV=1
+LDDIFEPVLIPEPK	sp|A2AGT5|CKAP5_MOUSE	Cytoskeleton-associated protein 5 OS=Mus musculus GN=Ckap5 PE=1 SV=1
+FYTQQWEDYR	sp|Q9WTX6|CUL1_MOUSE	Cullin-1 OS=Mus musculus GN=Cul1 PE=1 SV=1
+ESFESQFLADTER	sp|Q9WTX6|CUL1_MOUSE	Cullin-1 OS=Mus musculus GN=Cul1 PE=1 SV=1
+SPLAELGVLK	sp|Q8BHK9|ERC6L_MOUSE	DNA excision repair protein ERCC-6-like OS=Mus musculus GN=Ercc6l PE=1 SV=1
+ASLGPNLDLQDSVVLYHR	sp|Q8BHK9|ERC6L_MOUSE	DNA excision repair protein ERCC-6-like OS=Mus musculus GN=Ercc6l PE=1 SV=1
+AQGLDLLQAVLTR	sp|P60330|ESPL1_MOUSE	Separin OS=Mus musculus GN=Espl1 PE=1 SV=1
+EVAQAATPQNPVNQGK	sp|Q8R080|GTSE1_MOUSE	G2 and S phase-expressed protein 1 OS=Mus musculus GN=Gtse1 PE=1 SV=2
+GSQSDVLQDKPSTAPDAASR	sp|Q8R080|GTSE1_MOUSE	G2 and S phase-expressed protein 1 OS=Mus musculus GN=Gtse1 PE=1 SV=2
+LAASASTQQFQEVK	sp|P97329|KI20A_MOUSE	Kinesin-like protein KIF20A OS=Mus musculus GN=Kif20a PE=2 SV=1
+TPTC[+57]QSSTDSSPYAR	sp|P97329|KI20A_MOUSE	Kinesin-like protein KIF20A OS=Mus musculus GN=Kif20a PE=2 SV=1
+LNLVDLAGSENIGR	sp|Q6P9P6|KIF11_MOUSE	Kinesin-like protein KIF11 OS=Mus musculus GN=Kif11 PE=1 SV=1
+EAGNINQSLLTLGR	sp|Q6P9P6|KIF11_MOUSE	Kinesin-like protein KIF11 OS=Mus musculus GN=Kif11 PE=1 SV=1
+LTDDHVQFLIYQILR	sp|P47811|MK14_MOUSE	Mitogen-activated protein kinase 14 OS=Mus musculus GN=Mapk14 PE=1 SV=3
+SLAPVELLLR	sp|P70268|PKN1_MOUSE	Serine/threonine-protein kinase N1 OS=Mus musculus GN=Pkn1 PE=1 SV=3
+KLEEEEEGSAPATSR	sp|A2APB8|TPX2_MOUSE	Targeting protein for Xklp2 OS=Mus musculus GN=Tpx2 PE=1 SV=1
+NVTQAEPFSLETDK	sp|A2APB8|TPX2_MOUSE	Targeting protein for Xklp2 OS=Mus musculus GN=Tpx2 PE=1 SV=1
+EVTTLTADPPDGIK	sp|Q921J4|UBE2S_MOUSE	Ubiquitin-conjugating enzyme E2 S OS=Mus musculus GN=Ube2s PE=1 SV=1
+LLTEIHGGAC[+57]STSSGR	sp|Q921J4|UBE2S_MOUSE	Ubiquitin-conjugating enzyme E2 S OS=Mus musculus GN=Ube2s PE=1 SV=1
+LAEQFAAGEVLTDMSR	sp|Q80X41|VRK1_MOUSE	Serine/threonine-protein kinase VRK1 OS=Mus musculus GN=Vrk1 PE=1 SV=2
+SVESQGAIHGSMSQPAAGC[+57]SSSDSSR	sp|Q80X41|VRK1_MOUSE	Serine/threonine-protein kinase VRK1 OS=Mus musculus GN=Vrk1 PE=1 SV=2
+		
+
+Undo Redo : Se importaron resultados de "heavy-PRM.raw"
+Summary   : Se importaron resultados de "heavy-PRM.raw"
+All Info  :
+Se importaron resultados de "heavy-PRM.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "heavy-PRM.raw"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "heavy-PRM.raw"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se quitaron los resultados faltantes
+Summary   : Se quitaron los resultados faltantes
+All Info  :
+Se quitaron los resultados faltantes
+
+Undo Redo : Dianas refinadas
+Summary   : Dianas refinadas
+All Info  :
+Dianas refinadas
+Configuración avanzada de refinamiento > Quitar tipo de marcaje es "Light"
+Extra Info: Quitar tipo de marcaje = "Light"
+
+Undo Redo : Dianas refinadas
+Summary   : Dianas refinadas
+All Info  :
+Dianas refinadas
+Configuración avanzada de refinamiento > Agregar tipo de marcaje es "Light"
+Extra Info: Agregar tipo de marcaje = "Light"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se quitaron todas las réplicas
+
+Undo Redo : Se importaron resultados de 9 archivos
+Summary   : Se importaron resultados de 9 archivos
+All Info  :
+Se importaron resultados de 9 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "G1_rep1.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "G1_rep2.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "G1_rep3.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "G2M_rep1.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "G2M_rep2.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "G2M_rep3.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "S_rep1.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "S_rep2.raw"
+Configuración de importación de resultados > Nombres de archivo : contiene "S_rep3.raw"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "G1_rep1.raw",
+    "G1_rep2.raw",
+    "G1_rep3.raw",
+    "G2M_rep1.raw",
+    "G2M_rep2.raw",
+    "G2M_rep3.raw",
+    "S_rep1.raw",
+    "S_rep2.raw",
+    "S_rep3.raw"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se seleccionaron 5 elementos secundarios para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+Summary   : Se seleccionaron 5 elementos secundarios para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+All Info  :
+Se seleccionaron 5 elementos secundarios para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+Se seleccionó el elemento secundario Q [y7] - 847,4156+ (rango 4) para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+Se seleccionó el elemento secundario E [y6] - 719,3570+ (rango 2) para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+Se seleccionó el elemento secundario V [y5] - 590,3144+ (rango 3) para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+Se seleccionó el elemento secundario S [y4] - 491,2460+ (rango 1) para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+Se seleccionó el elemento secundario Q [y3] - 404,2140+ (rango 5) para sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++
+
+Undo Redo : Dianas refinadas
+Summary   : Dianas refinadas
+All Info  :
+Dianas refinadas
+Configuración avanzada de refinamiento > Relación mín. de picos encontrados es "0,5"
+Extra Info: Relación mín. de picos encontrados = "0,5"
+
+Undo Redo : Se eliminó la diana sp|Q6P9P6|KIF11_MOUSE > R.EAGNINQSLLTLGR.V [283, 296] > 743,4046++ > N [b4] - 372,1514+ (rango 10)
+Summary   : Se eliminó la diana sp|Q6P9P6|KIF11_MOUSE > R.EAGNINQSLLTLGR.V [283, 296] > 743,4046++ > N [b4] - 372,1514+ (rango 10)
+All Info  :
+Se eliminó la diana sp|Q6P9P6|KIF11_MOUSE > R.EAGNINQSLLTLGR.V [283, 296] > 743,4046++ > N [b4] - 372,1514+ (rango 10)
+
+Undo Redo : Se pegaron 31 valores en la cuadrícula de documento
+Summary   : Se pegaron 31 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 31 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Cuantificación de péptidos"
+Se estableció Concentración del estándar interno de GVDC[+57.021464]QEVSQEK en "10"
+Se estableció Concentración del estándar interno de VVEATNSMTAVR en "10"
+Se estableció Concentración del estándar interno de TSQSGLNTLSQR en "10"
+Se estableció Concentración del estándar interno de IADFGWSVHAPSLR en "20"
+Se estableció Concentración del estándar interno de AMQAVQQEGAGGQQEEK en "10"
+Se estableció Concentración del estándar interno de SPATGGPQVLNAQR en "10"
+Se estableció Concentración del estándar interno de DAGSALLSLHQEDQENVNPEK en "10"
+Se estableció Concentración del estándar interno de QLEEEQSVRPK en "2"
+Se estableció Concentración del estándar interno de LSGKPQNAPEGYQNR en "2"
+Se estableció Concentración del estándar interno de GSISENEAQGASTQDTAK en "2"
+Se estableció Concentración del estándar interno de FIQPNIGELPTALK en "100"
+Se estableció Concentración del estándar interno de LDDIFEPVLIPEPK en "20"
+Se estableció Concentración del estándar interno de FYTQQWEDYR en "10"
+Se estableció Concentración del estándar interno de ESFESQFLADTER en "20"
+Se estableció Concentración del estándar interno de SPLAELGVLK en "10"
+Se estableció Concentración del estándar interno de ASLGPNLDLQDSVVLYHR en "20"
+Se estableció Concentración del estándar interno de AQGLDLLQAVLTR en "20"
+Se estableció Concentración del estándar interno de EVAQAATPQNPVNQGK en "10"
+Se estableció Concentración del estándar interno de GSQSDVLQDKPSTAPDAASR en "10"
+Se estableció Concentración del estándar interno de LAASASTQQFQEVK en "10"
+Se estableció Concentración del estándar interno de TPTC[+57.021464]QSSTDSSPYAR en "2"
+Se estableció Concentración del estándar interno de LNLVDLAGSENIGR en "20"
+Se estableció Concentración del estándar interno de EAGNINQSLLTLGR en "20"
+Se estableció Concentración del estándar interno de LTDDHVQFLIYQILR en "100"
+Se estableció Concentración del estándar interno de SLAPVELLLR en "20"
+Se estableció Concentración del estándar interno de KLEEEEEGSAPATSR en "10"
+Se estableció Concentración del estándar interno de NVTQAEPFSLETDK en "10"
+Se estableció Concentración del estándar interno de EVTTLTADPPDGIK en "20"
+Se estableció Concentración del estándar interno de LLTEIHGGAC[+57.021464]STSSGR en "10"
+Se estableció Concentración del estándar interno de LAEQFAAGEVLTDMSR en "100"
+Se estableció Concentración del estándar interno de SVESQGAIHGSMSQPAAGC[+57.021464]SSSDSSR en "10"
+Extra Info: 10
+10
+10
+20
+10
+10
+10
+2
+2
+2
+100
+20
+10
+20
+10
+20
+20
+10
+10
+10
+2
+20
+20
+100
+20
+10
+10
+20
+10
+100
+10
+
+Nombre del informe = "Cuantificación de péptidos"
+
+Undo Redo : Se cambió Anotaciones
+Summary   : Se cambió Configuración > Configuración del documento -- Anotaciones
+All Info  :
+Se cambió Anotaciones
+Configuración > Configuración del documento -- Anotaciones : se agregó "Condition"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Tipo es "Lista de valores"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "G1"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "G2M"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "S"
+Configuración > Configuración del documento -- Anotaciones : se agregó "BioReplicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Tipo es "Número"
+
+Undo Redo : Se estableció BioReplicate de G1_rep1 en "0"
+Summary   : Se estableció BioReplicate de G1_rep1 en "0"
+All Info  :
+Se estableció BioReplicate de G1_rep1 en "0"
+
+Undo Redo : Se estableció Condition de G1_rep1 en "G1"
+Summary   : Se estableció Condition de G1_rep1 en "G1"
+All Info  :
+Se estableció Condition de G1_rep1 en "G1"
+
+Undo Redo : Se estableció BioReplicate de G1_rep2 en "1"
+Summary   : Se estableció BioReplicate de G1_rep2 en "1"
+All Info  :
+Se estableció BioReplicate de G1_rep2 en "1"
+
+Undo Redo : Se estableció Condition de G1_rep2 en "G1"
+Summary   : Se estableció Condition de G1_rep2 en "G1"
+All Info  :
+Se estableció Condition de G1_rep2 en "G1"
+
+Undo Redo : Se estableció BioReplicate de G1_rep3 en "2"
+Summary   : Se estableció BioReplicate de G1_rep3 en "2"
+All Info  :
+Se estableció BioReplicate de G1_rep3 en "2"
+
+Undo Redo : Se estableció Condition de G1_rep3 en "G1"
+Summary   : Se estableció Condition de G1_rep3 en "G1"
+All Info  :
+Se estableció Condition de G1_rep3 en "G1"
+
+Undo Redo : Se estableció BioReplicate de G2M_rep1 en "3"
+Summary   : Se estableció BioReplicate de G2M_rep1 en "3"
+All Info  :
+Se estableció BioReplicate de G2M_rep1 en "3"
+
+Undo Redo : Se estableció Condition de G2M_rep1 en "G2M"
+Summary   : Se estableció Condition de G2M_rep1 en "G2M"
+All Info  :
+Se estableció Condition de G2M_rep1 en "G2M"
+
+Undo Redo : Se estableció BioReplicate de G2M_rep2 en "4"
+Summary   : Se estableció BioReplicate de G2M_rep2 en "4"
+All Info  :
+Se estableció BioReplicate de G2M_rep2 en "4"
+
+Undo Redo : Se estableció Condition de G2M_rep2 en "G2M"
+Summary   : Se estableció Condition de G2M_rep2 en "G2M"
+All Info  :
+Se estableció Condition de G2M_rep2 en "G2M"
+
+Undo Redo : Se estableció BioReplicate de G2M_rep3 en "5"
+Summary   : Se estableció BioReplicate de G2M_rep3 en "5"
+All Info  :
+Se estableció BioReplicate de G2M_rep3 en "5"
+
+Undo Redo : Se estableció Condition de G2M_rep3 en "G2M"
+Summary   : Se estableció Condition de G2M_rep3 en "G2M"
+All Info  :
+Se estableció Condition de G2M_rep3 en "G2M"
+
+Undo Redo : Se estableció BioReplicate de S_rep1 en "6"
+Summary   : Se estableció BioReplicate de S_rep1 en "6"
+All Info  :
+Se estableció BioReplicate de S_rep1 en "6"
+
+Undo Redo : Se estableció Condition de S_rep1 en "S"
+Summary   : Se estableció Condition de S_rep1 en "S"
+All Info  :
+Se estableció Condition de S_rep1 en "S"
+
+Undo Redo : Se estableció BioReplicate de S_rep2 en "7"
+Summary   : Se estableció BioReplicate de S_rep2 en "7"
+All Info  :
+Se estableció BioReplicate de S_rep2 en "7"
+
+Undo Redo : Se estableció Condition de S_rep2 en "S"
+Summary   : Se estableció Condition de S_rep2 en "S"
+All Info  :
+Se estableció Condition de S_rep2 en "S"
+
+Undo Redo : Se estableció BioReplicate de S_rep3 en "8"
+Summary   : Se estableció BioReplicate de S_rep3 en "8"
+All Info  :
+Se estableció BioReplicate de S_rep3 en "8"
+
+Undo Redo : Se estableció Condition de S_rep3 en "S"
+Summary   : Se estableció Condition de S_rep3 en "S"
+All Info  :
+Se estableció Condition de S_rep3 en "S"
+
+Undo Redo : Se cambió Comparaciones de grupos
+Summary   : Se cambió Configuración > Configuración del documento -- Comparaciones de grupos
+All Info  :
+Se cambió Comparaciones de grupos
+Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "G2M-vs-G1"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Anotación del grupo de control es "Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Valor del grupo de control es "G1"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Valor con el que comparar es "G2M"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Anotación de identidad es "BioReplicate"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Método de normalización es "Relación con pesado"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Método de resumen es "Suma de las áreas de las transiciones"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Nivel de confianza es "95"
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Ámbito de proteína es True
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Usar cero para los picos ausentes es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Valor de corte del valor q es Faltante
+Configuración > Configuración del documento -- Comparaciones de grupos > "G2M-vs-G1" > Filas de formato es Vacío
+Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "S-vs-G1"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Anotación del grupo de control es "Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Valor del grupo de control es "G1"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Valor con el que comparar es "S"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Anotación de identidad es "BioReplicate"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Método de normalización es "Relación con pesado"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Método de resumen es "Suma de las áreas de las transiciones"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Nivel de confianza es "95"
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Ámbito de proteína es True
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Usar cero para los picos ausentes es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Valor de corte del valor q es Faltante
+Configuración > Configuración del documento -- Comparaciones de grupos > "S-vs-G1" > Filas de formato es Vacío
+
+Undo Redo : Enviar informe : se agregó "PRM-Quant"
+Summary   : Configuración > Configuración del documento > Informes : se agregó "PRM-Quant"
+All Info  :
+Enviar informe : se agregó "PRM-Quant"
+Configuración > Configuración del documento > Informes : se agregó "PRM-Quant"
+Configuración > Configuración del documento > Informes > "PRM-Quant" > Columnas : contiene "Name"
+Configuración > Configuración del documento > Informes > "PRM-Quant" > Columnas : contiene "Secuencia modificada"
+Configuración > Configuración del documento > Informes > "PRM-Quant" > Columnas : contiene "Relación con el estándar"
+Configuración > Configuración del documento > Informes > "PRM-Quant" > Columnas : contiene "Concentración calculada"
+Configuración > Configuración del documento > Informes > "PRM-Quant" > Filtros es Vacío
+Configuración > Configuración del documento > Informes > "PRM-Quant" > Nombre del diseño predeterminado es Faltante
+

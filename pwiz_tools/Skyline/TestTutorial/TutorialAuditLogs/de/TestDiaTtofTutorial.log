@@ -1,0 +1,592 @@
+Undo Redo : Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Summary   : Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+All Info  :
+Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+
+Undo Redo : Spektralbibliothek "DIA-TTOF-tutorial" hinzugefügt
+Summary   : Spektralbibliothek "DIA-TTOF-tutorial" hinzugefügt
+All Info  :
+Spektralbibliothek "DIA-TTOF-tutorial" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "interact.pep.xml", Score-Typ = "PeptideProphet-Konfidenz", Score-Schwellenwert = "0,95" }
+Spektralbibliothek erstellen > iRT-Standardpeptide ist "Biognosys-11 (iRT-C18)"
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Spektralbibliothek erstellen > Workflow ist "DIA"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "interact.pep.xml",
+        Score-Typ = "PeptideProphet-Konfidenz",
+        Score-Schwellenwert = "0,95"
+    }
+],
+iRT-Standardpeptide = "Biognosys-11 (iRT-C18)",
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentpeptiden filtern = False,
+Workflow = "DIA",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "collinsb_I180316_001_SW-A.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "collinsb_I180316_002_SW-B.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "collinsb_I180316_003_SW-A.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "collinsb_I180316_004_SW-B.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "collinsb_I180316_005_SW-A.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "collinsb_I180316_006_SW-B.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "collinsb_I180316_00"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Vorläuferladungen ist "2, 3, 4"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ionenladungen ist "1, 2"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ionentypen ist "y, b"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > DIA-Vorläuferfenster zum Ausschluss verwenden ist True
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Toleranz für Ionenzuordnung ist "0,05" m/z
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Min. Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Beginn der Fragmentionenauswahl ist "Ion 3"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ende der Fragmentionenauswahl ist "letztes Ion"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Max. Ionen-m/z ist "2000"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Aufnahmemethode ist "DIA"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema ist "ETH TTOF (64 variable)"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "400", Ende = "407,7", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "407,7", Ende = "415,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "415,3", Ende = "422,2", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "422,2", Ende = "429,2", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "429,2", Ende = "436,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "436,8", Ende = "444,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "444,3", Ende = "451,2", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "451,2", Ende = "458,2", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "458,2", Ende = "466,2", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "466,2", Ende = "472,9", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "472,9", Ende = "477,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "477,8", Ende = "484,9", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "484,9", Ende = "490,7", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "490,7", Ende = "497,2", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "497,2", Ende = "503,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "503,8", Ende = "510,7", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "510,7", Ende = "517,7", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "517,7", Ende = "524,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "524,8", Ende = "532,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "532,8", Ende = "539,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "539,8", Ende = "546,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "546,3", Ende = "554", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "554", Ende = "561,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "561,3", Ende = "567,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "567,8", Ende = "575,2", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "575,2", Ende = "581,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "581,8", Ende = "588,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "588,3", Ende = "595,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "595,3", Ende = "601,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "601,3", Ende = "608,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "608,4", Ende = "616,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "616,4", Ende = "624,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "624,3", Ende = "631,7", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "631,7", Ende = "640,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "640,3", Ende = "647,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "647,4", Ende = "654,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "654,3", Ende = "661", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "661", Ende = "669,8", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "669,8", Ende = "678,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "678,3", Ende = "687,3", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "687,3", Ende = "696,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "696,4", Ende = "706,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "706,4", Ende = "715,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "715,4", Ende = "725,7", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "725,7", Ende = "736,9", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "736,9", Ende = "746,1", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "746,1", Ende = "757", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "757", Ende = "767,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "767,4", Ende = "779", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "779", Ende = "792,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "792,4", Ende = "806,5", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "806,5", Ende = "819,5", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "819,5", Ende = "833,7", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "833,7", Ende = "848,9", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "848,9", Ende = "865,5", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "865,5", Ende = "883,9", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "883,9", Ende = "899,4", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "899,4", Ende = "918,5", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "918,5", Ende = "941,6", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "941,6", Ende = "971,1", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "971,1", Ende = "1005,5", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "1005,5", Ende = "1052,5", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "1052,5", Ende = "1110,1", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "1110,1", Ende = "1200", Rand = "0,5" }
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Fragment-Massenanalysator ist "Centroidiert"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Massengenauigkeit ist "20"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Typ des Retentionszeitfilters ist "Nur Scans im Zeitfenster der vorhergesagten RT verwenden"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "target_protein_sequences.fasta"
+Peptidsuche importieren > FASTA importieren > Decoy-Generierungsmethode ist "Sequenz mischen"
+Peptidsuche importieren > FASTA importieren > Decoys pro Target ist "1"
+Peptidsuche importieren > FASTA importieren > mProphet-Modell automatisch trainieren ist True
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Zwischen Proteinen dupliziert"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "11"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "134"
+Peptidsuche importieren > Proteine zuordnen > Nicht zugeordnete Proteine ist "1"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "11"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "134"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "collinsb_I180316_001_SW-A.mzML",
+        "collinsb_I180316_002_SW-B.mzML",
+        "collinsb_I180316_003_SW-A.mzML",
+        "collinsb_I180316_004_SW-B.mzML",
+        "collinsb_I180316_005_SW-A.mzML",
+        "collinsb_I180316_006_SW-B.mzML"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "collinsb_I180316_00"
+},
+Übergangseinstellungen konfigurieren = 
+{
+    Vorläuferladungen = "2, 3, 4",
+    Ionenladungen = "1, 2",
+    Ionentypen = "y, b",
+    DIA-Vorläuferfenster zum Ausschluss verwenden = True,
+    Toleranz für Ionenzuordnung = "0,05" m/z,
+    Min. Fragmentionen auswählen = "6",
+    Fragmentionen auswählen = "6",
+    Beginn der Fragmentionenauswahl = "Ion 3",
+    Ende der Fragmentionenauswahl = "letztes Ion",
+    Max. Ionen-m/z = "2000"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Aufnahmemethode = "DIA",
+    Isolationsschema = "ETH TTOF (64 variable)": 
+{
+        Vordefinierte Isolationsfenster = 
+        [
+            {
+                Start = "400",
+                Ende = "407,7",
+                Rand = "0,5"
+            },
+            {
+                Start = "407,7",
+                Ende = "415,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "415,3",
+                Ende = "422,2",
+                Rand = "0,5"
+            },
+            {
+                Start = "422,2",
+                Ende = "429,2",
+                Rand = "0,5"
+            },
+            {
+                Start = "429,2",
+                Ende = "436,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "436,8",
+                Ende = "444,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "444,3",
+                Ende = "451,2",
+                Rand = "0,5"
+            },
+            {
+                Start = "451,2",
+                Ende = "458,2",
+                Rand = "0,5"
+            },
+            {
+                Start = "458,2",
+                Ende = "466,2",
+                Rand = "0,5"
+            },
+            {
+                Start = "466,2",
+                Ende = "472,9",
+                Rand = "0,5"
+            },
+            {
+                Start = "472,9",
+                Ende = "477,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "477,8",
+                Ende = "484,9",
+                Rand = "0,5"
+            },
+            {
+                Start = "484,9",
+                Ende = "490,7",
+                Rand = "0,5"
+            },
+            {
+                Start = "490,7",
+                Ende = "497,2",
+                Rand = "0,5"
+            },
+            {
+                Start = "497,2",
+                Ende = "503,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "503,8",
+                Ende = "510,7",
+                Rand = "0,5"
+            },
+            {
+                Start = "510,7",
+                Ende = "517,7",
+                Rand = "0,5"
+            },
+            {
+                Start = "517,7",
+                Ende = "524,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "524,8",
+                Ende = "532,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "532,8",
+                Ende = "539,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "539,8",
+                Ende = "546,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "546,3",
+                Ende = "554",
+                Rand = "0,5"
+            },
+            {
+                Start = "554",
+                Ende = "561,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "561,3",
+                Ende = "567,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "567,8",
+                Ende = "575,2",
+                Rand = "0,5"
+            },
+            {
+                Start = "575,2",
+                Ende = "581,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "581,8",
+                Ende = "588,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "588,3",
+                Ende = "595,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "595,3",
+                Ende = "601,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "601,3",
+                Ende = "608,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "608,4",
+                Ende = "616,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "616,4",
+                Ende = "624,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "624,3",
+                Ende = "631,7",
+                Rand = "0,5"
+            },
+            {
+                Start = "631,7",
+                Ende = "640,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "640,3",
+                Ende = "647,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "647,4",
+                Ende = "654,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "654,3",
+                Ende = "661",
+                Rand = "0,5"
+            },
+            {
+                Start = "661",
+                Ende = "669,8",
+                Rand = "0,5"
+            },
+            {
+                Start = "669,8",
+                Ende = "678,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "678,3",
+                Ende = "687,3",
+                Rand = "0,5"
+            },
+            {
+                Start = "687,3",
+                Ende = "696,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "696,4",
+                Ende = "706,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "706,4",
+                Ende = "715,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "715,4",
+                Ende = "725,7",
+                Rand = "0,5"
+            },
+            {
+                Start = "725,7",
+                Ende = "736,9",
+                Rand = "0,5"
+            },
+            {
+                Start = "736,9",
+                Ende = "746,1",
+                Rand = "0,5"
+            },
+            {
+                Start = "746,1",
+                Ende = "757",
+                Rand = "0,5"
+            },
+            {
+                Start = "757",
+                Ende = "767,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "767,4",
+                Ende = "779",
+                Rand = "0,5"
+            },
+            {
+                Start = "779",
+                Ende = "792,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "792,4",
+                Ende = "806,5",
+                Rand = "0,5"
+            },
+            {
+                Start = "806,5",
+                Ende = "819,5",
+                Rand = "0,5"
+            },
+            {
+                Start = "819,5",
+                Ende = "833,7",
+                Rand = "0,5"
+            },
+            {
+                Start = "833,7",
+                Ende = "848,9",
+                Rand = "0,5"
+            },
+            {
+                Start = "848,9",
+                Ende = "865,5",
+                Rand = "0,5"
+            },
+            {
+                Start = "865,5",
+                Ende = "883,9",
+                Rand = "0,5"
+            },
+            {
+                Start = "883,9",
+                Ende = "899,4",
+                Rand = "0,5"
+            },
+            {
+                Start = "899,4",
+                Ende = "918,5",
+                Rand = "0,5"
+            },
+            {
+                Start = "918,5",
+                Ende = "941,6",
+                Rand = "0,5"
+            },
+            {
+                Start = "941,6",
+                Ende = "971,1",
+                Rand = "0,5"
+            },
+            {
+                Start = "971,1",
+                Ende = "1005,5",
+                Rand = "0,5"
+            },
+            {
+                Start = "1005,5",
+                Ende = "1052,5",
+                Rand = "0,5"
+            },
+            {
+                Start = "1052,5",
+                Ende = "1110,1",
+                Rand = "0,5"
+            },
+            {
+                Start = "1110,1",
+                Ende = "1200",
+                Rand = "0,5"
+            }
+        ]
+    },
+    Fragment-Massenanalysator = "Centroidiert",
+    Massengenauigkeit = "20",
+    Typ des Retentionszeitfilters = "Nur Scans im Zeitfenster der vorhergesagten RT verwenden"
+},
+FASTA importieren = 
+{
+    FASTA-Datei = "target_protein_sequences.fasta",
+    Decoy-Generierungsmethode = "Sequenz mischen",
+    Decoys pro Target = "1",
+    mProphet-Modell automatisch trainieren = True
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Zwischen Proteinen dupliziert",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "11",
+    Zugeordnete Peptide = "134",
+    Nicht zugeordnete Proteine = "1",
+    Protein-Targets = "11",
+    Peptid-Targets = "134"
+}
+
+Undo Redo : Annotationen geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen geändert
+All Info  :
+Annotationen geändert
+Einstellungen > Dokumenteinstellungen -- Annotationen : "Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Typ ist "Werteliste"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "A"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "B"
+Einstellungen > Dokumenteinstellungen -- Annotationen : "BioReplicate" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Typ ist "Text"
+
+Undo Redo : 12 Werte in die Dokumenttabelle eingefügt
+Summary   : 12 Werte in die Dokumenttabelle eingefügt
+All Info  :
+12 Werte in die Dokumenttabelle eingefügt
+Dokumenttabelle > Berichtsname ist "Replikate"
+Condition von 1_SW-A auf "A" gesetzt
+BioReplicate von 1_SW-A auf "1" gesetzt
+Condition von 2_SW-B auf "B" gesetzt
+BioReplicate von 2_SW-B auf "1" gesetzt
+Condition von 3_SW-A auf "A" gesetzt
+BioReplicate von 3_SW-A auf "2" gesetzt
+Condition von 4_SW-B auf "B" gesetzt
+BioReplicate von 4_SW-B auf "2" gesetzt
+Condition von 5_SW-A auf "A" gesetzt
+BioReplicate von 5_SW-A auf "3" gesetzt
+Condition von 6_SW-B auf "B" gesetzt
+BioReplicate von 6_SW-B auf "3" gesetzt
+Extra Info: A	1
+B	1
+A	2
+B	2
+A	3
+B	3
+
+Berichtsname = "Replikate"
+
+Undo Redo : Gruppenvergleich : "By Condition" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "By Condition" wurde hinzugefügt
+All Info  :
+Gruppenvergleich : "By Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "By Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Annotation der Kontrollgruppe ist "Condition"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Wert der Kontrollgruppe ist "A"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Vergleichswert ist "B"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Identitätsannotation ist "BioReplicate"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Normalisierungsmethode ist "Keine"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Zusammenfassungsmethode ist "Summe der Übergangsflächen"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Konfidenzniveau ist "95"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Protein-Geltungsbereich ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Null für fehlende Peaks verwenden ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > q-Wert-Schwellenwert ist "0,01"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen ist Leer
+
+Undo Redo : Gruppenvergleich > "By Condition" > Formatierungszeilen geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen geändert
+All Info  :
+Gruppenvergleich > "By Condition" > Formatierungszeilen geändert
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen : { Ausdruck = "ProteinName: ECOLI", Markiert = False, Größe = "Normal", Symbol = "Kreis", RGB = "128, 0, 255" } wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen : { Ausdruck = "ProteinName: YEAS", Markiert = False, Größe = "Normal", Symbol = "Kreis", RGB = "255, 128, 0" } wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Formatierungszeilen : { Ausdruck = "ProteinName: HUMAN", Markiert = False, Größe = "Normal", Symbol = "Kreis", RGB = "0, 128, 0" } wurde hinzugefügt
+
+Undo Redo : Gruppenvergleich > "By Condition" > Protein-Geltungsbereich geändert in True
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Protein-Geltungsbereich geändert in True
+All Info  :
+Gruppenvergleich > "By Condition" > Protein-Geltungsbereich geändert in True
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Protein-Geltungsbereich geändert von False in True
+
+Undo Redo : Gruppenvergleich > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+All Info  :
+Gruppenvergleich > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "By Condition" > Zusammenfassungsmethode geändert von "Summe der Übergangsflächen" in "Tukeys Median Polish"
+

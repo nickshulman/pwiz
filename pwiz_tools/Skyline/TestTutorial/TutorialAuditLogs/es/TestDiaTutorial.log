@@ -1,0 +1,155 @@
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion se cambió de "y" a "y, p"
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion de moléculas se cambió de "f" a "f, p"
+Configuración > Configuración de transiciones -- Filtro > Usar la ventana de precursor de DIA para la exclusión se cambió de False a True
+Configuración > Configuración de transiciones -- Barrido completo > Método de adquisición se cambió de "Ninguno" a "DIA"
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento se cambió de Faltante a "500 to 900 by 20"
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "500,477375", Fin = "520,48647" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "520,48647", Fin = "540,495565" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "540,495565", Fin = "560,50466" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "560,50466", Fin = "580,513755" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "580,513755", Fin = "600,52285" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "600,52285", Fin = "620,531945" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "620,531945", Fin = "640,54104" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "640,54104", Fin = "660,550135" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "660,550135", Fin = "680,55923" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "680,55923", Fin = "700,568325" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "700,568325", Fin = "720,57742" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "720,57742", Fin = "740,586515" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "740,586515", Fin = "760,59561" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "760,59561", Fin = "780,604705" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "780,604705", Fin = "800,6138" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "800,6138", Fin = "820,622895" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "820,622895", Fin = "840,63199" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "840,63199", Fin = "860,641085" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "860,641085", Fin = "880,65018" }
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "880,65018", Fin = "900,659275" }
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de productos se cambió de "Ninguno" a "Centroide"
+Configuración > Configuración de transiciones -- Barrido completo > Exactitud de masa se cambió de Faltante a "20"
+Configuración > Configuración de transiciones -- Barrido completo > Picos isotópicos incluidos se cambió de "Ninguno" a "Recuento"
+Configuración > Configuración de transiciones -- Barrido completo > Picos se cambió de Faltante a "3"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de precursores se cambió de "Ninguno" a "Centroide"
+Configuración > Configuración de transiciones -- Barrido completo > Exactitud de masa se cambió de Faltante a "20"
+Configuración > Configuración de transiciones -- Barrido completo > Enriquecimiento del marcaje isotópico se cambió de Faltante a "Predeterminado"
+
+Undo Redo : Se agregó la biblioteca espectral "DIA-tutorial"
+Summary   : Se agregó la biblioteca espectral "DIA-tutorial"
+All Info  :
+Se agregó la biblioteca espectral "DIA-tutorial"
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "interact-20130311_DDA_Pit01.pep.xml", Tipo de puntuación = "Confianza de PeptideProphet", Umbral de puntuación = "0,95" }
+Crear biblioteca espectral > Péptidos estándar de iRT es Ninguno
+Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Crear biblioteca espectral > Flujo de trabajo es "DIA"
+Crear biblioteca espectral > Tipo de archivo de entrada es "Resultados de búsqueda (crear biblioteca directamente)"
+Extra Info: Archivos de búsqueda = 
+[
+    {
+        Archivo = "interact-20130311_DDA_Pit01.pep.xml",
+        Tipo de puntuación = "Confianza de PeptideProphet",
+        Umbral de puntuación = "0,95"
+    }
+],
+Péptidos estándar de iRT = Ninguno,
+Incluir coincidencias ambiguas = False,
+Filtrar por péptidos del documento = False,
+Flujo de trabajo = "DIA",
+Tipo de archivo de entrada = "Resultados de búsqueda (crear biblioteca directamente)"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados es Vacío
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas del precursor es "2, 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas de iones es "1, 2"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tipos de ion es "y, b, p"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tolerancia de coincidencia de iones es "0,05" m/z
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Inicio de selección de iones producto es "ion 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Fin de selección de iones producto es "último ion"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > m/z máx. de iones es "2000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento es "500 to 900 by 20"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Predeterminado"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "pituitary_database.fasta"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "6"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "21"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "6"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "21"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = Vacío,
+    Archivos para importar simultáneamente = "Muchos"
+},
+Establecer configuración de transiciones = 
+{
+    Cargas del precursor = "2, 3",
+    Cargas de iones = "1, 2",
+    Tipos de ion = "y, b, p",
+    Tolerancia de coincidencia de iones = "0,05" m/z,
+    Seleccionar mín. de iones producto = "6",
+    Seleccionar iones producto = "6",
+    Inicio de selección de iones producto = "ion 3",
+    Fin de selección de iones producto = "último ion",
+    m/z máx. de iones = "2000"
+},
+Establecer configuración de barrido completo = 
+{
+    Esquema de aislamiento = "500 to 900 by 20",
+    Enriquecimiento del marcaje isotópico = "Predeterminado"
+},
+Importar FASTA = 
+{
+    Archivo FASTA = "pituitary_database.fasta"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "6",
+    Péptidos asignados = "21",
+    Dianas proteicas = "6",
+    Dianas peptídicas = "21"
+}
+
+Undo Redo : Se cambiaron los límites del pico de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+Summary   : Se cambiaron los límites del pico de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+All Info  :
+Se cambiaron los límites del pico de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+Se cambió el tiempo inicial de todos los picos de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ en "Pit01" de 45,96 a 45,30
+Se cambió el tiempo final de todos los picos de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ en "Pit01" de 46,39 a 46,30
+
+Undo Redo : Se cambiaron los límites del pico de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+Summary   : Se cambiaron los límites del pico de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+All Info  :
+Se cambiaron los límites del pico de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+Se cambió el tiempo inicial de todos los picos de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ en "Pit02" de 45,85 a 45,41
+Se cambió el tiempo final de todos los picos de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ en "Pit02" de 46,29 a 46,41
+
+Undo Redo : Se cambiaron los límites del pico de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+Summary   : Se cambiaron los límites del pico de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+All Info  :
+Se cambiaron los límites del pico de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+Se cambió el tiempo inicial de todos los picos de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ en "Pit01" de 65,36 a 65,36
+Se cambió el tiempo final de todos los picos de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ en "Pit01" de 66,05 a 66,70
+
+Undo Redo : Se cambiaron los límites del pico de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+Summary   : Se cambiaron los límites del pico de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+All Info  :
+Se cambiaron los límites del pico de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+Se cambió el tiempo inicial de todos los picos de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ en "Pit02" de 64,89 a 64,89
+Se cambió el tiempo final de todos los picos de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ en "Pit02" de 65,69 a 66,19
+

@@ -1,28 +1,28 @@
-Undo Redo : Peptide Settings -- Modifications > Isotope modifications > "heavy" changed
-Summary   : Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" changed
+Undo Redo : Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : modification
+Summary   : Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : modification
 All Info  :
-Peptide Settings -- Modifications > Isotope modifications > "heavy" changed
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(2) (C-term K)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Amino acid is "K"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopic mass is "8,014199"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Average mass is "7,941847"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(4) (C-term R)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Amino acid is "R"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Monoisotopic mass is "10,008269"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Average mass is "9,928665"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N is True
+Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : modification
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(2) (C-term K)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Acide aminé : "K"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse monoisotopique : "8,014199"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse moyenne : "7,941847"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(4) (C-term R)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Acide aminé : "R"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masse monoisotopique : "10,008269"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masse moyenne : "9,928665"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N : True
 
-Undo Redo : Imported a transition list from the clipboard
-Summary   : Imported a transition list from the clipboard
+Undo Redo : Liste de transitions importée depuis le Presse-papiers
+Summary   : Liste de transitions importée depuis le Presse-papiers
 All Info  :
-Imported a transition list from the clipboard
-Extra Info: 459 transitions added
-Columns identified as 'Precursor m/z';'Product m/z';'Peptide Modified Sequence';'Protein Name'
+Liste de transitions importée depuis le Presse-papiers
+Extra Info: 459 transitions ajoutées
+Colonnes identifiées comme 'm/z du précurseur';'m/z du produit';'Séquence modifiée du peptide';'Nom de la protéine'
 Q1	Q3	stripped_sequence	protein_name
 853,431469	973,563049	SSSNEEVMFLTVQVK	A2MG
 849,42437	965,54885	SSSNEEVMFLTVQVK	A2MG
@@ -484,107 +484,106 @@ Q1	Q3	stripped_sequence	protein_name
 584,797255	445,243313	VDTVDPPYPR	VTNC
 579,79312	435,235044	VDTVDPPYPR	VTNC
 
-
-Undo Redo : Deleted target Tr_peps_set2
-Summary   : Deleted target Tr_peps_set2
+Undo Redo : Cible Tr_peps_set2 supprimée
+Summary   : Cible Tr_peps_set2 supprimée
 All Info  :
-Deleted target Tr_peps_set2
+Cible Tr_peps_set2 supprimée
 
-Undo Redo : Pasted targets
-Summary   : Targets : Tr_peps_set2 was added
+Undo Redo : Cibles collées
+Summary   : Cibles : ajout de Tr_peps_set2
 All Info  :
-Pasted targets
-Targets : Tr_peps_set2 was added
-Targets > Tr_peps_set2 > Name is "Tr_peps_set2"
-Targets > Tr_peps_set2 : contains ADVTPADFSEWSK
-Targets > Tr_peps_set2 > ADVTPADFSEWSK : contains 726,8357++
-Targets > Tr_peps_set2 > ADVTPADFSEWSK > 726,8357++ : contains P [y9] - 1066,4840+
-Targets > Tr_peps_set2 > ADVTPADFSEWSK > 726,8357++ : contains T [y10] - 584,2695++
-Targets > Tr_peps_set2 > ADVTPADFSEWSK > 726,8357++ : contains P [y9] - 533,7456++
-Targets > Tr_peps_set2 : contains DGLDAASYYAPVR
-Targets > Tr_peps_set2 > DGLDAASYYAPVR : contains 699,3384++
-Targets > Tr_peps_set2 > DGLDAASYYAPVR > 699,3384++ : contains A [y8] - 926,4730+
-Targets > Tr_peps_set2 > DGLDAASYYAPVR > 699,3384++ : contains S [y7] - 855,4359+
-Targets > Tr_peps_set2 > DGLDAASYYAPVR > 699,3384++ : contains Y [y5] - 605,3406+
-Targets > Tr_peps_set2 : contains GAGSSEPVTGLDAK
-Targets > Tr_peps_set2 > GAGSSEPVTGLDAK : contains 644,8226++
-Targets > Tr_peps_set2 > GAGSSEPVTGLDAK > 644,8226++ : contains S [y10] - 1016,5259+
-Targets > Tr_peps_set2 > GAGSSEPVTGLDAK > 644,8226++ : contains P [y8] - 800,4512+
-Targets > Tr_peps_set2 > GAGSSEPVTGLDAK > 644,8226++ : contains T [y6] - 604,3301+
-Targets > Tr_peps_set2 : contains GTFIIDPAAVIR
-Targets > Tr_peps_set2 > GTFIIDPAAVIR : contains 636,8692++
-Targets > Tr_peps_set2 > GTFIIDPAAVIR > 636,8692++ : contains I [y8] - 854,5094+
-Targets > Tr_peps_set2 > GTFIIDPAAVIR > 636,8692++ : contains D [y7] - 741,4254+
-Targets > Tr_peps_set2 > GTFIIDPAAVIR > 636,8692++ : contains P [y6] - 626,3984+
-Targets > Tr_peps_set2 : contains GTFIIDPGGVIR
-Targets > Tr_peps_set2 > GTFIIDPGGVIR : contains 622,8535++
-Targets > Tr_peps_set2 > GTFIIDPGGVIR > 622,8535++ : contains I [y8] - 826,4781+
-Targets > Tr_peps_set2 > GTFIIDPGGVIR > 622,8535++ : contains D [y7] - 713,3941+
-Targets > Tr_peps_set2 > GTFIIDPGGVIR > 622,8535++ : contains P [y6] - 598,3671+
-Targets > Tr_peps_set2 : contains LFLQFGAQGSPFLK
-Targets > Tr_peps_set2 > LFLQFGAQGSPFLK : contains 776,9298++
-Targets > Tr_peps_set2 > LFLQFGAQGSPFLK > 776,9298++ : contains F [y10] - 1051,5571+
-Targets > Tr_peps_set2 > LFLQFGAQGSPFLK > 776,9298++ : contains G [y9] - 904,4887+
-Targets > Tr_peps_set2 > LFLQFGAQGSPFLK > 776,9298++ : contains P [y4] - 504,3180+
-Targets > Tr_peps_set2 : contains LGGNEQVTR
-Targets > Tr_peps_set2 > LGGNEQVTR : contains 487,2567++
-Targets > Tr_peps_set2 > LGGNEQVTR > 487,2567++ : contains G [y8] - 860,4221+
-Targets > Tr_peps_set2 > LGGNEQVTR > 487,2567++ : contains G [y7] - 803,4006+
-Targets > Tr_peps_set2 > LGGNEQVTR > 487,2567++ : contains Q [y4] - 503,2936+
-Targets > Tr_peps_set2 : contains TPVISGGPYEYR
-Targets > Tr_peps_set2 > TPVISGGPYEYR : contains 669,8381++
-Targets > Tr_peps_set2 > TPVISGGPYEYR > 669,8381++ : contains I [y9] - 1041,5000+
-Targets > Tr_peps_set2 > TPVISGGPYEYR > 669,8381++ : contains S [y8] - 928,4159+
-Targets > Tr_peps_set2 > TPVISGGPYEYR > 669,8381++ : contains G [y7] - 841,3839+
-Targets > Tr_peps_set2 : contains TPVITGAPYEYR
-Targets > Tr_peps_set2 > TPVITGAPYEYR : contains 683,8537++
-Targets > Tr_peps_set2 > TPVITGAPYEYR > 683,8537++ : contains I [y9] - 1069,5313+
-Targets > Tr_peps_set2 > TPVITGAPYEYR > 683,8537++ : contains T [y8] - 956,4472+
-Targets > Tr_peps_set2 > TPVITGAPYEYR > 683,8537++ : contains G [y7] - 855,3995+
-Targets > Tr_peps_set2 : contains VEATFGVDESNAK
-Targets > Tr_peps_set2 > VEATFGVDESNAK : contains 683,8279++
-Targets > Tr_peps_set2 > VEATFGVDESNAK > 683,8279++ : contains F [y9] - 966,4527+
-Targets > Tr_peps_set2 > VEATFGVDESNAK > 683,8279++ : contains D [y6] - 663,2944+
-Targets > Tr_peps_set2 > VEATFGVDESNAK > 683,8279++ : contains D [b8] - 819,3883+
-Targets > Tr_peps_set2 : contains YILAGVENSK
-Targets > Tr_peps_set2 > YILAGVENSK : contains 547,2980++
-Targets > Tr_peps_set2 > YILAGVENSK > 547,2980++ : contains L [y8] - 817,4414+
-Targets > Tr_peps_set2 > YILAGVENSK > 547,2980++ : contains A [y7] - 704,3573+
-Targets > Tr_peps_set2 > YILAGVENSK > 547,2980++ : contains G [y6] - 633,3202+
+Cibles collées
+Cibles : ajout de Tr_peps_set2
+Cibles > Tr_peps_set2 > Nom : "Tr_peps_set2"
+Cibles > Tr_peps_set2 : contient ADVTPADFSEWSK
+Cibles > Tr_peps_set2 > ADVTPADFSEWSK : contient 726,8357++
+Cibles > Tr_peps_set2 > ADVTPADFSEWSK > 726,8357++ : contient P [y9] - 1066,4840+
+Cibles > Tr_peps_set2 > ADVTPADFSEWSK > 726,8357++ : contient T [y10] - 584,2695++
+Cibles > Tr_peps_set2 > ADVTPADFSEWSK > 726,8357++ : contient P [y9] - 533,7456++
+Cibles > Tr_peps_set2 : contient DGLDAASYYAPVR
+Cibles > Tr_peps_set2 > DGLDAASYYAPVR : contient 699,3384++
+Cibles > Tr_peps_set2 > DGLDAASYYAPVR > 699,3384++ : contient A [y8] - 926,4730+
+Cibles > Tr_peps_set2 > DGLDAASYYAPVR > 699,3384++ : contient S [y7] - 855,4359+
+Cibles > Tr_peps_set2 > DGLDAASYYAPVR > 699,3384++ : contient Y [y5] - 605,3406+
+Cibles > Tr_peps_set2 : contient GAGSSEPVTGLDAK
+Cibles > Tr_peps_set2 > GAGSSEPVTGLDAK : contient 644,8226++
+Cibles > Tr_peps_set2 > GAGSSEPVTGLDAK > 644,8226++ : contient S [y10] - 1016,5259+
+Cibles > Tr_peps_set2 > GAGSSEPVTGLDAK > 644,8226++ : contient P [y8] - 800,4512+
+Cibles > Tr_peps_set2 > GAGSSEPVTGLDAK > 644,8226++ : contient T [y6] - 604,3301+
+Cibles > Tr_peps_set2 : contient GTFIIDPAAVIR
+Cibles > Tr_peps_set2 > GTFIIDPAAVIR : contient 636,8692++
+Cibles > Tr_peps_set2 > GTFIIDPAAVIR > 636,8692++ : contient I [y8] - 854,5094+
+Cibles > Tr_peps_set2 > GTFIIDPAAVIR > 636,8692++ : contient D [y7] - 741,4254+
+Cibles > Tr_peps_set2 > GTFIIDPAAVIR > 636,8692++ : contient P [y6] - 626,3984+
+Cibles > Tr_peps_set2 : contient GTFIIDPGGVIR
+Cibles > Tr_peps_set2 > GTFIIDPGGVIR : contient 622,8535++
+Cibles > Tr_peps_set2 > GTFIIDPGGVIR > 622,8535++ : contient I [y8] - 826,4781+
+Cibles > Tr_peps_set2 > GTFIIDPGGVIR > 622,8535++ : contient D [y7] - 713,3941+
+Cibles > Tr_peps_set2 > GTFIIDPGGVIR > 622,8535++ : contient P [y6] - 598,3671+
+Cibles > Tr_peps_set2 : contient LFLQFGAQGSPFLK
+Cibles > Tr_peps_set2 > LFLQFGAQGSPFLK : contient 776,9298++
+Cibles > Tr_peps_set2 > LFLQFGAQGSPFLK > 776,9298++ : contient F [y10] - 1051,5571+
+Cibles > Tr_peps_set2 > LFLQFGAQGSPFLK > 776,9298++ : contient G [y9] - 904,4887+
+Cibles > Tr_peps_set2 > LFLQFGAQGSPFLK > 776,9298++ : contient P [y4] - 504,3180+
+Cibles > Tr_peps_set2 : contient LGGNEQVTR
+Cibles > Tr_peps_set2 > LGGNEQVTR : contient 487,2567++
+Cibles > Tr_peps_set2 > LGGNEQVTR > 487,2567++ : contient G [y8] - 860,4221+
+Cibles > Tr_peps_set2 > LGGNEQVTR > 487,2567++ : contient G [y7] - 803,4006+
+Cibles > Tr_peps_set2 > LGGNEQVTR > 487,2567++ : contient Q [y4] - 503,2936+
+Cibles > Tr_peps_set2 : contient TPVISGGPYEYR
+Cibles > Tr_peps_set2 > TPVISGGPYEYR : contient 669,8381++
+Cibles > Tr_peps_set2 > TPVISGGPYEYR > 669,8381++ : contient I [y9] - 1041,5000+
+Cibles > Tr_peps_set2 > TPVISGGPYEYR > 669,8381++ : contient S [y8] - 928,4159+
+Cibles > Tr_peps_set2 > TPVISGGPYEYR > 669,8381++ : contient G [y7] - 841,3839+
+Cibles > Tr_peps_set2 : contient TPVITGAPYEYR
+Cibles > Tr_peps_set2 > TPVITGAPYEYR : contient 683,8537++
+Cibles > Tr_peps_set2 > TPVITGAPYEYR > 683,8537++ : contient I [y9] - 1069,5313+
+Cibles > Tr_peps_set2 > TPVITGAPYEYR > 683,8537++ : contient T [y8] - 956,4472+
+Cibles > Tr_peps_set2 > TPVITGAPYEYR > 683,8537++ : contient G [y7] - 855,3995+
+Cibles > Tr_peps_set2 : contient VEATFGVDESNAK
+Cibles > Tr_peps_set2 > VEATFGVDESNAK : contient 683,8279++
+Cibles > Tr_peps_set2 > VEATFGVDESNAK > 683,8279++ : contient F [y9] - 966,4527+
+Cibles > Tr_peps_set2 > VEATFGVDESNAK > 683,8279++ : contient D [y6] - 663,2944+
+Cibles > Tr_peps_set2 > VEATFGVDESNAK > 683,8279++ : contient D [b8] - 819,3883+
+Cibles > Tr_peps_set2 : contient YILAGVENSK
+Cibles > Tr_peps_set2 > YILAGVENSK : contient 547,2980++
+Cibles > Tr_peps_set2 > YILAGVENSK > 547,2980++ : contient L [y8] - 817,4414+
+Cibles > Tr_peps_set2 > YILAGVENSK > 547,2980++ : contient A [y7] - 704,3573+
+Cibles > Tr_peps_set2 > YILAGVENSK > 547,2980++ : contient G [y6] - 633,3202+
 
-Undo Redo : Peptide Settings changed
-Summary   : Settings > Peptide Settings changed
+Undo Redo : Paramètres des peptides : modification
+Summary   : Paramètres > Paramètres des peptides : modification
 All Info  :
-Peptide Settings changed
-Settings > Peptide Settings -- Prediction > Retention time predictor changed from "None" to "iRT-OC-Study"
-Settings > Peptide Settings -- Prediction > Retention time predictor > Calculator is "iRT-OC-Study"
-Settings > Peptide Settings -- Prediction > Retention time predictor > Calculator > iRT database path is "iRT-OC-Study.irtdb"
-Settings > Peptide Settings -- Prediction > Retention time predictor > Time window is "3"
-Settings > Peptide Settings -- Prediction > Retention time predictor > Regression is Missing
-Settings > Peptide Settings -- Prediction > Retention time predictor > Auto-calculate regression is True
-Settings > Peptide Settings -- Prediction > Retention time predictor > Measured peptides is Empty
-Settings > Peptide Settings -- Library > Libraries : "Human Plasma (mini)" was added
-Settings > Peptide Settings -- Library > Libraries > "Human Plasma (mini)" > Path is "h130kdp_consensus.blib"
+Paramètres des peptides : modification
+Paramètres > Paramètres des peptides -- Prédiction > Prédicteur de temps de rétention : valeur changée de "None" à "iRT-OC-Study"
+Paramètres > Paramètres des peptides -- Prédiction > Prédicteur de temps de rétention > Calculateur : "iRT-OC-Study"
+Paramètres > Paramètres des peptides -- Prédiction > Prédicteur de temps de rétention > Calculateur > Chemin de la base de données iRT : "iRT-OC-Study.irtdb"
+Paramètres > Paramètres des peptides -- Prédiction > Prédicteur de temps de rétention > Fenêtre de temps : "3"
+Paramètres > Paramètres des peptides -- Prédiction > Prédicteur de temps de rétention > Régression : Manquants
+Paramètres > Paramètres des peptides -- Prédiction > Prédicteur de temps de rétention > Calculer automatiquement la régression : True
+Paramètres > Paramètres des peptides -- Prédiction > Prédicteur de temps de rétention > Peptides mesurés : Vide
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Human Plasma (mini)"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Human Plasma (mini)" > Chemin : "h130kdp_consensus.blib"
 
-Undo Redo : Imported results from 11 files
-Summary   : Imported results from 11 files
+Undo Redo : Résultats importés depuis 11 fichiers
+Summary   : Résultats importés depuis 11 fichiers
 All Info  :
-Imported results from 11 files
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A01.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A03.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A04.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A05.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A06.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A07.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A08.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A09.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A10.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A11.wiff"
-Import results settings > File names : contains "ruthhu_R201217_plasma_revision_A12.wiff"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Import results settings > Removed prefix is "ruthhu_R201217_plasma_revision_A"
-Extra Info: File names = 
+Résultats importés depuis 11 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A01.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A03.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A04.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A05.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A06.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A07.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A08.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A09.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A10.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A11.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201217_plasma_revision_A12.wiff"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Paramètres d'importation des résultats > Préfixe supprimé : "ruthhu_R201217_plasma_revision_A"
+Extra Info: Noms des fichiers = 
 [
     "ruthhu_R201217_plasma_revision_A01.wiff",
     "ruthhu_R201217_plasma_revision_A03.wiff",
@@ -598,26 +597,26 @@ Extra Info: File names =
     "ruthhu_R201217_plasma_revision_A11.wiff",
     "ruthhu_R201217_plasma_revision_A12.wiff"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many",
-Removed prefix = "ruthhu_R201217_plasma_revision_A"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup",
+Préfixe supprimé = "ruthhu_R201217_plasma_revision_A"
 
-Undo Redo : Imported results from 8 files
-Summary   : Imported results from 8 files
+Undo Redo : Résultats importés depuis 8 fichiers
+Summary   : Résultats importés depuis 8 fichiers
 All Info  :
-Imported results from 8 files
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F05.wiff"
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F06.wiff"
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F07.wiff"
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F08.wiff"
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F09.wiff"
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F10.wiff"
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F11.wiff"
-Import results settings > File names : contains "ruthhu_R201203_plasma_revision_F12.wiff"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Import results settings > Removed prefix is "ruthhu_R201203_plasma_revision_F"
-Extra Info: File names = 
+Résultats importés depuis 8 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F05.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F06.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F07.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F08.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F09.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F10.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F11.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "ruthhu_R201203_plasma_revision_F12.wiff"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Paramètres d'importation des résultats > Préfixe supprimé : "ruthhu_R201203_plasma_revision_F"
+Extra Info: Noms des fichiers = 
 [
     "ruthhu_R201203_plasma_revision_F05.wiff",
     "ruthhu_R201203_plasma_revision_F06.wiff",
@@ -628,7 +627,7 @@ Extra Info: File names =
     "ruthhu_R201203_plasma_revision_F11.wiff",
     "ruthhu_R201203_plasma_revision_F12.wiff"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many",
-Removed prefix = "ruthhu_R201203_plasma_revision_F"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup",
+Préfixe supprimé = "ruthhu_R201203_plasma_revision_F"
 

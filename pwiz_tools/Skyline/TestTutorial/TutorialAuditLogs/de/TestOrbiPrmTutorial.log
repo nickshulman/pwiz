@@ -1,0 +1,407 @@
+Undo Redo : Peptideinstellungen geändert
+Summary   : Einstellungen > Peptideinstellungen geändert
+All Info  :
+Peptideinstellungen geändert
+Einstellungen > Peptideinstellungen -- Verdau > Max. überlesene Schnittstellen geändert von "0" in "1"
+Einstellungen > Peptideinstellungen > Hintergrundproteom geändert von "None" in "mouse-proteome"
+Einstellungen > Peptideinstellungen > Hintergrundproteom > Datenbankpfad des Hintergrundproteoms ist "mouse-proteome.protdb"
+Einstellungen > Peptideinstellungen -- Vorhersage > Zeitfenster geändert von "2" in "5"
+Einstellungen > Peptideinstellungen -- Filter > N-terminale AS ausschließen geändert von "25" in "0"
+Einstellungen > Peptideinstellungen -- Filter > Min. Länge geändert von "8" in "7"
+Einstellungen > Peptideinstellungen -- Filter > Max. Länge geändert von "25" in "26"
+Einstellungen > Peptideinstellungen -- Filter > Peptideindeutigkeit geändert von "keine" in "Protein"
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "shotgun" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "shotgun" > Pfad ist "shotgun.blib"
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "heavy" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "heavy" > Pfad ist "heavy.blib"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminosäure ist "K"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus ist "C"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopische Masse ist "8,014199"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Mittlere Masse ist "7,941847"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(4) (C-term R)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Aminosäure ist "R"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Terminus ist "C"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Monoisotopische Masse ist "10,008269"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Mittlere Masse ist "9,928665"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N ist True
+Einstellungen > Peptideinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu schwer"
+Einstellungen > Peptideinstellungen -- Quantifizierung > MS-Stufe geändert von Fehlend in "2"
+Einstellungen > Peptideinstellungen -- Quantifizierung > Einheiten geändert von Fehlend in "fmol"
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Peptid-Vorläuferladungen geändert von "2" in "2, 3"
+Einstellungen > Übergangseinstellungen -- Filter > Peptid-Ionenladungen geändert von "1" in "1, 2"
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y" in "y, b"
+Einstellungen > Übergangseinstellungen -- Filter > Beginn der Fragmentionenauswahl geändert von "m/z > Vorläufer" in "Ion 1"
+Einstellungen > Übergangseinstellungen -- Filter > Ende der Fragmentionenauswahl geändert von "3 Ionen" in "letztes Ion"
+Einstellungen > Übergangseinstellungen -- Filter > Spezielle Ionen: alle entfernt
+Einstellungen > Übergangseinstellungen -- Filter > Vorläufer-m/z-Ausschlussfenster geändert von "0" in "5"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Toleranz für Ionenzuordnung geändert von "0,5" m/z in "0,05" m/z
+Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert von "0" in "3"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Fragmentionen geändert von "3" in "10"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Auswählen geändert von "Aus gefilterten Ionenladungen und -typen" in "Aus gefilterten Fragmentionen"
+Einstellungen > Übergangseinstellungen -- Gerät > Min. m/z geändert von "50" in "340"
+Einstellungen > Übergangseinstellungen -- Gerät > Max. m/z geändert von "1500" in "1200"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "PRM"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "10"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Typ des Retentionszeitfilters geändert von "Nur Scans im Zeitfenster der MS/MS-IDs verwenden" in "Alle passenden Scans einschließen"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "5" in "0"
+
+Undo Redo : Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Summary   : Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+All Info  :
+Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+
+Undo Redo : 31 Peptide eingefügt
+Summary   : 31 Peptide eingefügt
+All Info  :
+31 Peptide eingefügt
+Extra Info: Peptidsequenz	Proteinname	Proteinbeschreibung
+GVDC[+57]QEVSQEK	sp|Q61687|ATRX_MOUSE	Transcriptional regulator ATRX OS=Mus musculus GN=Atrx PE=1 SV=3
+VVEATNSMTAVR	sp|Q61687|ATRX_MOUSE	Transcriptional regulator ATRX OS=Mus musculus GN=Atrx PE=1 SV=3
+TSQSGLNTLSQR	sp|O70126|AURKB_MOUSE	Aurora kinase B OS=Mus musculus GN=Aurkb PE=1 SV=2
+IADFGWSVHAPSLR	sp|O70126|AURKB_MOUSE	Aurora kinase B OS=Mus musculus GN=Aurkb PE=1 SV=2
+AMQAVQQEGAGGQQEEK	sp|Q9Z1S0|BUB1B_MOUSE	Mitotic checkpoint serine/threonine-protein kinase BUB1 beta OS=Mus musculus GN=Bub1b PE=1 SV=2
+SPATGGPQVLNAQR	sp|Q9Z1S0|BUB1B_MOUSE	Mitotic checkpoint serine/threonine-protein kinase BUB1 beta OS=Mus musculus GN=Bub1b PE=1 SV=2
+DAGSALLSLHQEDQENVNPEK	sp|P51943|CCNA2_MOUSE	Cyclin-A2 OS=Mus musculus GN=Ccna2 PE=1 SV=2
+QLEEEQSVRPK	sp|P24860|CCNB1_MOUSE	G2/mitotic-specific cyclin-B1 OS=Mus musculus GN=Ccnb1 PE=1 SV=3
+LSGKPQNAPEGYQNR	sp|Q9JJ66|CDC20_MOUSE	Cell division cycle protein 20 homolog OS=Mus musculus GN=Cdc20 PE=1 SV=2
+GSISENEAQGASTQDTAK	sp|Q6RT24|CENPE_MOUSE	Centromere-associated protein E OS=Mus musculus GN=Cenpe PE=1 SV=1
+FIQPNIGELPTALK	sp|A2AGT5|CKAP5_MOUSE	Cytoskeleton-associated protein 5 OS=Mus musculus GN=Ckap5 PE=1 SV=1
+LDDIFEPVLIPEPK	sp|A2AGT5|CKAP5_MOUSE	Cytoskeleton-associated protein 5 OS=Mus musculus GN=Ckap5 PE=1 SV=1
+FYTQQWEDYR	sp|Q9WTX6|CUL1_MOUSE	Cullin-1 OS=Mus musculus GN=Cul1 PE=1 SV=1
+ESFESQFLADTER	sp|Q9WTX6|CUL1_MOUSE	Cullin-1 OS=Mus musculus GN=Cul1 PE=1 SV=1
+SPLAELGVLK	sp|Q8BHK9|ERC6L_MOUSE	DNA excision repair protein ERCC-6-like OS=Mus musculus GN=Ercc6l PE=1 SV=1
+ASLGPNLDLQDSVVLYHR	sp|Q8BHK9|ERC6L_MOUSE	DNA excision repair protein ERCC-6-like OS=Mus musculus GN=Ercc6l PE=1 SV=1
+AQGLDLLQAVLTR	sp|P60330|ESPL1_MOUSE	Separin OS=Mus musculus GN=Espl1 PE=1 SV=1
+EVAQAATPQNPVNQGK	sp|Q8R080|GTSE1_MOUSE	G2 and S phase-expressed protein 1 OS=Mus musculus GN=Gtse1 PE=1 SV=2
+GSQSDVLQDKPSTAPDAASR	sp|Q8R080|GTSE1_MOUSE	G2 and S phase-expressed protein 1 OS=Mus musculus GN=Gtse1 PE=1 SV=2
+LAASASTQQFQEVK	sp|P97329|KI20A_MOUSE	Kinesin-like protein KIF20A OS=Mus musculus GN=Kif20a PE=2 SV=1
+TPTC[+57]QSSTDSSPYAR	sp|P97329|KI20A_MOUSE	Kinesin-like protein KIF20A OS=Mus musculus GN=Kif20a PE=2 SV=1
+LNLVDLAGSENIGR	sp|Q6P9P6|KIF11_MOUSE	Kinesin-like protein KIF11 OS=Mus musculus GN=Kif11 PE=1 SV=1
+EAGNINQSLLTLGR	sp|Q6P9P6|KIF11_MOUSE	Kinesin-like protein KIF11 OS=Mus musculus GN=Kif11 PE=1 SV=1
+LTDDHVQFLIYQILR	sp|P47811|MK14_MOUSE	Mitogen-activated protein kinase 14 OS=Mus musculus GN=Mapk14 PE=1 SV=3
+SLAPVELLLR	sp|P70268|PKN1_MOUSE	Serine/threonine-protein kinase N1 OS=Mus musculus GN=Pkn1 PE=1 SV=3
+KLEEEEEGSAPATSR	sp|A2APB8|TPX2_MOUSE	Targeting protein for Xklp2 OS=Mus musculus GN=Tpx2 PE=1 SV=1
+NVTQAEPFSLETDK	sp|A2APB8|TPX2_MOUSE	Targeting protein for Xklp2 OS=Mus musculus GN=Tpx2 PE=1 SV=1
+EVTTLTADPPDGIK	sp|Q921J4|UBE2S_MOUSE	Ubiquitin-conjugating enzyme E2 S OS=Mus musculus GN=Ube2s PE=1 SV=1
+LLTEIHGGAC[+57]STSSGR	sp|Q921J4|UBE2S_MOUSE	Ubiquitin-conjugating enzyme E2 S OS=Mus musculus GN=Ube2s PE=1 SV=1
+LAEQFAAGEVLTDMSR	sp|Q80X41|VRK1_MOUSE	Serine/threonine-protein kinase VRK1 OS=Mus musculus GN=Vrk1 PE=1 SV=2
+SVESQGAIHGSMSQPAAGC[+57]SSSDSSR	sp|Q80X41|VRK1_MOUSE	Serine/threonine-protein kinase VRK1 OS=Mus musculus GN=Vrk1 PE=1 SV=2
+		
+
+Undo Redo : Ergebnisse aus "heavy-PRM.raw" importiert
+Summary   : Ergebnisse aus "heavy-PRM.raw" importiert
+All Info  :
+Ergebnisse aus "heavy-PRM.raw" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "heavy-PRM.raw"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "heavy-PRM.raw"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Fehlende Ergebnisse entfernt
+Summary   : Fehlende Ergebnisse entfernt
+All Info  :
+Fehlende Ergebnisse entfernt
+
+Undo Redo : Targets verfeinert
+Summary   : Targets verfeinert
+All Info  :
+Targets verfeinert
+Erweiterte Verfeinerungseinstellungen > Markierungstyp entfernen ist "Light"
+Extra Info: Markierungstyp entfernen = "Light"
+
+Undo Redo : Targets verfeinert
+Summary   : Targets verfeinert
+All Info  :
+Targets verfeinert
+Erweiterte Verfeinerungseinstellungen > Markierungstyp hinzufügen ist "Light"
+Extra Info: Markierungstyp hinzufügen = "Light"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Alle Replikate entfernt
+
+Undo Redo : Ergebnisse aus 9 Dateien importiert
+Summary   : Ergebnisse aus 9 Dateien importiert
+All Info  :
+Ergebnisse aus 9 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "G1_rep1.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "G1_rep2.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "G1_rep3.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "G2M_rep1.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "G2M_rep2.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "G2M_rep3.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "S_rep1.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "S_rep2.raw"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "S_rep3.raw"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "G1_rep1.raw",
+    "G1_rep2.raw",
+    "G1_rep3.raw",
+    "G2M_rep1.raw",
+    "G2M_rep2.raw",
+    "G2M_rep3.raw",
+    "S_rep1.raw",
+    "S_rep2.raw",
+    "S_rep3.raw"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : 5 untergeordnete Elemente für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+Summary   : 5 untergeordnete Elemente für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+All Info  :
+5 untergeordnete Elemente für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+Untergeordnetes Element Q [y7] - 847,4156+ (Rang 4) für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+Untergeordnetes Element E [y6] - 719,3570+ (Rang 2) für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+Untergeordnetes Element V [y5] - 590,3144+ (Rang 3) für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+Untergeordnetes Element S [y4] - 491,2460+ (Rang 1) für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+Untergeordnetes Element Q [y3] - 404,2140+ (Rang 5) für sp|Q61687|ATRX_MOUSE > K.GVDCQEVSQEK.N [594, 604] > 639,7852++ ausgewählt
+
+Undo Redo : Targets verfeinert
+Summary   : Targets verfeinert
+All Info  :
+Targets verfeinert
+Erweiterte Verfeinerungseinstellungen > Min. Anteil gefundener Peaks ist "0,5"
+Extra Info: Min. Anteil gefundener Peaks = "0,5"
+
+Undo Redo : Target sp|Q6P9P6|KIF11_MOUSE > R.EAGNINQSLLTLGR.V [283, 296] > 743,4046++ > N [b4] - 372,1514+ (Rang 10) gelöscht
+Summary   : Target sp|Q6P9P6|KIF11_MOUSE > R.EAGNINQSLLTLGR.V [283, 296] > 743,4046++ > N [b4] - 372,1514+ (Rang 10) gelöscht
+All Info  :
+Target sp|Q6P9P6|KIF11_MOUSE > R.EAGNINQSLLTLGR.V [283, 296] > 743,4046++ > N [b4] - 372,1514+ (Rang 10) gelöscht
+
+Undo Redo : 31 Werte in die Dokumenttabelle eingefügt
+Summary   : 31 Werte in die Dokumenttabelle eingefügt
+All Info  :
+31 Werte in die Dokumenttabelle eingefügt
+Dokumenttabelle > Berichtsname ist "Peptidquantifizierung"
+Konzentration des internen Standards von GVDC[+57.021464]QEVSQEK auf "10" gesetzt
+Konzentration des internen Standards von VVEATNSMTAVR auf "10" gesetzt
+Konzentration des internen Standards von TSQSGLNTLSQR auf "10" gesetzt
+Konzentration des internen Standards von IADFGWSVHAPSLR auf "20" gesetzt
+Konzentration des internen Standards von AMQAVQQEGAGGQQEEK auf "10" gesetzt
+Konzentration des internen Standards von SPATGGPQVLNAQR auf "10" gesetzt
+Konzentration des internen Standards von DAGSALLSLHQEDQENVNPEK auf "10" gesetzt
+Konzentration des internen Standards von QLEEEQSVRPK auf "2" gesetzt
+Konzentration des internen Standards von LSGKPQNAPEGYQNR auf "2" gesetzt
+Konzentration des internen Standards von GSISENEAQGASTQDTAK auf "2" gesetzt
+Konzentration des internen Standards von FIQPNIGELPTALK auf "100" gesetzt
+Konzentration des internen Standards von LDDIFEPVLIPEPK auf "20" gesetzt
+Konzentration des internen Standards von FYTQQWEDYR auf "10" gesetzt
+Konzentration des internen Standards von ESFESQFLADTER auf "20" gesetzt
+Konzentration des internen Standards von SPLAELGVLK auf "10" gesetzt
+Konzentration des internen Standards von ASLGPNLDLQDSVVLYHR auf "20" gesetzt
+Konzentration des internen Standards von AQGLDLLQAVLTR auf "20" gesetzt
+Konzentration des internen Standards von EVAQAATPQNPVNQGK auf "10" gesetzt
+Konzentration des internen Standards von GSQSDVLQDKPSTAPDAASR auf "10" gesetzt
+Konzentration des internen Standards von LAASASTQQFQEVK auf "10" gesetzt
+Konzentration des internen Standards von TPTC[+57.021464]QSSTDSSPYAR auf "2" gesetzt
+Konzentration des internen Standards von LNLVDLAGSENIGR auf "20" gesetzt
+Konzentration des internen Standards von EAGNINQSLLTLGR auf "20" gesetzt
+Konzentration des internen Standards von LTDDHVQFLIYQILR auf "100" gesetzt
+Konzentration des internen Standards von SLAPVELLLR auf "20" gesetzt
+Konzentration des internen Standards von KLEEEEEGSAPATSR auf "10" gesetzt
+Konzentration des internen Standards von NVTQAEPFSLETDK auf "10" gesetzt
+Konzentration des internen Standards von EVTTLTADPPDGIK auf "20" gesetzt
+Konzentration des internen Standards von LLTEIHGGAC[+57.021464]STSSGR auf "10" gesetzt
+Konzentration des internen Standards von LAEQFAAGEVLTDMSR auf "100" gesetzt
+Konzentration des internen Standards von SVESQGAIHGSMSQPAAGC[+57.021464]SSSDSSR auf "10" gesetzt
+Extra Info: 10
+10
+10
+20
+10
+10
+10
+2
+2
+2
+100
+20
+10
+20
+10
+20
+20
+10
+10
+10
+2
+20
+20
+100
+20
+10
+10
+20
+10
+100
+10
+
+Berichtsname = "Peptidquantifizierung"
+
+Undo Redo : Annotationen geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen geändert
+All Info  :
+Annotationen geändert
+Einstellungen > Dokumenteinstellungen -- Annotationen : "Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Typ ist "Werteliste"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "G1"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "G2M"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "S"
+Einstellungen > Dokumenteinstellungen -- Annotationen : "BioReplicate" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Typ ist "Zahl"
+
+Undo Redo : BioReplicate von G1_rep1 auf "0" gesetzt
+Summary   : BioReplicate von G1_rep1 auf "0" gesetzt
+All Info  :
+BioReplicate von G1_rep1 auf "0" gesetzt
+
+Undo Redo : Condition von G1_rep1 auf "G1" gesetzt
+Summary   : Condition von G1_rep1 auf "G1" gesetzt
+All Info  :
+Condition von G1_rep1 auf "G1" gesetzt
+
+Undo Redo : BioReplicate von G1_rep2 auf "1" gesetzt
+Summary   : BioReplicate von G1_rep2 auf "1" gesetzt
+All Info  :
+BioReplicate von G1_rep2 auf "1" gesetzt
+
+Undo Redo : Condition von G1_rep2 auf "G1" gesetzt
+Summary   : Condition von G1_rep2 auf "G1" gesetzt
+All Info  :
+Condition von G1_rep2 auf "G1" gesetzt
+
+Undo Redo : BioReplicate von G1_rep3 auf "2" gesetzt
+Summary   : BioReplicate von G1_rep3 auf "2" gesetzt
+All Info  :
+BioReplicate von G1_rep3 auf "2" gesetzt
+
+Undo Redo : Condition von G1_rep3 auf "G1" gesetzt
+Summary   : Condition von G1_rep3 auf "G1" gesetzt
+All Info  :
+Condition von G1_rep3 auf "G1" gesetzt
+
+Undo Redo : BioReplicate von G2M_rep1 auf "3" gesetzt
+Summary   : BioReplicate von G2M_rep1 auf "3" gesetzt
+All Info  :
+BioReplicate von G2M_rep1 auf "3" gesetzt
+
+Undo Redo : Condition von G2M_rep1 auf "G2M" gesetzt
+Summary   : Condition von G2M_rep1 auf "G2M" gesetzt
+All Info  :
+Condition von G2M_rep1 auf "G2M" gesetzt
+
+Undo Redo : BioReplicate von G2M_rep2 auf "4" gesetzt
+Summary   : BioReplicate von G2M_rep2 auf "4" gesetzt
+All Info  :
+BioReplicate von G2M_rep2 auf "4" gesetzt
+
+Undo Redo : Condition von G2M_rep2 auf "G2M" gesetzt
+Summary   : Condition von G2M_rep2 auf "G2M" gesetzt
+All Info  :
+Condition von G2M_rep2 auf "G2M" gesetzt
+
+Undo Redo : BioReplicate von G2M_rep3 auf "5" gesetzt
+Summary   : BioReplicate von G2M_rep3 auf "5" gesetzt
+All Info  :
+BioReplicate von G2M_rep3 auf "5" gesetzt
+
+Undo Redo : Condition von G2M_rep3 auf "G2M" gesetzt
+Summary   : Condition von G2M_rep3 auf "G2M" gesetzt
+All Info  :
+Condition von G2M_rep3 auf "G2M" gesetzt
+
+Undo Redo : BioReplicate von S_rep1 auf "6" gesetzt
+Summary   : BioReplicate von S_rep1 auf "6" gesetzt
+All Info  :
+BioReplicate von S_rep1 auf "6" gesetzt
+
+Undo Redo : Condition von S_rep1 auf "S" gesetzt
+Summary   : Condition von S_rep1 auf "S" gesetzt
+All Info  :
+Condition von S_rep1 auf "S" gesetzt
+
+Undo Redo : BioReplicate von S_rep2 auf "7" gesetzt
+Summary   : BioReplicate von S_rep2 auf "7" gesetzt
+All Info  :
+BioReplicate von S_rep2 auf "7" gesetzt
+
+Undo Redo : Condition von S_rep2 auf "S" gesetzt
+Summary   : Condition von S_rep2 auf "S" gesetzt
+All Info  :
+Condition von S_rep2 auf "S" gesetzt
+
+Undo Redo : BioReplicate von S_rep3 auf "8" gesetzt
+Summary   : BioReplicate von S_rep3 auf "8" gesetzt
+All Info  :
+BioReplicate von S_rep3 auf "8" gesetzt
+
+Undo Redo : Condition von S_rep3 auf "S" gesetzt
+Summary   : Condition von S_rep3 auf "S" gesetzt
+All Info  :
+Condition von S_rep3 auf "S" gesetzt
+
+Undo Redo : Gruppenvergleiche geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche geändert
+All Info  :
+Gruppenvergleiche geändert
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "G2M-vs-G1" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Annotation der Kontrollgruppe ist "Condition"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Wert der Kontrollgruppe ist "G1"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Vergleichswert ist "G2M"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Identitätsannotation ist "BioReplicate"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Normalisierungsmethode ist "Verhältnis zu schwer"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Zusammenfassungsmethode ist "Summe der Übergangsflächen"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Konfidenzniveau ist "95"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Protein-Geltungsbereich ist True
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Null für fehlende Peaks verwenden ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > q-Wert-Schwellenwert ist Fehlend
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "G2M-vs-G1" > Formatierungszeilen ist Leer
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "S-vs-G1" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Annotation der Kontrollgruppe ist "Condition"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Wert der Kontrollgruppe ist "G1"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Vergleichswert ist "S"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Identitätsannotation ist "BioReplicate"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Normalisierungsmethode ist "Verhältnis zu schwer"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Zusammenfassungsmethode ist "Summe der Übergangsflächen"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Konfidenzniveau ist "95"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Protein-Geltungsbereich ist True
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Null für fehlende Peaks verwenden ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > q-Wert-Schwellenwert ist Fehlend
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "S-vs-G1" > Formatierungszeilen ist Leer
+
+Undo Redo : Melden : "PRM-Quant" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen > Berichte : "PRM-Quant" wurde hinzugefügt
+All Info  :
+Melden : "PRM-Quant" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen > Berichte : "PRM-Quant" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen > Berichte > "PRM-Quant" > Spalten : enthält "Name"
+Einstellungen > Dokumenteinstellungen > Berichte > "PRM-Quant" > Spalten : enthält "Modifizierte Sequenz"
+Einstellungen > Dokumenteinstellungen > Berichte > "PRM-Quant" > Spalten : enthält "Verhältnis zum Standard"
+Einstellungen > Dokumenteinstellungen > Berichte > "PRM-Quant" > Spalten : enthält "Berechnete Konzentration"
+Einstellungen > Dokumenteinstellungen > Berichte > "PRM-Quant" > Filter ist Leer
+Einstellungen > Dokumenteinstellungen > Berichte > "PRM-Quant" > Name des Standardlayouts ist Fehlend
+

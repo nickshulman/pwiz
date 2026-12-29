@@ -1,0 +1,199 @@
+Undo Redo : Se importó una búsqueda de moléculas
+Summary   : Se importó una búsqueda de moléculas
+All Info  :
+Se importó una búsqueda de moléculas
+Importar búsqueda de moléculas > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro", Tipo de puntuación = "Hardklor idotp", Umbral de puntuación = "0,9" }
+Importar búsqueda de moléculas > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro", Tipo de puntuación = "Hardklor idotp", Umbral de puntuación = "0,9" }
+Importar búsqueda de moléculas > Crear biblioteca espectral > Moléculas estándar de iRT es Ninguno
+Importar búsqueda de moléculas > Crear biblioteca espectral > Incluir coincidencias ambiguas es True
+Importar búsqueda de moléculas > Crear biblioteca espectral > Filtrar por moléculas del documento es False
+Importar búsqueda de moléculas > Crear biblioteca espectral > Flujo de trabajo es "Detección de características"
+Importar búsqueda de moléculas > Crear biblioteca espectral > Tipo de archivo de entrada es "Datos DDA sin procesar (buscar y crear biblioteca)"
+Importar búsqueda de moléculas > Extraer cromatogramas > Archivos de resultados encontrados : contiene "Orbi3_SA_IP_pHis3_01.RAW"
+Importar búsqueda de moléculas > Extraer cromatogramas > Archivos de resultados encontrados : contiene "Orbi3_SA_IP_SMC1_01.RAW"
+Importar búsqueda de moléculas > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de moléculas > Extraer cromatogramas > Prefijo quitado es "Orbi3_SA_IP_"
+Importar búsqueda de moléculas > Extraer cromatogramas > Sufijo quitado es "_01"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Analizador de masas de precursores es "Centroide"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Exactitud de masa es "20"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Poder de resolución a m/z es Faltante
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Default"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Longitud del filtro de tiempo de retención es "5"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > idotp mín. es "0,9"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Relación señal/ruido es "3,01"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Instrumento es "TOF"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Resolución es "10000"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Cargas : contiene "2"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Cargas : contiene "3"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Intensidad mín. en ppm es "5"
+Extra Info: Crear biblioteca espectral = 
+{
+    Archivos de búsqueda = 
+    [
+        {
+            Archivo = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro",
+            Tipo de puntuación = "Hardklor idotp",
+            Umbral de puntuación = "0,9"
+        },
+        {
+            Archivo = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro",
+            Tipo de puntuación = "Hardklor idotp",
+            Umbral de puntuación = "0,9"
+        }
+    ],
+    Moléculas estándar de iRT = Ninguno,
+    Incluir coincidencias ambiguas = True,
+    Filtrar por moléculas del documento = False,
+    Flujo de trabajo = "Detección de características",
+    Tipo de archivo de entrada = "Datos DDA sin procesar (buscar y crear biblioteca)"
+},
+Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "Orbi3_SA_IP_pHis3_01.RAW",
+        "Orbi3_SA_IP_SMC1_01.RAW"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "Orbi3_SA_IP_",
+    Sufijo quitado = "_01"
+},
+Establecer configuración de barrido completo = 
+{
+    Analizador de masas de precursores = "Centroide",
+    Exactitud de masa = "20",
+    Poder de resolución a m/z = Faltante,
+    Enriquecimiento del marcaje isotópico = "Default",
+    Longitud del filtro de tiempo de retención = "5"
+},
+Configuración de búsqueda de Hardklor = 
+{
+    idotp mín. = "0,9",
+    Relación señal/ruido = "3,01",
+    Instrumento = "TOF",
+    Resolución = "10000",
+    Cargas = 
+    [
+        "2",
+        "3"
+    ],
+    Intensidad mín. en ppm = "5"
+}
+
+Undo Redo : Se importó una búsqueda de moléculas
+Summary   : Se importó una búsqueda de moléculas
+All Info  :
+Se importó una búsqueda de moléculas
+Importar búsqueda de moléculas > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro", Tipo de puntuación = "Hardklor idotp", Umbral de puntuación = "0,9" }
+Importar búsqueda de moléculas > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro", Tipo de puntuación = "Hardklor idotp", Umbral de puntuación = "0,9" }
+Importar búsqueda de moléculas > Crear biblioteca espectral > Moléculas estándar de iRT es Ninguno
+Importar búsqueda de moléculas > Crear biblioteca espectral > Incluir coincidencias ambiguas es True
+Importar búsqueda de moléculas > Crear biblioteca espectral > Filtrar por moléculas del documento es False
+Importar búsqueda de moléculas > Crear biblioteca espectral > Flujo de trabajo es "Detección de características"
+Importar búsqueda de moléculas > Crear biblioteca espectral > Tipo de archivo de entrada es "Datos DDA sin procesar (buscar y crear biblioteca)"
+Importar búsqueda de moléculas > Extraer cromatogramas > Archivos de resultados encontrados : contiene "Orbi3_SA_IP_pHis3_01.RAW"
+Importar búsqueda de moléculas > Extraer cromatogramas > Archivos de resultados encontrados : contiene "Orbi3_SA_IP_SMC1_01.RAW"
+Importar búsqueda de moléculas > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de moléculas > Extraer cromatogramas > Prefijo quitado es "Orbi3_SA_IP_"
+Importar búsqueda de moléculas > Extraer cromatogramas > Sufijo quitado es "_01"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Picos isotópicos incluidos es "Recuento"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Picos es "3"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Analizador de masas de precursores es "Centroide"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Exactitud de masa es "20"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Default"
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico > Átomos de marcaje con isótopos estables : contiene { Átomo = "H'", Porcentaje de enriquecimiento = "0,98", Símbolo = "H" }
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico > Átomos de marcaje con isótopos estables : contiene { Átomo = "C'", Porcentaje de enriquecimiento = "0,995", Símbolo = "C" }
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico > Átomos de marcaje con isótopos estables : contiene { Átomo = "N'", Porcentaje de enriquecimiento = "0,995", Símbolo = "N" }
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico > Átomos de marcaje con isótopos estables : contiene { Átomo = "O"", Porcentaje de enriquecimiento = "0,99", Símbolo = "O" }
+Importar búsqueda de moléculas > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico > Átomos de marcaje con isótopos estables : contiene { Átomo = "O'", Porcentaje de enriquecimiento = "0,99", Símbolo = "O" }
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > idotp mín. es "0,9"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Relación señal/ruido es "3,01"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Instrumento es "TOF"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Resolución es "10000"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Cargas : contiene "2"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Cargas : contiene "3"
+Importar búsqueda de moléculas > Configuración de búsqueda de Hardklor > Intensidad mín. en ppm es "5"
+Extra Info: Crear biblioteca espectral = 
+{
+    Archivos de búsqueda = 
+    [
+        {
+            Archivo = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro",
+            Tipo de puntuación = "Hardklor idotp",
+            Umbral de puntuación = "0,9"
+        },
+        {
+            Archivo = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro",
+            Tipo de puntuación = "Hardklor idotp",
+            Umbral de puntuación = "0,9"
+        }
+    ],
+    Moléculas estándar de iRT = Ninguno,
+    Incluir coincidencias ambiguas = True,
+    Filtrar por moléculas del documento = False,
+    Flujo de trabajo = "Detección de características",
+    Tipo de archivo de entrada = "Datos DDA sin procesar (buscar y crear biblioteca)"
+},
+Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "Orbi3_SA_IP_pHis3_01.RAW",
+        "Orbi3_SA_IP_SMC1_01.RAW"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "Orbi3_SA_IP_",
+    Sufijo quitado = "_01"
+},
+Establecer configuración de barrido completo = 
+{
+    Picos isotópicos incluidos = "Recuento",
+    Picos = "3",
+    Analizador de masas de precursores = "Centroide",
+    Exactitud de masa = "20",
+    Enriquecimiento del marcaje isotópico = "Default": 
+{
+        Átomos de marcaje con isótopos estables = 
+        [
+            {
+                Átomo = "H'",
+                Porcentaje de enriquecimiento = "0,98",
+                Símbolo = "H"
+            },
+            {
+                Átomo = "C'",
+                Porcentaje de enriquecimiento = "0,995",
+                Símbolo = "C"
+            },
+            {
+                Átomo = "N'",
+                Porcentaje de enriquecimiento = "0,995",
+                Símbolo = "N"
+            },
+            {
+                Átomo = "O"",
+                Porcentaje de enriquecimiento = "0,99",
+                Símbolo = "O"
+            },
+            {
+                Átomo = "O'",
+                Porcentaje de enriquecimiento = "0,99",
+                Símbolo = "O"
+            }
+        ]
+    }
+},
+Configuración de búsqueda de Hardklor = 
+{
+    idotp mín. = "0,9",
+    Relación señal/ruido = "3,01",
+    Instrumento = "TOF",
+    Resolución = "10000",
+    Cargas = 
+    [
+        "2",
+        "3"
+    ],
+    Intensidad mín. en ppm = "5"
+}
+

@@ -1,0 +1,61 @@
+Undo Redo : Se importaron resultados de 2 archivos
+Summary   : Se importaron resultados de 2 archivos
+All Info  :
+Se importaron resultados de 2 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "BSA_Frag_100nM_18May15_Fir_15-04-02.d"
+Configuración de importación de resultados > Nombres de archivo : contiene "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "BSA_Frag_100nM_18May15_Fir_15-04-02.d",
+    "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se editó la nota de K.TCVADESHAGCEK.S [76, 88]
+Summary   : Dianas > gi|1351907|sp|P02769.4|ALBU_BOVIN > K.TCVADESHAGCEK.S [76, 88] > Nota se cambió a "Lost in yeast samples"
+All Info  :
+Se editó la nota de K.TCVADESHAGCEK.S [76, 88]
+Dianas > gi|1351907|sp|P02769.4|ALBU_BOVIN > K.TCVADESHAGCEK.S [76, 88] > Nota se cambió de Faltante a "Lost in yeast samples"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se quitó la réplica Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Barrido completo > Tipo de filtro de tiempo de retención se cambió de "Incluir todos los barridos coincidentes" a "Usar solo barridos dentro del intervalo de tiempo del RT predicho"
+Configuración > Configuración de transiciones -- Barrido completo > Longitud del filtro de tiempo de retención se cambió de "0" a "3"
+Configuración > Configuración de transiciones -- Movilidad iónica > Biblioteca de movilidad iónica se cambió de "None" a "BSA"
+Configuración > Configuración de transiciones -- Movilidad iónica > Biblioteca de movilidad iónica > Ruta del archivo es "BSA.imsdb"
+Configuración > Configuración de transiciones -- Movilidad iónica > Biblioteca de movilidad iónica > Contenido modificado > Elementos agregados es "38"
+Configuración > Configuración de transiciones -- Movilidad iónica > Biblioteca de movilidad iónica > Contenido modificado > LSID es "urn:lsid:proteome.gs.washington.edu:ion_mobility_library:skyline:BSA:cbe3af36-a0d1-4d71-b556-49d0a6b4dfe0:1.1"
+Configuración > Configuración de transiciones -- Movilidad iónica > Biblioteca de movilidad iónica > Contenido modificado > Marca de tiempo es "2026-12-28T16:16:56-08:00"
+Configuración > Configuración de transiciones -- Movilidad iónica > Tipo de cálculo del ancho de la ventana del filtro de movilidad iónica se cambió de "Ninguno" a "Poder de resolución"
+Configuración > Configuración de transiciones -- Movilidad iónica > Poder de resolución se cambió de "0" a "50"
+
+Undo Redo : Se importaron resultados de "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+Summary   : Se importaron resultados de "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+All Info  :
+Se importaron resultados de "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+Configuración de importación de resultados > Nombres de archivo : contiene "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Elegir réplicas para la predicción de RT > Réplicas : contiene "BSA_Frag_100nM_18May15_Fir_15-04-02"
+Extra Info: Nombres de archivo = 
+[
+    "Yeast_0pt1ug_BSA_100nM_18May15_Fir_15-04-01.d"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+Réplicas = 
+[
+    "BSA_Frag_100nM_18May15_Fir_15-04-02"
+]
+

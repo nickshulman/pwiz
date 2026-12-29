@@ -1,0 +1,62 @@
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Filtro > Aductos de precursores de moléculas se cambió de "[M+H]" a "[M-H], [M+HCOO], [M+CH3COO]"
+Configuración > Configuración de transiciones -- Filtro > Aductos de fragmentos de moléculas se cambió de "[M+]" a "[M-]"
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion se cambió de "y" a "y, p"
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion de moléculas se cambió de "f" a "f, p"
+Configuración > Configuración de transiciones -- Barrido completo > Usar extracción de alta selectividad se cambió de False a True
+Configuración > Configuración de transiciones -- Barrido completo > Método de adquisición se cambió de "Ninguno" a "DIA"
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento se cambió de Faltante a "All Ions"
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ancho de aislamiento es "Resultados"
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Deconvolución es "All Ions"
+Configuración > Configuración de transiciones -- Barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas es Vacío
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de productos se cambió de "Ninguno" a "TOF"
+Configuración > Configuración de transiciones -- Barrido completo > Poder de resolución se cambió de Faltante a "20000"
+Configuración > Configuración de transiciones -- Barrido completo > Picos isotópicos incluidos se cambió de "Ninguno" a "Recuento"
+Configuración > Configuración de transiciones -- Barrido completo > Picos se cambió de Faltante a "3"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de precursores se cambió de "Ninguno" a "TOF"
+Configuración > Configuración de transiciones -- Barrido completo > Poder de resolución se cambió de Faltante a "20000"
+Configuración > Configuración de transiciones -- Barrido completo > Enriquecimiento del marcaje isotópico se cambió de Faltante a "Predeterminado"
+
+Undo Redo : Configuración de moléculas -- Biblioteca > Bibliotecas : se agregó "Drosophila Lipids"
+Summary   : Configuración > Configuración de moléculas -- Biblioteca > Bibliotecas : se agregó "Drosophila Lipids"
+All Info  :
+Configuración de moléculas -- Biblioteca > Bibliotecas : se agregó "Drosophila Lipids"
+Configuración > Configuración de moléculas -- Biblioteca > Bibliotecas : se agregó "Drosophila Lipids"
+Configuración > Configuración de moléculas -- Biblioteca > Bibliotecas > "Drosophila Lipids" > Ruta es "Drosophila_Lipids_Neg.blib"
+
+Undo Redo : Se agregaron todos los moléculas (38) de la biblioteca "Drosophila Lipids"
+Summary   : Se agregaron todos los moléculas (38) de la biblioteca "Drosophila Lipids"
+All Info  :
+Se agregaron todos los moléculas (38) de la biblioteca "Drosophila Lipids"
+
+Undo Redo : Se importaron resultados de 2 archivos
+Summary   : Se importaron resultados de 2 archivos
+All Info  :
+Se importaron resultados de 2 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "Flies_Ctrl_F_A_018_Neg.d"
+Configuración de importación de resultados > Nombres de archivo : contiene "Flies_Ctrl_M_A_001_Neg.d"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Configuración de importación de resultados > Prefijo quitado es "Flies_Ctrl_"
+Configuración de importación de resultados > Sufijo quitado es "_Neg"
+Extra Info: Nombres de archivo = 
+[
+    "Flies_Ctrl_F_A_018_Neg.d",
+    "Flies_Ctrl_M_A_001_Neg.d"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos",
+Prefijo quitado = "Flies_Ctrl_",
+Sufijo quitado = "_Neg"
+
+Undo Redo : Se cambió Configuración de transiciones -- Movilidad iónica
+Summary   : Se cambió Configuración > Configuración de transiciones -- Movilidad iónica
+All Info  :
+Se cambió Configuración de transiciones -- Movilidad iónica
+Configuración > Configuración de transiciones -- Movilidad iónica > Usar valores de movilidad iónica de la biblioteca espectral se cambió de False a True
+Configuración > Configuración de transiciones -- Movilidad iónica > Tipo de cálculo del ancho de la ventana del filtro de movilidad iónica se cambió de "Ninguno" a "Poder de resolución"
+Configuración > Configuración de transiciones -- Movilidad iónica > Poder de resolución se cambió de "0" a "50"
+

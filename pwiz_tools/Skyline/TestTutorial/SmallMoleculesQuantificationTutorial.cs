@@ -315,7 +315,12 @@ namespace pwiz.SkylineTestTutorial
                 {
                     concentrationsFileName = "Concentrations.xlsx";
                 }
-                SetExcelFileClipboardText(GetTestPath(concentrationsFileName), "Sheet1", 3, false);
+                var concentrationsText = GetExcelFileText(GetTestPath(concentrationsFileName), "Sheet1", 3, false);
+                if (Equals(concentrationsFileName, "Concentrations.xlsx"))
+                {
+                    concentrationsText = TranslateSampleTypes(concentrationsText);
+                }
+                SetClipboardText(concentrationsText);
                 // Wait for the grid to be ready and populated with replicates
                 WaitForConditionUI(() => documentGrid.IsComplete);
                 WaitForConditionUI(() => documentGrid.DataGridView.Rows.Cast<DataGridViewRow>()
@@ -504,6 +509,18 @@ namespace pwiz.SkylineTestTutorial
             });
         }
 
-
+        /// <summary>
+        /// Replaces the English sample type names in tab separated text with the names in the
+        /// language the test runs in, as a user of that language would type them.
+        /// </summary>
+        private static string TranslateSampleTypes(string text)
+        {
+            var englishToLocal = SampleType.ListSampleTypes().ToDictionary(
+                sampleType => LocalizationHelper.CallWithCulture(CultureInfo.GetCultureInfo(@"en-US"), sampleType.ToString),
+                sampleType => sampleType.ToString());
+            return TextUtil.LineSeparate(text.Split(new[] { "\r\n", "\n" }, StringSplitOptions.None).Select(line =>
+                string.Join(TextUtil.SEPARATOR_TSV_STR, line.Split(TextUtil.SEPARATOR_TSV).Select(field =>
+                    englishToLocal.TryGetValue(field, out var local) ? local : field))));
+        }
     }
 }

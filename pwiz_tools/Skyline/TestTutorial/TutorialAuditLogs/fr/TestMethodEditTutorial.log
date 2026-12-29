@@ -1,17 +1,17 @@
-Undo Redo : Peptide Settings changed
-Summary   : Settings > Peptide Settings changed
+Undo Redo : Paramètres des peptides : modification
+Summary   : Paramètres > Paramètres des peptides : modification
 All Info  :
-Peptide Settings changed
-Settings > Peptide Settings > Background proteome changed from "None" to "Yeast"
-Settings > Peptide Settings > Background proteome > Background proteome database path is "Yeast.protdb"
-Settings > Peptide Settings -- Library > Libraries : "Yeast (Atlas)" was added
-Settings > Peptide Settings -- Library > Libraries > "Yeast (Atlas)" > Path is "Yeast_Atlas.blib"
+Paramètres des peptides : modification
+Paramètres > Paramètres des peptides > Protéome de fond : valeur changée de "None" à "Yeast"
+Paramètres > Paramètres des peptides > Protéome de fond > Chemin de la base de données du protéome de fond : "Yeast.protdb"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Yeast (Atlas)"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Yeast (Atlas)" > Chemin : "Yeast_Atlas.blib"
 
-Undo Redo : Imported FASTA from clipboard
-Summary   : Imported FASTA from clipboard
+Undo Redo : FASTA importé depuis le Presse-papiers
+Summary   : FASTA importé depuis le Presse-papiers
 All Info  :
-Imported FASTA from clipboard
-Kept 30 empty proteins
+FASTA importé depuis le Presse-papiers
+30 protéines vides conservées
 Extra Info: >YAL001C TFC3 SGDID:S000000001, Chr I from 151168-151099,151008-147596, reverse complement, Verified ORF, "Largest of six subunits of the RNA polymerase III transcription initiation factor complex (TFIIIC); part of the TauB domain of TFIIIC that binds DNA at the BoxB promoter sites of tRNA and similar genes; cooperates with Tfc6p in DNA binding"
 MVLTIYPDELVQIVSDKIASNKGKITLNQLWDISGKYFDLSDKKVKQFVLSCVILKKDIE
 VYCDGAITTKNVTDIIGDANHSYSVGITEDSLWTLLTGYTKKESTIGNSAFELLLEVAKS
@@ -414,35 +414,35 @@ DSFTAYQEKLLEERRKDFLDYAIFPCVLQTLQIINKRGPMIIGVDVLEGTLRVGTPICAV
 KTDPTTKERQTLILGKVISLEINHQPVQEVKKGQTAAGVAVRLEDPSGQQPIWGRHVDEN
 DTLYSLVSRRSIDTLKDKAFRDQVARSDWLLLKKLKVVFGIE*
 
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Filter > Peptide Precursor charges changed from "2" to "2, 3"
-Settings > Transition Settings -- Filter > Ion types changed from "y" to "y, b"
-Settings > Transition Settings -- Library > Product ions changed from "3" to "5"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Filtre > Charges des précurseurs de peptides : valeur changée de "2" à "2, 3"
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions : valeur changée de "y" à "y, b"
+Paramètres > Paramètres des transitions -- Bibliothèque > Ions produits : valeur changée de "3" à "5"
 
-Undo Redo : Peptide Settings -- Library > Libraries : "Yeast (GPM)" was added
-Summary   : Settings > Peptide Settings -- Library > Libraries : "Yeast (GPM)" was added
+Undo Redo : Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Yeast (GPM)"
+Summary   : Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Yeast (GPM)"
 All Info  :
-Peptide Settings -- Library > Libraries : "Yeast (GPM)" was added
-Settings > Peptide Settings -- Library > Libraries : "Yeast (GPM)" was added
-Settings > Peptide Settings -- Library > Libraries > "Yeast (GPM)" > Path is "yeast_cmp_20.hlf"
+Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Yeast (GPM)"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Yeast (GPM)"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Yeast (GPM)" > Chemin : "yeast_cmp_20.hlf"
 
-Undo Redo : Peptide Settings -- Library changed
-Summary   : Settings > Peptide Settings -- Library changed
+Undo Redo : Paramètres des peptides -- Bibliothèque : modification
+Summary   : Paramètres > Paramètres des peptides -- Bibliothèque : modification
 All Info  :
-Peptide Settings -- Library changed
-Settings > Peptide Settings -- Library > Rank peptides by changed from Missing to "Expect"
-Settings > Peptide Settings -- Library > Limit peptides per protein changed from False to True
-Settings > Peptide Settings -- Library > Peptides changed from Missing to "3"
-Settings > Peptide Settings -- Library > Libraries : "Yeast (Atlas)" was removed
+Paramètres des peptides -- Bibliothèque : modification
+Paramètres > Paramètres des peptides -- Bibliothèque > Classer les peptides par : valeur changée de Manquants à "Expect"
+Paramètres > Paramètres des peptides -- Bibliothèque > Limiter les peptides par protéine : valeur changée de False à True
+Paramètres > Paramètres des peptides -- Bibliothèque > Peptides : valeur changée de Manquants à "3"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : suppression de "Yeast (Atlas)"
 
-Undo Redo : Inserted 17 proteins
-Summary   : Inserted 17 proteins
+Undo Redo : 17 protéines insérées
+Summary   : 17 protéines insérées
 All Info  :
-Inserted 17 proteins
-Extra Info: Name	Description	Sequence	Accession	Preferred Name	Gene	Species
+17 protéines insérées
+Extra Info: Nom	Description	Séquence	Numéro d'accession	Nom préféré	Gène	Espèce
 YDL227C	HO SGDID:S000002386, Chr IV from 48032-46272, reverse complement, Verified ORF, "Site-specific endonuclease required for gene conversion at the MAT locus (homothallic switching) through the generation of a ds DNA break; expression restricted to mother cells in late G1 as controlled by Swi4p-Swi6p, Swi5p and Ash1p"	MLSENTTILMANGEIKDIANVTANSYVMCADGSAARVINVTQGYQKIYNIQQKTKHRAFEGEPGRLDPRRRTVYQRLALQCTAGHKLSVRVPTKPLLEKSGRNATKYKVRWRNLQQCQTLDGRIIIIPKNHHKTFPMTVEGEFAAKRFIEEMERSKGEYFNFDIEVRDLDYLDAQLRISSCIRFGPVLAGNGVLSKFLTGRSDLVTPAVKSMAWMLGLWLGDSTTKEPEISVDSLDPKLMESLRENAKIWGLYLTVCDDHVPLRAKHVRLHYGDGPDENRKTRNLRKNNPFWKAVTILKFKRDLDGEKQIPEFMYGEHIEVREAFLAGLIDSDGYVVKKGEGPESYKIAIQTVYSSIMDGIVHISRSLGMSATVTTRSAREEIIEGRKVQCQFTYDCNVAGGTTSQNVLSYCRSGHKTREVPPIIKREPVYFSFTDDFQGESTVYGLTIEGHKNFLLGNKIEVKSCRGCCVGEQLKISQKKNLKHCVACPRKGIKYFYKDWSGKNRVCARCYGRYKFSGHHCINCKYVPEAREVKKAKDKGEKLGITPEGLPVKGPECIKCGGILQFDAVRGPHKSCGNNAGARIC				
 YDL229W	SSB1 SGDID:S000002388, Chr IV from 44066-45907, Verified ORF, "Cytoplasmic ATPase that is a ribosome-associated molecular chaperone; may be involved in the folding of newly-synthesized polypeptide chains; member of the heat shock protein 70 (HSP70) family; interacts with the phosphatase subunit Reg1p"	MAEGVFQGAIGIDLGTTYSCVATYESSVEIIANEQGNRVTPSFVAFTPEERLIGDAAKNQAALNPRNTVFDAKRLIGRRFDDESVQKDMKTWPFKVIDVDGNPVIEVQYLEETKTFSPQEISAMVLTKMKEIAEAKIGKKVEKAVITVPAYFNDAQRQATKDAGAISGLNVLRIINEPTAAAIAYGLGAGKSEKERHVLIFDLGGGTFDVSLLHIAGGVYTVKSTSGNTHLGGQDFDTNLLEHFKAEFKKKTGLDISDDARALRRLRTAAERAKRTLSSVTQTTVEVDSLFDGEDFESSLTRARFEDLNAALFKSTLEPVEQVLKDAKISKSQIDEVVLVGGSTRIPKVQKLLSDFFDGKQLEKSINPDEAVAYGAAVQGAILTGQSTSDETKDLLLLDVAPLSLGVGMQGDMFGIVVPRNTTVPTIKRRTFTTCADNQTTVQFPVYQGERVNCKENTLLGEFDLKNIPMMPAGEPVLEAIFEVDANGILKVTAVEKSTGKSSNITISNAVGRLSSEEIEKMVNQAEEFKAADEAFAKKHEARQRLESYVASIEQTVTDPVLSSKLKRGSKSKIEAALSDALAALQIEDPSADELRKAEVGLKRVVTKAMSSR				
 YDL230W	PTP1 SGDID:S000002389, Chr IV from 42701-43708, Verified ORF, "Phosphotyrosine-specific protein phosphatase that dephosphorylates a broad range of substrates in vivo, including Fpr3p; localized to the cytoplasm and the mitochondria"	MAAAPWYIRQRDTDLLGKFKFIQNQEDGRLREATNGTVNSRWSLGVSIEPRNDARNRYVNIMPYERNRVHLKTLSGNDYINASYVKVNVPGQSIEPGYYIATQGPTRKTWDQFWQMCYHNCPLDNIVIVMVTPLVEYNREKCYQYWPRGGVDDTVRIASKWESPGGANDMTQFPSDLKIEFVNVHKVKDYYTVTDIKLTPTDPLVGPVKTVHHFYFDLWKDMNKPEEVVPIMELCAHSHSLNSRGNPIIVHCSAGVGRTGTFIALDHLMHDTLDFKNITERSRHSDRATEEYTRDLIEQIVLQLRSQRMKMVQTKDQFLFIYHAAKYLNSLSVNQ				
@@ -462,10 +462,10 @@ YDL247W	MPH2 SGDID:S000002406, Chr IV from 5985-7814, Verified ORF, "Alpha-gluco
 YDL248W	COS7 SGDID:S000002407, Chr IV from 1802-2953, Verified ORF, "Protein of unknown function, member of a family of conserved, often subtelomerically-encoded proteins"	MKENEVKDEKSVDVLSFKQLESQKIVLPQDLFRSSFTWFCYEIYKSLAFRIWMLLWLPLSVWWKLSNNCIYPLIVSLLVLFLGPIFVLVICGLSRKRSLSKQLIQFCKEITENTPSSDPHDWEVVVANLNSYLYENKAWNTKNFFFNATDCEKMFRTTVLEPFSLKKDKAAKVKSFKDSVPYIEEALQVYATGFDKQWKLFITEKSWSPVGLEDVQLPKDIHRSKLTWFLKRIFTIYSLPLWLAFLNCICVSQHFCLAFRILCPGLFFLMMVWLFQNMRTTALLVKMEHKMQFLLTIINEQESGANGWDEIARKMNRYLFEKKAWKNEEFFFDGIDCEWFFSHFFYRLLSAKKSMWLLPLNVELWPYIKEAQLSRNEESLMKK				
 						
 
-Undo Redo : Imported a peptide list from the clipboard
-Summary   : Imported a peptide list from the clipboard
+Undo Redo : Liste de peptides importée depuis le Presse-papiers
+Summary   : Liste de peptides importée depuis le Presse-papiers
 All Info  :
-Imported a peptide list from the clipboard
+Liste de peptides importée depuis le Presse-papiers
 Extra Info: >>peptides1
 LDQDSTSENVK
 LAQSPTVGK
@@ -480,11 +480,11 @@ VSNEETSETIK
 SSAESSNATNNNTLGTESK
 ASTVAAANSTATETSR
 
-Undo Redo : Inserted 12 peptides
-Summary   : Inserted 12 peptides
+Undo Redo : 12 peptides insérés
+Summary   : 12 peptides insérés
 All Info  :
-Inserted 12 peptides
-Extra Info: Peptide Sequence	Protein Name	Protein Description
+12 peptides insérés
+Extra Info: Séquence peptidique	Nom de la protéine	Description de la protéine
 LDQDSTSENVK	YIL075C	RPN2 SGDID:S000001337, Chr IX from 220697-217860, reverse complement, Verified ORF, "Subunit of the 26S proteasome, substrate of the N-acetyltransferase Nat1p"
 LAQSPTVGK	YGL234W	ADE5,7 SGDID:S000003203, Chr VII from 56482-58890, Verified ORF, "Bifunctional enzyme of the 'de novo' purine nucleotide biosynthetic pathway, contains aminoimidazole ribotide synthetase and glycinamide ribotide synthetase activities"
 STASSVNATPSSAR	YEL032W	MCM3 SGDID:S000000758, Chr V from 86937-89852, Verified ORF, "Protein involved in DNA replication; component of the Mcm2-7 hexameric complex that binds chromatin as a part of the pre-replicative complex"
@@ -499,83 +499,83 @@ SSAESSNATNNNTLGTESK	YBR086C	IST2 SGDID:S000000290, Chr II from 423035-420195, re
 ASTVAAANSTATETSR	YML057W	CMP2 SGDID:S000004521, Chr XIII from 160180-161994, Verified ORF, "Calcineurin A; one isoform (the other is CNA1) of the catalytic subunit of calcineurin, a Ca++/calmodulin-regulated protein phosphatase which regulates Crz1p (a stress-response transcription factor), the other calcineurin subunit is CNB1"
 		
 
-Undo Redo : Refined targets
-Summary   : Refined targets
+Undo Redo : Cibles affinées
+Summary   : Cibles affinées
 All Info  :
-Refined targets
-Advanced refinement settings > Min transitions per precursor is "5"
-Extra Info: Min transitions per precursor = "5"
+Cibles affinées
+Paramètres d'affinage avancés > Nb min. de transitions par précurseur : "5"
+Extra Info: Nb min. de transitions par précurseur = "5"
 
-Undo Redo : Deleted target YDL245C
-Summary   : Deleted target YDL245C
+Undo Redo : Cible YDL245C supprimée
+Summary   : Cible YDL245C supprimée
 All Info  :
-Deleted target YDL245C
+Cible YDL245C supprimée
 
-Undo Redo : Added peptide group YBL087C from background proteome in the Targets window
-Summary   : Added peptide group YBL087C from background proteome in the Targets window
+Undo Redo : Groupe de peptides YBL087C ajouté depuis le protéome de fond dans la fenêtre Cibles
+Summary   : Groupe de peptides YBL087C ajouté depuis le protéome de fond dans la fenêtre Cibles
 All Info  :
-Added peptide group YBL087C from background proteome in the Targets window
-Targets : YBL087C was added
-Targets > YBL087C > Sequence is "MSGNGAQGTKFRISLGLPVGAIMNCADNSGARNLYIIAVKGSGSRLNRLPAASLGDMVMATVKKGKPELRKKVMPAIVVRQAKSWRRRDGVFLYFEDNAGVIANPKGEMKGSAITGPVGKECADLWPRVASNSGVVV"
-Targets > YBL087C > Name is "YBL087C"
-Targets > YBL087C > Description is "RPL23A SGDID:S000000183, Chr II from 60735-60694,60189-59818, reverse complement, Verified ORF, "Protein component of the large (60S) ribosomal subunit, identical to Rpl23Bp and has similarity to E. coli L14 and rat L23 ribosomal proteins""
-Targets > YBL087C : contains R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2)
-Targets > YBL087C : contains K.ECADLWPR.V [121, 128] (rank 1)
-Targets > YBL087C : contains R.VASNSGVVV.- [129, 137] (rank 3)
+Groupe de peptides YBL087C ajouté depuis le protéome de fond dans la fenêtre Cibles
+Cibles : ajout de YBL087C
+Cibles > YBL087C > Séquence : "MSGNGAQGTKFRISLGLPVGAIMNCADNSGARNLYIIAVKGSGSRLNRLPAASLGDMVMATVKKGKPELRKKVMPAIVVRQAKSWRRRDGVFLYFEDNAGVIANPKGEMKGSAITGPVGKECADLWPRVASNSGVVV"
+Cibles > YBL087C > Nom : "YBL087C"
+Cibles > YBL087C > Description : "RPL23A SGDID:S000000183, Chr II from 60735-60694,60189-59818, reverse complement, Verified ORF, "Protein component of the large (60S) ribosomal subunit, identical to Rpl23Bp and has similarity to E. coli L14 and rat L23 ribosomal proteins""
+Cibles > YBL087C : contient R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2)
+Cibles > YBL087C : contient K.ECADLWPR.V [121, 128] (rang 1)
+Cibles > YBL087C : contient R.VASNSGVVV.- [129, 137] (rang 3)
 Extra Info: YBL087C
 
-Undo Redo : Added peptide group YDR385W from background proteome in the Targets window
-Summary   : Added peptide group YDR385W from background proteome in the Targets window
+Undo Redo : Groupe de peptides YDR385W ajouté depuis le protéome de fond dans la fenêtre Cibles
+Summary   : Groupe de peptides YDR385W ajouté depuis le protéome de fond dans la fenêtre Cibles
 All Info  :
-Added peptide group YDR385W from background proteome in the Targets window
-Targets : YDR385W was added
-Targets > YDR385W > Sequence is "MVAFTVDQMRSLMDKVTNVRNMSVIAHVDHGKSTLTDSLVQRAGIISAAKAGEARFTDTRKDEQERGITIKSTAISLYSEMSDEDVKEIKQKTDGNSFLINLIDSPGHVDFSSEVTAALRVTDGALVVVDTIEGVCVQTETVLRQALGERIKPVVVINKVDRALLELQVSKEDLYQTFARTVESVNVIVSTYADEVLGDVQVYPARGTVAFGSGLHGWAFTIRQFATRYAKKFGVDKAKMMDRLWGDSFFNPKTKKWTNKDTDAEGKPLERAFNMFILDPIFRLFTAIMNFKKDEIPVLLEKLEIVLKGDEKDLEGKALLKVVMRKFLPAADALLEMIVLHLPSPVTAQAYRAEQLYEGPADDANCIAIKNCDPKADLMLYVSKMVPTSDKGRFYAFGRVFAGTVKSGQKVRIQGPNYVPGKKDDLFIKAIQRVVLMMGRFVEPIDDCPAGNIIGLVGIDQFLLKTGTLTTSETAHNMKVMKFSVSPVVQVAVEVKNANDLPKLVEGLKRLSKSDPCVLTYMSESGEHIVAGTGELHLEICLQDLEHDHAGVPLKISPPVVAYRETVESESSQTALSKSPNKHNRIYLKAEPIDEEVSLAIENGIINPRDDFKARARIMADDYGWDVTDARKIWCFGPDGNGPNLVIDQTKAVQYLHEIKDSVVAAFQWATKEGPIFGEEMRSVRVNILDVTLHADAIHRGGGQIIPTMRRATYAGFLLADPKIQEPVFLVEIQCPEQAVGGIYSVLNKKRGQVVSEEQRPGTPLFTVKAYLPVNESFGFTGELRQATGGQAFPQMVFDHWSTLGSDPLDPTSKAGEIVLAARKRHGMKEEVPGWQEYYDKL"
-Targets > YDR385W > Name is "YDR385W"
-Targets > YDR385W > Description is "EFT2 SGDID:S000002793, Chr IV from 1243220-1245748, Verified ORF, "Elongation factor 2 (EF-2), also encoded by EFT1; catalyzes ribosomal translocation during protein synthesis; contains diphthamide, the unique posttranslationally modified histidine residue specifically ADP-ribosylated by diphtheria toxin""
-Targets > YDR385W : contains K.STAISLYSEMSDEDVK.E [72, 87] (rank 2)
-Targets > YDR385W : contains R.AEQLYEGPADDANCIAIK.N [353, 370] (rank 1)
-Targets > YDR385W : contains K.AYLPVNESFGFTGELR.Q [770, 785] (rank 3)
+Groupe de peptides YDR385W ajouté depuis le protéome de fond dans la fenêtre Cibles
+Cibles : ajout de YDR385W
+Cibles > YDR385W > Séquence : "MVAFTVDQMRSLMDKVTNVRNMSVIAHVDHGKSTLTDSLVQRAGIISAAKAGEARFTDTRKDEQERGITIKSTAISLYSEMSDEDVKEIKQKTDGNSFLINLIDSPGHVDFSSEVTAALRVTDGALVVVDTIEGVCVQTETVLRQALGERIKPVVVINKVDRALLELQVSKEDLYQTFARTVESVNVIVSTYADEVLGDVQVYPARGTVAFGSGLHGWAFTIRQFATRYAKKFGVDKAKMMDRLWGDSFFNPKTKKWTNKDTDAEGKPLERAFNMFILDPIFRLFTAIMNFKKDEIPVLLEKLEIVLKGDEKDLEGKALLKVVMRKFLPAADALLEMIVLHLPSPVTAQAYRAEQLYEGPADDANCIAIKNCDPKADLMLYVSKMVPTSDKGRFYAFGRVFAGTVKSGQKVRIQGPNYVPGKKDDLFIKAIQRVVLMMGRFVEPIDDCPAGNIIGLVGIDQFLLKTGTLTTSETAHNMKVMKFSVSPVVQVAVEVKNANDLPKLVEGLKRLSKSDPCVLTYMSESGEHIVAGTGELHLEICLQDLEHDHAGVPLKISPPVVAYRETVESESSQTALSKSPNKHNRIYLKAEPIDEEVSLAIENGIINPRDDFKARARIMADDYGWDVTDARKIWCFGPDGNGPNLVIDQTKAVQYLHEIKDSVVAAFQWATKEGPIFGEEMRSVRVNILDVTLHADAIHRGGGQIIPTMRRATYAGFLLADPKIQEPVFLVEIQCPEQAVGGIYSVLNKKRGQVVSEEQRPGTPLFTVKAYLPVNESFGFTGELRQATGGQAFPQMVFDHWSTLGSDPLDPTSKAGEIVLAARKRHGMKEEVPGWQEYYDKL"
+Cibles > YDR385W > Nom : "YDR385W"
+Cibles > YDR385W > Description : "EFT2 SGDID:S000002793, Chr IV from 1243220-1245748, Verified ORF, "Elongation factor 2 (EF-2), also encoded by EFT1; catalyzes ribosomal translocation during protein synthesis; contains diphthamide, the unique posttranslationally modified histidine residue specifically ADP-ribosylated by diphtheria toxin""
+Cibles > YDR385W : contient K.STAISLYSEMSDEDVK.E [72, 87] (rang 2)
+Cibles > YDR385W : contient R.AEQLYEGPADDANCIAIK.N [353, 370] (rang 1)
+Cibles > YDR385W : contient K.AYLPVNESFGFTGELR.Q [770, 785] (rang 3)
 Extra Info: YDR385W
 
-Undo Redo : Added peptides to peptide group YDR385W from background proteome in the Targets window
-Summary   : Added peptides to peptide group YDR385W from background proteome in the Targets window
+Undo Redo : Peptides ajoutés au groupe de peptides YDR385W depuis le protéome de fond dans la fenêtre Cibles
+Summary   : Peptides ajoutés au groupe de peptides YDR385W depuis le protéome de fond dans la fenêtre Cibles
 All Info  :
-Added peptides to peptide group YDR385W from background proteome in the Targets window
-Targets > YDR385W : R.IQGPNYVPGK.K [413, 422] (rank 1) was added
+Peptides ajoutés au groupe de peptides YDR385W depuis le protéome de fond dans la fenêtre Cibles
+Cibles > YDR385W : ajout de R.IQGPNYVPGK.K [413, 422] (rang 1)
 Extra Info: IQGPNYVPGK::YDR385W
 
-Undo Redo : Picked 4 children for YBL087C
-Summary   : Picked 4 children for YBL087C
+Undo Redo : 4 éléments enfants sélectionnés pour YBL087C
+Summary   : 4 éléments enfants sélectionnés pour YBL087C
 All Info  :
-Picked 4 children for YBL087C
-Picked child R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) for YBL087C
-Picked child K.VMPAIVVR.Q [73, 80] (rank 6) for YBL087C
-Picked child K.ECADLWPR.V [121, 128] (rank 1) for YBL087C
-Picked child R.VASNSGVVV.- [129, 137] (rank 3) for YBL087C
+4 éléments enfants sélectionnés pour YBL087C
+Élément enfant R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) sélectionné pour YBL087C
+Élément enfant K.VMPAIVVR.Q [73, 80] (rang 6) sélectionné pour YBL087C
+Élément enfant K.ECADLWPR.V [121, 128] (rang 1) sélectionné pour YBL087C
+Élément enfant R.VASNSGVVV.- [129, 137] (rang 3) sélectionné pour YBL087C
 
-Undo Redo : Picked 5 children for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
-Summary   : Picked 5 children for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
+Undo Redo : 5 éléments enfants sélectionnés pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
+Summary   : 5 éléments enfants sélectionnés pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
 All Info  :
-Picked 5 children for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
-Picked child L [b5] - 484,3130+ (rank 3) for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
-Picked child A [b9] - 808,4927+ (rank 1) for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
-Picked child I [b10] - 921,5768+ (rank 2) for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
-Picked child L [b5] - 242,6601++ for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
-Picked child V [b7] - 340,7207++ for YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rank 2) > 672,6716+++
+5 éléments enfants sélectionnés pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
+Élément enfant L [b5] - 484,3130+ (rang 3) sélectionné pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
+Élément enfant A [b9] - 808,4927+ (rang 1) sélectionné pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
+Élément enfant I [b10] - 921,5768+ (rang 2) sélectionné pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
+Élément enfant L [b5] - 242,6601++ sélectionné pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
+Élément enfant V [b7] - 340,7207++ sélectionné pour YBL087C > R.ISLGLPVGAIMNCADNSGAR.N [13, 32] (rang 2) > 672,6716+++
 
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Prediction > Collision energy changed from "None" to "SCIEX"
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "2", Slope = "0,049", Intercept = "-1" }
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "3", Slope = "0,048", Intercept = "-2" }
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "4", Slope = "0,05", Intercept = "-2" }
-Settings > Transition Settings -- Prediction > Collision energy > Step size is "3"
-Settings > Transition Settings -- Prediction > Collision energy > Step count is "3"
-Settings > Transition Settings -- Prediction > Declustering potential changed from "None" to "SCIEX"
-Settings > Transition Settings -- Prediction > Declustering potential > Intercept is "80"
-Settings > Transition Settings -- Prediction > Declustering potential > Step size is "10"
-Settings > Transition Settings -- Prediction > Declustering potential > Step count is "3"
-Settings > Transition Settings -- Instrument > Max m/z changed from "1500" to "1800"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision : valeur changée de "Aucun" à "SCIEX"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "2", Pente = "0,049", Ordonnée à l'origine = "-1" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "3", Pente = "0,048", Ordonnée à l'origine = "-2" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "4", Pente = "0,05", Ordonnée à l'origine = "-2" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Taille du pas : "3"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Nombre de pas : "3"
+Paramètres > Paramètres des transitions -- Prédiction > Potentiel de déclusterisation : valeur changée de "Aucun" à "SCIEX"
+Paramètres > Paramètres des transitions -- Prédiction > Potentiel de déclusterisation > Ordonnée à l'origine : "80"
+Paramètres > Paramètres des transitions -- Prédiction > Potentiel de déclusterisation > Taille du pas : "10"
+Paramètres > Paramètres des transitions -- Prédiction > Potentiel de déclusterisation > Nombre de pas : "3"
+Paramètres > Paramètres des transitions -- Instrument > m/z max. : valeur changée de "1500" à "1800"
 

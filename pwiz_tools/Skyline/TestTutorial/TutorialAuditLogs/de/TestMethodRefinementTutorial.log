@@ -1,0 +1,407 @@
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Alle Replikate entfernt
+
+Undo Redo : Ergebnisse aus 15 Dateien importiert
+Summary   : Ergebnisse aus 15 Dateien importiert
+All Info  :
+Ergebnisse aus 15 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0001.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0002.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0003.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0004.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0005.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0006.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0007.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0008.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0009.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0010.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0011.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0012.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0013.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0014.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0015.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "Unrefined"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "worm_0001.mzML",
+    "worm_0002.mzML",
+    "worm_0003.mzML",
+    "worm_0004.mzML",
+    "worm_0005.mzML",
+    "worm_0006.mzML",
+    "worm_0007.mzML",
+    "worm_0008.mzML",
+    "worm_0009.mzML",
+    "worm_0010.mzML",
+    "worm_0011.mzML",
+    "worm_0012.mzML",
+    "worm_0013.mzML",
+    "worm_0014.mzML",
+    "worm_0015.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "Unrefined",
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Ergebnisse aus 24 Dateien importiert
+Summary   : Ergebnisse aus 24 Dateien importiert
+All Info  :
+Ergebnisse aus 24 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0016.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0017.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0018.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0019.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0020.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0021.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0022.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0023.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0024.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0025.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0026.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0027.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0028.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0029.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0030.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0031.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0032.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0033.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0034.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0035.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0036.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0037.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0038.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "worm_0039.mzML"
+Einstellungen für den Ergebnisimport > Replikatname ist "Unrefined"
+Einstellungen für den Ergebnisimport > Dateien zu einem vorhandenen Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "worm_0016.mzML",
+    "worm_0017.mzML",
+    "worm_0018.mzML",
+    "worm_0019.mzML",
+    "worm_0020.mzML",
+    "worm_0021.mzML",
+    "worm_0022.mzML",
+    "worm_0023.mzML",
+    "worm_0024.mzML",
+    "worm_0025.mzML",
+    "worm_0026.mzML",
+    "worm_0027.mzML",
+    "worm_0028.mzML",
+    "worm_0029.mzML",
+    "worm_0030.mzML",
+    "worm_0031.mzML",
+    "worm_0032.mzML",
+    "worm_0033.mzML",
+    "worm_0034.mzML",
+    "worm_0035.mzML",
+    "worm_0036.mzML",
+    "worm_0037.mzML",
+    "worm_0038.mzML",
+    "worm_0039.mzML"
+],
+Replikatname = "Unrefined",
+Dateien zu einem vorhandenen Replikat hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Target peptides1 > YLGAYLLATLGGNASPSAQDVLK gelöscht
+Summary   : Target peptides1 > YLGAYLLATLGGNASPSAQDVLK gelöscht
+All Info  :
+Target peptides1 > YLGAYLLATLGGNASPSAQDVLK gelöscht
+
+Undo Redo : Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "WormUnrefined"
+Summary   : Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "WormUnrefined"
+All Info  :
+Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "WormUnrefined"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor geändert von "None" in "WormUnrefined"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Rechner ist "SSRCalc 3.0 (300A)"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Zeitfenster ist "15,7657"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression > Steigung ist "1,5287454814455765"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression > Achsenabschnitt ist "2,4923343987967783"
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Regression automatisch berechnen ist False
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VLEAGGLDC[+57.021464]DMENANSVVDALK", Retentionszeit = "63,782966613769531" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "WNTENQLGTVIEVNEQFGR", Retentionszeit = "66,264732360839844" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VTLDSLYAPHAGK", Retentionszeit = "36,489315032958984" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LDWALPTAR", Retentionszeit = "50,241500854492188" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VTADVGVTSAPVINAAGVFSR", Retentionszeit = "58,491748809814453" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "DGWLIGAAATFDSSSNK", Retentionszeit = "60,198017120361328" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VASNVEVGTQLGWK", Retentionszeit = "44,1672019958496" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VGGNGADYALATK", Retentionszeit = "26,685182571411133" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VNSSSQVAVAATHSLSPALK", Retentionszeit = "39,6108169555664" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GYSFTTTAER", Retentionszeit = "29,353799819946289" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SYELPDGQVITVGNER", Retentionszeit = "52,3012351989746" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "EITALAPSTMK", Retentionszeit = "35,898166656494141" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LC[+57.021464]YVALDFEQEMATAASSSSLEK", Retentionszeit = "72,4520034790039" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AGFAGDDAPR", Retentionszeit = "20,364599227905273" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AVFPSIVGRPR", Retentionszeit = "37,576416015625" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "MTLLEEELER", Retentionszeit = "54,367717742919922" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LAMVEADLER", Retentionszeit = "41,9283332824707" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "IVELEEELR", Retentionszeit = "44,5607681274414" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "HITIFSPEGR", Retentionszeit = "33,8763313293457" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ELYDEVAEALR", Retentionszeit = "59,773632049560547" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NFDLSPGVLR", Retentionszeit = "40,067832946777344" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "QLPQSGLLLVTGPHK", Retentionszeit = "47,2397346496582" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "IGQAFVIATSLK", Retentionszeit = "53,0170669555664" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FLFGYLGTR", Retentionszeit = "61,822517395019531" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NDYVC[+57.021464]DGEPDC[+57.021464]R", Retentionszeit = "24,5976676940918" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FSGNGNSDQSADVILR", Retentionszeit = "37,602798461914062" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VVSQGDNIVLK", Retentionszeit = "31,0259838104248" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VTGDPSAVISWTK", Retentionszeit = "47,923381805419922" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NGLVSEIQFSSEDAEWSK", Retentionszeit = "59,6649513244629" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VQQTDSQNAHAVFYLR", Retentionszeit = "37,5485496520996" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ALFFYEAER", Retentionszeit = "53,432449340820312" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LNQVNVVSEYK", Retentionszeit = "34,568531036376953" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "TMEGDC[+57.021464]EVAYTIVQEGEK", Retentionszeit = "53,366767883300781" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "KESYSVYIYR", Retentionszeit = "33,905433654785156" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AMSIMNSFVNDVFER", Retentionszeit = "62,034782409667969" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LEAYENNYIC[+57.021464]R", Retentionszeit = "36,3798828125" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VNNDVWDALGNQDFVR", Retentionszeit = "62,887016296386719" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "EIWSFGSGYGGNSLLGK", Retentionszeit = "64,136871337890625" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LYAINPEAGFFGVAPGTSNK", Retentionszeit = "63,862983703613281" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SEATAAAEFTGK", Retentionszeit = "28,865867614746094" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LDGEQEIGVETPIGTVPAK", Retentionszeit = "49,653518676757812" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FLDEQVGEDLPEPVR", Retentionszeit = "53,042366027832031" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ISGQVSPAFYGVVQAVK", Retentionszeit = "56,1754150390625" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "IIGEYC[+57.021464]GLC[+57.021464]K", Retentionszeit = "35,470432281494141" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AILTDYFASK", Retentionszeit = "51,8763656616211" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LIVTVGEPLQVK", Retentionszeit = "50,6995849609375" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NIYIEVVEPSR", Retentionszeit = "47,249683380126953" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "EDQIDFLEER", Retentionszeit = "49,650917053222656" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NPDDISNEEYAEFYK", Retentionszeit = "47,585700988769531" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "DVVAASAFVER", Retentionszeit = "42,6260986328125" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "IVLNSFSNGEWGK", Retentionszeit = "50,987518310546875" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NGDISFHFNPR", Retentionszeit = "38,36090087890625" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NSLAANEWGNEER", Retentionszeit = "32,7248306274414" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VHMVAIDIFTSK", Retentionszeit = "57,859916687011719" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LPDTELGQQIR", Retentionszeit = "38,122867584228516" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SPGSDTYIIFGEAK", Retentionszeit = "51,3842658996582" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AFASAGDGLVELR", Retentionszeit = "49,168384552001953" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GVTIVDKDEEFTK", Retentionszeit = "32,464324951171875" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "TLNPTC[+57.021464]TGTSVIALQYK", Retentionszeit = "49,3599853515625" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ALHGYLTSLLYAK", Retentionszeit = "55,124099731445312" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VDATEGVVLGK", Retentionszeit = "32,391883850097656" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NVESFYPYVEVVFNIR", Retentionszeit = "67,46197509765625" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GLSATDLGVVASQAALK", Retentionszeit = "55,766807556152344" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SGLQIAVNGLVK", Retentionszeit = "51,1222152709961" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LPFESIQAINLEGK", Retentionszeit = "59,994834899902344" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FQVLHQYTGNALEASK", Retentionszeit = "40,211849212646484" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "YAVSSAIAASGIPALLQAR", Retentionszeit = "68,8909683227539" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GHVIDQVAEVPLVVSDKVESFR", Retentionszeit = "61,1251335144043" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LGPVVIYGQDAEC[+57.021464]AR", Retentionszeit = "44,2327003479004" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "QIVSSTGALSLGQVPK", Retentionszeit = "47,347282409667969" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GVQIHLPVDFVIADK", Retentionszeit = "61,619968414306641" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "IFAAAIQR", Retentionszeit = "32,153816223144531" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LPTVAAIIYR", Retentionszeit = "55,574798583984375" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ALGC[+57.021464]LSQLIWAR", Retentionszeit = "66,392448425292969" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ALVFDTWNGPLEVR", Retentionszeit = "66,75579833984375" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FWEVISDEHGIQPDGTFK", Retentionszeit = "56,774185180664062" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GHYTEGAELVDNVLDVIR", Retentionszeit = "70,022468566894531" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LHFFMPGFAPLSAK", Retentionszeit = "63,638832092285156" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "NSSYFVEWIPNNVK", Retentionszeit = "61,684150695800781" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "MAATFVGNSTAIQELFK", Retentionszeit = "63,565265655517578" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "TSGTVSGFDYSAANK", Retentionszeit = "31,999799728393555" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LALDVEIATYR", Retentionszeit = "57,557533264160156" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GSFANFGAVELGTVAAK", Retentionszeit = "58,548782348632812" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GGAVAIGHPLGMSGLR", Retentionszeit = "42,5939826965332" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "YLIQETLVDIEK", Retentionszeit = "61,5980339050293" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "QAGGFVDDVSALVAK", Retentionszeit = "50,928184509277344" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LQIITVIEDLK", Retentionszeit = "72,476303100585938" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SEDDFLNALK", Retentionszeit = "54,328681945800781" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "DSIAKEFPILTGFFKNEK", Retentionszeit = "72,1143035888672" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VASQPHLITSLVSR", Retentionszeit = "42,579265594482422" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AVINMLQVNILK", Retentionszeit = "64,8378219604492" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SDNQEPTFSFTNVER", Retentionszeit = "48,892917633056641" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "EQDDEPTEQVAIVER", Retentionszeit = "36,651016235351562" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VLIADDIEQEC[+57.021464]VDILK", Retentionszeit = "65,854751586914062" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GMLLGQLPC[+57.021464]LK", Retentionszeit = "59,7459487915039" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ISQWTNAIADAQSEVEMLR", Retentionszeit = "66,4744186401367" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VGLTQMVEQAVK", Retentionszeit = "43,918632507324219" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FLLTPVAIAAGR", Retentionszeit = "59,535465240478516" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "IGSIANVFNDLLSGGR", Retentionszeit = "72,443984985351562" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "TGFDFVNNLIDAMVQR", Retentionszeit = "72,349868774414062" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ALQLEYFFTSGEDEVK", Retentionszeit = "68,1234130859375" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FDVDLDQC[+57.021464]GTMILDALIK", Retentionszeit = "71,8396530151367" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SPYLYPLYGLGELPQGFAR", Retentionszeit = "72,8489990234375" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LIESNDTVVFPEGVTFTVK", Retentionszeit = "63,962966918945312" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SVYAHFPINVTLQDGNR", Retentionszeit = "50,886283874511719" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FSIQYGSGSC[+57.021464]NGYLGK", Retentionszeit = "45,931941986083984" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VTVVDDQSVILK", Retentionszeit = "42,388984680175781" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ARPEYMLPVNFYGK", Retentionszeit = "51,653068542480469" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SQVTIEYESR", Retentionszeit = "27,600749969482422" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VSIWEKPWENFK", Retentionszeit = "54,9279670715332" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VGLTNYAAAYATGLLLAR", Retentionszeit = "72,431266784667969" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FLAAGLNADNLVATYQK", Retentionszeit = "57,222251892089844" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "QFNFTAITAGSSAFGR", Retentionszeit = "47,177284240722656" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "THPNIEGVSNLEVIK", Retentionszeit = "42,944950103759766" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "TFEIGVLNLETIFPK", Retentionszeit = "72,848030090332031" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "SIFEITSFTDELC[+57.021464]NLR", Retentionszeit = "61,016216278076172" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VVGLYFSASWC[+57.021464]PPC[+57.021464]R", Retentionszeit = "56,8641014099121" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LALVSEFTQETASVIFGGEIK", Retentionszeit = "72,543563842773438" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "DQTAVFVQAGAQDVEK", Retentionszeit = "43,735500335693359" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LAQIPAGFANFPAGVR", Retentionszeit = "59,3487319946289" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VPITDNTIVEQSLGK", Retentionszeit = "48,7998161315918" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LGANSLLDLVIFGR", Retentionszeit = "71,9197006225586" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "YNVLFITDEVQSGLGR", Retentionszeit = "68,033432006835938" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ILAAGGEIITLDQLALK", Retentionszeit = "69,4173049926758" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GILLFGPPGTGK", Retentionszeit = "56,369499206542969" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VSDQYAEFITPAAADEFR", Retentionszeit = "59,920166015625" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GFITVNEPITDEDSLELALNVEK", Retentionszeit = "71,8601837158203" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "EETYEYLFDKEFLLVR", Retentionszeit = "72,929946899414062" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FLIDLASGGTAAAVSK", Retentionszeit = "46,594600677490234" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AVLVDLEPGTMDSVR", Retentionszeit = "54,2030029296875" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "YDANNIYLAANYGETR", Retentionszeit = "47,722759246826172" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VAADWADFQK", Retentionszeit = "42,564056396484375" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "VNQIGSVTESIEAAK", Retentionszeit = "44,468299865722656" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "DIDDFMMALDGSENK", Retentionszeit = "49,224151611328125" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "TISEVIAQGK", Retentionszeit = "29,824501037597656" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LSAGGSTTAFEEAIGK", Retentionszeit = "47,6387825012207" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "ILAAELR", Retentionszeit = "30,542366027832031" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "FPQFSEIVK", Retentionszeit = "52,675716400146484" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LSADEADELLK", Retentionszeit = "46,2990493774414" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "LVQAFQFVEK", Retentionszeit = "50,508518218994141" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "QITINDLPVGR", Retentionszeit = "47,40118408203125" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GLFIIDPSQNLR", Retentionszeit = "61,262233734130859" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "EQGTYADFYEGLK", Retentionszeit = "50,425285339355469" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "AVVQVFEGTSGIDAK", Retentionszeit = "46,594600677490234" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "EIFNLYDEELDGK", Retentionszeit = "58,3353500366211" }
+Einstellungen > Peptideinstellungen -- Vorhersage > Retentionszeit-Prädiktor > Gemessene Peptide : enthält { Modifizierte Sequenz = "GPPVLAEDFLDINGQPINPWSR", Retentionszeit = "72,799964904785156" }
+
+Undo Redo : Target peptides1 > VLEAGGLDCDMENANSVVDALK gelöscht
+Summary   : Target peptides1 > VLEAGGLDCDMENANSVVDALK gelöscht
+All Info  :
+Target peptides1 > VLEAGGLDCDMENANSVVDALK gelöscht
+
+Undo Redo : Target peptides1 > WNTENQLGTVIEVNEQFGR gelöscht
+Summary   : Target peptides1 > WNTENQLGTVIEVNEQFGR gelöscht
+All Info  :
+Target peptides1 > WNTENQLGTVIEVNEQFGR gelöscht
+
+Undo Redo : 18 Targets gelöscht
+Summary   : 18 Targets gelöscht
+All Info  :
+18 Targets gelöscht
+Targets > peptides1 > VTLDSLYAPHAGK > 686,3670++ : L [y11] - 1171,6106+ (Rang 7) wurde entfernt
+Targets > peptides1 > VTLDSLYAPHAGK > 686,3670++ : D [y10] - 1058,5265+ (Rang 5) wurde entfernt
+Targets > peptides1 > VTLDSLYAPHAGK > 686,3670++ : S [y9] - 943,4996+ (Rang 4) wurde entfernt
+Targets > peptides1 > VTLDSLYAPHAGK > 686,3670++ : L [y8] - 856,4676+ (Rang 6) wurde entfernt
+Targets > peptides1 > VTLDSLYAPHAGK > 686,3670++ : H [y4] - 412,2303+ (Rang 8) wurde entfernt
+Targets > peptides1 > VTLDSLYAPHAGK > 686,3670++ : A [y3] - 275,1714+ (Rang 9) wurde entfernt
+Targets > peptides1 > LDWALPTAR > 521,7876++ : W [y7] - 814,4570+ (Rang 3) wurde entfernt
+Targets > peptides1 > LDWALPTAR > 521,7876++ : T [y3] - 347,2037+ (Rang 5) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : V [y15] - 1488,8169+ (Rang 11) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : A [y12] - 1201,6688+ (Rang 3) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : V [y10] - 1033,5789+ wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : I [y9] - 934,5105+ (Rang 8) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : N [y8] - 821,4264+ (Rang 5) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : A [y7] - 707,3835+ (Rang 9) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : A [y6] - 636,3464+ (Rang 10) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : G [y5] - 565,3093+ (Rang 7) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : V [y4] - 508,2878+ (Rang 12) wurde entfernt
+Targets > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : F [y3] - 409,2194+ (Rang 6) wurde entfernt
+
+Undo Redo : Targets verfeinert
+Summary   : Targets verfeinert
+All Info  :
+Targets verfeinert
+Erweiterte Verfeinerungseinstellungen > Max. Peakrang des Übergangs ist "3"
+Erweiterte Verfeinerungseinstellungen > Größere Fragmentionen bevorzugen ist True
+Erweiterte Verfeinerungseinstellungen > Knoten ohne Ergebnisse entfernen ist True
+Erweiterte Verfeinerungseinstellungen > Ziel-r-Wert für die lineare Regression ist "0,95"
+Erweiterte Verfeinerungseinstellungen > Min. dotp ist "0,8"
+Extra Info: Max. Peakrang des Übergangs = "3",
+Größere Fragmentionen bevorzugen = True,
+Knoten ohne Ergebnisse entfernen = True,
+Ziel-r-Wert für die lineare Regression = "0,95",
+Min. dotp = "0,8"
+
+Undo Redo : Targets verfeinert
+Summary   : Targets verfeinert
+All Info  :
+Targets verfeinert
+Erweiterte Verfeinerungseinstellungen > Max. Peakrang des Übergangs ist "6"
+Erweiterte Verfeinerungseinstellungen > Knoten ohne Ergebnisse entfernen ist True
+Erweiterte Verfeinerungseinstellungen > Ziel-r-Wert für die lineare Regression ist "0,9"
+Erweiterte Verfeinerungseinstellungen > Min. dotp ist "0,712"
+Extra Info: Max. Peakrang des Übergangs = "6",
+Knoten ohne Ergebnisse entfernen = True,
+Ziel-r-Wert für die lineare Regression = "0,9",
+Min. dotp = "0,712"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Alle Replikate entfernt
+
+Undo Redo : Ergebnisse aus 4 Dateien importiert
+Summary   : Ergebnisse aus 4 Dateien importiert
+All Info  :
+Ergebnisse aus 4 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Unscheduled_REP01_0001.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Unscheduled_REP01_0002.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Unscheduled_REP02_0001.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Unscheduled_REP02_0002.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit mehreren Injektionen aus Verzeichnissen hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "Unscheduled_REP01_0001.mzML",
+    "Unscheduled_REP01_0002.mzML",
+    "Unscheduled_REP02_0001.mzML",
+    "Unscheduled_REP02_0002.mzML"
+],
+Replikate mit mehreren Injektionen aus Verzeichnissen hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Fehlende Ergebnisse entfernt
+Summary   : Fehlende Ergebnisse entfernt
+All Info  :
+Fehlende Ergebnisse entfernt
+
+Undo Redo : Peptideinstellungen -- Vorhersage > Zeitfenster geändert in "4"
+Summary   : Einstellungen > Peptideinstellungen -- Vorhersage > Zeitfenster geändert in "4"
+All Info  :
+Peptideinstellungen -- Vorhersage > Zeitfenster geändert in "4"
+Einstellungen > Peptideinstellungen -- Vorhersage > Zeitfenster geändert von "2" in "4"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Alle Replikate entfernt
+
+Undo Redo : Ergebnisse aus 5 Dateien importiert
+Summary   : Ergebnisse aus 5 Dateien importiert
+All Info  :
+Ergebnisse aus 5 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Scheduled_REP01.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Scheduled_REP02.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Scheduled_REP03.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Scheduled_REP04.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Scheduled_REP05.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Einstellungen für den Ergebnisimport > Entferntes Präfix ist "Scheduled_REP0"
+Extra Info: Dateinamen = 
+[
+    "Scheduled_REP01.mzML",
+    "Scheduled_REP02.mzML",
+    "Scheduled_REP03.mzML",
+    "Scheduled_REP04.mzML",
+    "Scheduled_REP05.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele",
+Entferntes Präfix = "Scheduled_REP0"
+
+Undo Redo : Fehlende Ergebnisse entfernt
+Summary   : Fehlende Ergebnisse entfernt
+All Info  :
+Fehlende Ergebnisse entfernt
+

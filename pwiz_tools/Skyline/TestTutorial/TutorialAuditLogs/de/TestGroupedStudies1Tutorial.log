@@ -1,0 +1,629 @@
+Undo Redo : Ergebnisse aus 24 Dateien importiert
+Summary   : Ergebnisse aus 24 Dateien importiert
+All Info  :
+Ergebnisse aus 24 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_103_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_103_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_103_REP3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_108_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_108_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_108_REP3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_138_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_138_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_138_REP3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_196_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_196_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "D_196_REP3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_146_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_146_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_146_REP3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_148_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_148_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_148_REP3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_159_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_159_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_159_REP3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_162_REP1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_162_REP2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "H_162_REP3.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "D_103_REP1.mzML",
+    "D_103_REP2.mzML",
+    "D_103_REP3.mzML",
+    "D_108_REP1.mzML",
+    "D_108_REP2.mzML",
+    "D_108_REP3.mzML",
+    "D_138_REP1.mzML",
+    "D_138_REP2.mzML",
+    "D_138_REP3.mzML",
+    "D_196_REP1.mzML",
+    "D_196_REP2.mzML",
+    "D_196_REP3.mzML",
+    "H_146_REP1.mzML",
+    "H_146_REP2.mzML",
+    "H_146_REP3.mzML",
+    "H_148_REP1.mzML",
+    "H_148_REP2.mzML",
+    "H_148_REP3.mzML",
+    "H_159_REP1.mzML",
+    "H_159_REP2.mzML",
+    "H_159_REP3.mzML",
+    "H_162_REP1.mzML",
+    "H_162_REP2.mzML",
+    "H_162_REP3.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Peak NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ auf alle angewendet
+Summary   : Peak NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ auf alle angewendet
+All Info  :
+Peak NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ auf alle angewendet
+
+Undo Redo : Peak NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ auf alle angewendet
+Summary   : Peak NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ auf alle angewendet
+All Info  :
+Peak NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ auf alle angewendet
+
+Undo Redo : Peak NP_036620 > DLTGFPQGADQR > 652,8151++ auf nachfolgende angewendet
+Summary   : Peak NP_036620 > DLTGFPQGADQR > 652,8151++ auf nachfolgende angewendet
+All Info  :
+Peak NP_036620 > DLTGFPQGADQR > 652,8151++ auf nachfolgende angewendet
+
+Undo Redo : Peak NP_445770 > GATYAFSGSHYWR > 751,8442++ auf nachfolgende angewendet
+Summary   : Peak NP_445770 > GATYAFSGSHYWR > 751,8442++ auf nachfolgende angewendet
+All Info  :
+Peak NP_445770 > GATYAFSGSHYWR > 751,8442++ auf nachfolgende angewendet
+
+Undo Redo : Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+Summary   : Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+All Info  :
+Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+
+Undo Redo : Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+Summary   : Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+All Info  :
+Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+
+Undo Redo : Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+Summary   : Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+All Info  :
+Peak NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ auf alle angewendet
+
+Undo Redo : Target NP_036629 > K.GILAADESVGSMAK.R [29, 42] gelöscht
+Summary   : Target NP_036629 > K.GILAADESVGSMAK.R [29, 42] gelöscht
+All Info  :
+Target NP_036629 > K.GILAADESVGSMAK.R [29, 42] gelöscht
+
+Undo Redo : Peakgrenzen von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ geändert
+Summary   : Peakgrenzen von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ geändert
+All Info  :
+Peakgrenzen von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ geändert
+Startzeit aller Peaks von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ in "D_103_REP3" von 30,50 in 30,11 geändert
+Endzeit aller Peaks von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ in "D_103_REP3" von 31,10 in 30,43 geändert
+
+Undo Redo : Peakgrenzen von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ geändert
+Summary   : Peakgrenzen von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ geändert
+All Info  :
+Peakgrenzen von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ geändert
+Startzeit aller Peaks von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ in "D_108_REP2" von 33,47 in 30,11 geändert
+Endzeit aller Peaks von NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ in "D_108_REP2" von 33,87 in 30,50 geändert
+
+Undo Redo : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "D_103_REP3" entfernt
+Summary   : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "D_103_REP3" entfernt
+All Info  :
+Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "D_103_REP3" entfernt
+
+Undo Redo : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "D_108_REP2" entfernt
+Summary   : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "D_108_REP2" entfernt
+All Info  :
+Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "D_108_REP2" entfernt
+
+Undo Redo : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "H_159_REP2" entfernt
+Summary   : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "H_159_REP2" entfernt
+All Info  :
+Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "H_159_REP2" entfernt
+
+Undo Redo : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "H_162_REP3" entfernt
+Summary   : Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "H_162_REP3" entfernt
+All Info  :
+Alle Peaks aus NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in Replikat "H_162_REP3" entfernt
+
+Undo Redo : Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+Summary   : Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+All Info  :
+Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+Startzeit aller Peaks von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in "H_148_REP2" von 33,48 in 31,93 geändert
+Endzeit aller Peaks von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in "H_148_REP2" von 34,29 in 32,20 geändert
+
+Undo Redo : Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+Summary   : Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+All Info  :
+Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+Startzeit aller Peaks von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in "H_159_REP3" von 33,63 in 31,93 geändert
+Endzeit aller Peaks von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in "H_159_REP3" von 34,59 in 32,21 geändert
+
+Undo Redo : Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+Summary   : Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+All Info  :
+Peakgrenzen von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ geändert
+Startzeit aller Peaks von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in "H_162_REP2" von 33,72 in 31,90 geändert
+Endzeit aller Peaks von NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ in "H_162_REP2" von 34,79 in 32,21 geändert
+
+Undo Redo : Target NP_001012027 > R.DIPVNPMCIYR.S [47, 57] gelöscht
+Summary   : Target NP_001012027 > R.DIPVNPMCIYR.S [47, 57] gelöscht
+All Info  :
+Target NP_001012027 > R.DIPVNPMCIYR.S [47, 57] gelöscht
+
+Undo Redo : Peakgrenzen von NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ geändert
+Summary   : Peakgrenzen von NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ geändert
+All Info  :
+Peakgrenzen von NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ geändert
+Startzeit aller Peaks von NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ in "D_108_REP2" von 27,79 in 26,86 geändert
+Endzeit aller Peaks von NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ in "D_108_REP2" von 28,72 in 27,40 geändert
+
+Undo Redo : Target NP_036870 > K.FGLYSDQMR.E [182, 190] gelöscht
+Summary   : Target NP_036870 > K.FGLYSDQMR.E [182, 190] gelöscht
+All Info  :
+Target NP_036870 > K.FGLYSDQMR.E [182, 190] gelöscht
+
+Undo Redo : Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Summary   : Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+All Info  :
+Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+
+Undo Redo : Target NP_001033064 > GMYESLPVVAVK gelöscht
+Summary   : Target NP_001033064 > GMYESLPVVAVK gelöscht
+All Info  :
+Target NP_001033064 > GMYESLPVVAVK gelöscht
+
+Undo Redo : Annotation : "SubjectId" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen : "SubjectId" wurde hinzugefügt
+All Info  :
+Annotation : "SubjectId" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen : "SubjectId" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "SubjectId" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "SubjectId" > Typ ist "Text"
+
+Undo Redo : Annotationen geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen geändert
+All Info  :
+Annotationen geändert
+Einstellungen > Dokumenteinstellungen -- Annotationen : "BioReplicate" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "BioReplicate" > Typ ist "Text"
+Einstellungen > Dokumenteinstellungen -- Annotationen : "Condition" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Typ ist "Werteliste"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "Healthy"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Condition" > Werte : enthält "Diseased"
+
+Undo Redo : 72 Werte in die Dokumenttabelle eingefügt
+Summary   : 72 Werte in die Dokumenttabelle eingefügt
+All Info  :
+72 Werte in die Dokumenttabelle eingefügt
+Dokumenttabelle > Berichtsname ist "Replikate"
+SubjectId von D_103_REP1 auf "D102" gesetzt
+BioReplicate von D_103_REP1 auf "102" gesetzt
+Condition von D_103_REP1 auf "Diseased" gesetzt
+SubjectId von D_103_REP2 auf "D102" gesetzt
+BioReplicate von D_103_REP2 auf "102" gesetzt
+Condition von D_103_REP2 auf "Diseased" gesetzt
+SubjectId von D_103_REP3 auf "D102" gesetzt
+BioReplicate von D_103_REP3 auf "102" gesetzt
+Condition von D_103_REP3 auf "Diseased" gesetzt
+SubjectId von D_108_REP1 auf "D103" gesetzt
+BioReplicate von D_108_REP1 auf "103" gesetzt
+Condition von D_108_REP1 auf "Diseased" gesetzt
+SubjectId von D_108_REP2 auf "D103" gesetzt
+BioReplicate von D_108_REP2 auf "103" gesetzt
+Condition von D_108_REP2 auf "Diseased" gesetzt
+SubjectId von D_108_REP3 auf "D103" gesetzt
+BioReplicate von D_108_REP3 auf "103" gesetzt
+Condition von D_108_REP3 auf "Diseased" gesetzt
+SubjectId von D_138_REP1 auf "D108" gesetzt
+BioReplicate von D_138_REP1 auf "108" gesetzt
+Condition von D_138_REP1 auf "Diseased" gesetzt
+SubjectId von D_138_REP2 auf "D108" gesetzt
+BioReplicate von D_138_REP2 auf "108" gesetzt
+Condition von D_138_REP2 auf "Diseased" gesetzt
+SubjectId von D_138_REP3 auf "D108" gesetzt
+BioReplicate von D_138_REP3 auf "108" gesetzt
+Condition von D_138_REP3 auf "Diseased" gesetzt
+SubjectId von D_196_REP1 auf "D138" gesetzt
+BioReplicate von D_196_REP1 auf "138" gesetzt
+Condition von D_196_REP1 auf "Diseased" gesetzt
+SubjectId von D_196_REP2 auf "D138" gesetzt
+BioReplicate von D_196_REP2 auf "138" gesetzt
+Condition von D_196_REP2 auf "Diseased" gesetzt
+SubjectId von D_196_REP3 auf "D138" gesetzt
+BioReplicate von D_196_REP3 auf "138" gesetzt
+Condition von D_196_REP3 auf "Diseased" gesetzt
+SubjectId von H_146_REP1 auf "D154" gesetzt
+BioReplicate von H_146_REP1 auf "154" gesetzt
+Condition von H_146_REP1 auf "Diseased" gesetzt
+SubjectId von H_146_REP2 auf "D154" gesetzt
+BioReplicate von H_146_REP2 auf "154" gesetzt
+Condition von H_146_REP2 auf "Diseased" gesetzt
+SubjectId von H_146_REP3 auf "D154" gesetzt
+BioReplicate von H_146_REP3 auf "154" gesetzt
+Condition von H_146_REP3 auf "Diseased" gesetzt
+SubjectId von H_148_REP1 auf "D172" gesetzt
+BioReplicate von H_148_REP1 auf "172" gesetzt
+Condition von H_148_REP1 auf "Diseased" gesetzt
+SubjectId von H_148_REP2 auf "D172" gesetzt
+BioReplicate von H_148_REP2 auf "172" gesetzt
+Condition von H_148_REP2 auf "Diseased" gesetzt
+SubjectId von H_148_REP3 auf "D172" gesetzt
+BioReplicate von H_148_REP3 auf "172" gesetzt
+Condition von H_148_REP3 auf "Diseased" gesetzt
+SubjectId von H_159_REP1 auf "D196" gesetzt
+BioReplicate von H_159_REP1 auf "196" gesetzt
+Condition von H_159_REP1 auf "Diseased" gesetzt
+SubjectId von H_159_REP2 auf "D196" gesetzt
+BioReplicate von H_159_REP2 auf "196" gesetzt
+Condition von H_159_REP2 auf "Diseased" gesetzt
+SubjectId von H_159_REP3 auf "D196" gesetzt
+BioReplicate von H_159_REP3 auf "196" gesetzt
+Condition von H_159_REP3 auf "Diseased" gesetzt
+SubjectId von H_162_REP1 auf "H146" gesetzt
+BioReplicate von H_162_REP1 auf "146" gesetzt
+Condition von H_162_REP1 auf "Healthy" gesetzt
+SubjectId von H_162_REP2 auf "H146" gesetzt
+BioReplicate von H_162_REP2 auf "146" gesetzt
+Condition von H_162_REP2 auf "Healthy" gesetzt
+SubjectId von H_162_REP3 auf "H146" gesetzt
+BioReplicate von H_162_REP3 auf "146" gesetzt
+Condition von H_162_REP3 auf "Healthy" gesetzt
+Extra Info: D102	102	Diseased
+D102	102	Diseased
+D102	102	Diseased
+D103	103	Diseased
+D103	103	Diseased
+D103	103	Diseased
+D108	108	Diseased
+D108	108	Diseased
+D108	108	Diseased
+D138	138	Diseased
+D138	138	Diseased
+D138	138	Diseased
+D154	154	Diseased
+D154	154	Diseased
+D154	154	Diseased
+D172	172	Diseased
+D172	172	Diseased
+D172	172	Diseased
+D196	196	Diseased
+D196	196	Diseased
+D196	196	Diseased
+H146	146	Healthy
+H146	146	Healthy
+H146	146	Healthy
+
+Berichtsname = "Replikate"
+
+Undo Redo : Annotation : "MissingData" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen : "MissingData" wurde hinzugefügt
+All Info  :
+Annotation : "MissingData" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen : "MissingData" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "MissingData" > Gilt für ist "peptide"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "MissingData" > Typ ist "True/False"
+
+Undo Redo : MissingData von DFATVYVDAVK auf True gesetzt
+Summary   : MissingData von DFATVYVDAVK auf True gesetzt
+All Info  :
+MissingData von DFATVYVDAVK auf True gesetzt
+
+Undo Redo : 89 Werte in die Dokumenttabelle eingefügt
+Summary   : 89 Werte in die Dokumenttabelle eingefügt
+All Info  :
+89 Werte in die Dokumenttabelle eingefügt
+Dokumenttabelle > Berichtsname ist "Truncated Precursors"
+Dokumenttabelle > Spalteneinstellungen > Spaltensortierungen : enthält { Spalte = "Anzahl abgeschnitten", Richtung = "Absteigend" }
+MissingData von DFATVYVDAVK auf True gesetzt
+MissingData von DFATVYVDAVK auf True gesetzt
+MissingData von DFATVYVDAVK auf True gesetzt
+MissingData von DFATVYVDAVK auf True gesetzt
+MissingData von DFATVYVDAVK auf True gesetzt
+MissingData von DYVSQFESSTLGK auf True gesetzt
+MissingData von DYVSQFESSTLGK auf True gesetzt
+MissingData von DYVSQFESSTLGK auf True gesetzt
+MissingData von C[+57.021464]SLPRPWALTFSYGR auf True gesetzt
+MissingData von C[+57.021464]SLPRPWALTFSYGR auf True gesetzt
+MissingData von C[+57.021464]SLPRPWALTFSYGR auf True gesetzt
+MissingData von TGTNLMDFLSR auf True gesetzt
+MissingData von TGTNLMDFLSR auf True gesetzt
+MissingData von TGTNLMDFLSR auf True gesetzt
+MissingData von ASGIIDTLFQDR auf True gesetzt
+MissingData von ASGIIDTLFQDR auf True gesetzt
+MissingData von SDFQVPC[+57.021464]QYSQQLK auf True gesetzt
+MissingData von STAEPDDSHALYAK auf True gesetzt
+MissingData von STAEPDDSHALYAK auf True gesetzt
+MissingData von FAEDHFAHEATK auf True gesetzt
+MissingData von TLNSINIAVFSK auf True gesetzt
+MissingData von TLNSINIAVFSK auf True gesetzt
+MissingData von C[+57.021464]SLPRPWALTFSYGR auf True gesetzt
+MissingData von GSYNLQDLLAQAK auf True gesetzt
+MissingData von GSYNLQDLLAQAK auf True gesetzt
+MissingData von GSYNLQDLLAQAK auf True gesetzt
+MissingData von TGTNLMDFLSR auf True gesetzt
+MissingData von GTITSIAALDDPK auf True gesetzt
+MissingData von SLLNSLEEAK auf True gesetzt
+MissingData von VFWIEVALFWR auf True gesetzt
+MissingData von VFWIEVALFWR auf True gesetzt
+MissingData von SDFQVPC[+57.021464]QYSQQLK auf True gesetzt
+MissingData von STAEPDDSHALYAK auf True gesetzt
+MissingData von AGSWQITMK auf True gesetzt
+MissingData von DLTGFPQGADQR auf True gesetzt
+MissingData von DLTGFPQGADQR auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von GTITSIAALDDPK auf True gesetzt
+MissingData von IFPENNIK auf True gesetzt
+MissingData von C[+57.021464]IVDGDDR auf True gesetzt
+MissingData von STAEPDDSHALYAK auf True gesetzt
+MissingData von GSYNLQDLLAQAK auf True gesetzt
+MissingData von LNDGSQITFEK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von IFPENNIK auf True gesetzt
+MissingData von C[+57.021464]IVDGDDR auf True gesetzt
+MissingData von ALIHC[+57.021464]LHMS auf True gesetzt
+MissingData von C[+57.021464]SLPRPWALTFSYGR auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von GTITSIAALDDPK auf True gesetzt
+MissingData von HTNNGMIC[+57.021464]LTSLLR auf True gesetzt
+MissingData von ENSSNILDNLLSR auf True gesetzt
+MissingData von TAC[+57.021464]VLPAPAGPSQGK auf True gesetzt
+MissingData von AGDQILAINEINVK auf True gesetzt
+MissingData von AFMDC[+57.021464]C[+57.021464]NYITK auf True gesetzt
+MissingData von C[+57.021464]SLPRPWALTFSYGR auf True gesetzt
+MissingData von C[+57.021464]SLPRPWALTFSYGR auf True gesetzt
+MissingData von GSYNLQDLLAQAK auf True gesetzt
+MissingData von DFATVYVDAVK auf True gesetzt
+MissingData von TGTNLMDFLSR auf True gesetzt
+MissingData von LNDGSQITFEK auf True gesetzt
+MissingData von LNDGSQITFEK auf True gesetzt
+MissingData von LNDGSQITFEK auf True gesetzt
+MissingData von ATAQDNPK auf True gesetzt
+MissingData von GTITSIAALDDPK auf True gesetzt
+MissingData von GTITSIAALDDPK auf True gesetzt
+MissingData von HTNNGMIC[+57.021464]LTSLLR auf True gesetzt
+MissingData von VFWIEVALFWR auf True gesetzt
+MissingData von SDFQVPC[+57.021464]QYSQQLK auf True gesetzt
+MissingData von SDFQVPC[+57.021464]QYSQQLK auf True gesetzt
+MissingData von ALIHC[+57.021464]LHMS auf True gesetzt
+MissingData von ALIHC[+57.021464]LHMS auf True gesetzt
+MissingData von ALIHC[+57.021464]LHMS auf True gesetzt
+MissingData von VLMSLLNLAR auf True gesetzt
+MissingData von LTTDHTPER auf True gesetzt
+MissingData von AFGMQNLFGPHR auf True gesetzt
+MissingData von YGLDLGSLLVR auf True gesetzt
+MissingData von AGSWQITMK auf True gesetzt
+MissingData von HGLLESAVLAR auf True gesetzt
+MissingData von HGLLESAVLAR auf True gesetzt
+MissingData von HGLLESAVLAR auf True gesetzt
+MissingData von WTNPDGTTSK auf True gesetzt
+MissingData von TYIWQIPER auf True gesetzt
+Extra Info: TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+
+Berichtsname = "Truncated Precursors",
+Spalteneinstellungen = 
+{
+    Spaltensortierungen = 
+    [
+        {
+            Spalte = "Anzahl abgeschnitten",
+            Richtung = "Absteigend"
+        }
+    ]
+}
+
+Undo Redo : MissingData von TLNSINIAVFSK auf False gesetzt
+Summary   : MissingData von TLNSINIAVFSK auf False gesetzt
+All Info  :
+MissingData von TLNSINIAVFSK auf False gesetzt
+
+Undo Redo : MissingData von IFSQQADLSR auf False gesetzt
+Summary   : MissingData von IFSQQADLSR auf False gesetzt
+All Info  :
+MissingData von IFSQQADLSR auf False gesetzt
+
+Undo Redo : MissingData von TLNSINIAVFSK auf True gesetzt
+Summary   : MissingData von TLNSINIAVFSK auf True gesetzt
+All Info  :
+MissingData von TLNSINIAVFSK auf True gesetzt
+
+Undo Redo : MissingData von IFSQQADLSR auf True gesetzt
+Summary   : MissingData von IFSQQADLSR auf True gesetzt
+All Info  :
+MissingData von IFSQQADLSR auf True gesetzt
+
+Undo Redo : Gruppenvergleich : "Healthy v. Diseased" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "Healthy v. Diseased" wurde hinzugefügt
+All Info  :
+Gruppenvergleich : "Healthy v. Diseased" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "Healthy v. Diseased" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Annotation der Kontrollgruppe ist "Condition"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Wert der Kontrollgruppe ist "Healthy"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Vergleichswert ist "Diseased"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Identitätsannotation ist "SubjectId"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Normalisierungsmethode ist "Verhältnis zu globalen Standards"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Zusammenfassungsmethode ist "Summe der Übergangsflächen"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Konfidenzniveau ist "99"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Protein-Geltungsbereich ist True
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Null für fehlende Peaks verwenden ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > q-Wert-Schwellenwert ist Fehlend
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Formatierungszeilen ist Leer
+
+Undo Redo : Gruppenvergleich > "Healthy v. Diseased" > Identitätsannotation geändert in Fehlend
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Identitätsannotation geändert in Fehlend
+All Info  :
+Gruppenvergleich > "Healthy v. Diseased" > Identitätsannotation geändert in Fehlend
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Identitätsannotation geändert von "SubjectId" in Fehlend
+
+Undo Redo : Gruppenvergleich > "Healthy v. Diseased" > Identitätsannotation geändert in "SubjectId"
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Identitätsannotation geändert in "SubjectId"
+All Info  :
+Gruppenvergleich > "Healthy v. Diseased" > Identitätsannotation geändert in "SubjectId"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Identitätsannotation geändert von Fehlend in "SubjectId"
+
+Undo Redo : Gruppenvergleich > "Healthy v. Diseased" > Protein-Geltungsbereich geändert in False
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Protein-Geltungsbereich geändert in False
+All Info  :
+Gruppenvergleich > "Healthy v. Diseased" > Protein-Geltungsbereich geändert in False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Healthy v. Diseased" > Protein-Geltungsbereich geändert von True in False
+
+Undo Redo : 51 Targets gelöscht
+Summary   : 51 Targets gelöscht
+All Info  :
+51 Targets gelöscht
+Targets : NP_036629 wurde entfernt
+Targets : NP_037030 wurde entfernt
+Targets : NP_602308 wurde entfernt
+Targets : NP_001012027 wurde entfernt
+Targets > NP_036870 : K.DFATVYVDAVK.D [36, 46] wurde entfernt
+Targets : NP_037244 wurde entfernt
+Targets : NP_001010968 wurde entfernt
+Targets > NP_444180 : K.SLLNSLEEAK.K [68, 77] wurde entfernt
+Targets : NP_872279 wurde entfernt
+Targets > NP_001121161 : R.HTNNGMICLTSLLR.I [280, 293] wurde entfernt
+Targets > NP_001121161 : K.YDCVAMNHHGVIR.H [306, 318] wurde entfernt
+Targets > NP_058716 : K.SFSCEVEILEGDK.V [170, 182] wurde entfernt
+Targets > NP_036745 : K.ENSSNILDNLLSR.M [803, 815] wurde entfernt
+Targets : NP_446290 wurde entfernt
+Targets : NP_037001 wurde entfernt
+Targets > NP_150641 : R.LTHGDFTWTTK.K [91, 101] wurde entfernt
+Targets : NP_001101333 wurde entfernt
+Targets > NP_062212 : K.YGLDLGSLLVR.L [1067, 1077] wurde entfernt
+Targets : NP_036774 wurde entfernt
+Targets > NP_001011908 : R.FAEDHFAHEATK.T [117, 128] wurde entfernt
+Targets > NP_001011908 : R.DVNEAIQWMEEK.E [270, 281] wurde entfernt
+Targets > NP_001011908 : K.HQLLEAEMLAR.E [1648, 1658] wurde entfernt
+Targets : NP_758823 wurde entfernt
+Targets > NP_036620 : DLTGFPQGADQR wurde entfernt
+Targets : NP_036869 wurde entfernt
+Targets > NP_620183 : ELEEQLGPVAEETR wurde entfernt
+Targets > NP_620183 : LQAEIFQAR wurde entfernt
+Targets > XP_001066264 : HFLIETGPK wurde entfernt
+Targets > XP_001066264 : WTNPDGTTSK wurde entfernt
+Targets : XP_001068814 wurde entfernt
+Targets > NP_036664 : ENEGTYYGPDGR wurde entfernt
+Targets > NP_075213 : ENLSPPLGECLLER wurde entfernt
+Targets > NP_058690 : AFMDCCNYITK wurde entfernt
+Targets : NP_113692 wurde entfernt
+Targets : NP_001008724 wurde entfernt
+Targets : NP_036691 wurde entfernt
+Targets : NP_062016 wurde entfernt
+Targets : NP_445770 wurde entfernt
+Targets : XP_001057320 wurde entfernt
+Targets : NP_001013967 wurde entfernt
+Targets > NP_001007697 : NLGVVVAPHALR wurde entfernt
+Targets > NP_665722 : AEQGAYLGPLPYK wurde entfernt
+Targets > NP_665722 : TVSWAVTPK wurde entfernt
+Targets > NP_665722 : AISYLISGYQR wurde entfernt
+Targets : XP_001067936 wurde entfernt
+Targets : NP_001033064 wurde entfernt
+Targets : NP_872280 wurde entfernt
+Targets : NP_036789 wurde entfernt
+Targets : XP_216782 wurde entfernt
+Targets > S : HLNGFSVPR wurde entfernt
+Targets > S : AFGLSSPR wurde entfernt
+

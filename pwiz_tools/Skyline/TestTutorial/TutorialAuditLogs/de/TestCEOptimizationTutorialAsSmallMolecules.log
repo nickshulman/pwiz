@@ -1,0 +1,64 @@
+Undo Redo : Ergebnisse aus "CE_Vantage_15mTorr_unscheduled.mzML" importiert
+Summary   : Ergebnisse aus "CE_Vantage_15mTorr_unscheduled.mzML" importiert
+All Info  :
+Ergebnisse aus "CE_Vantage_15mTorr_unscheduled.mzML" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_Vantage_15mTorr_unscheduled.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "Unscheduled"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "CE_Vantage_15mTorr_unscheduled.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "Unscheduled",
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Ergebnisse aus 5 Dateien importiert
+Summary   : Ergebnisse aus 5 Dateien importiert
+All Info  :
+Ergebnisse aus 5 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_Vantage_15mTorr_0001.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_Vantage_15mTorr_0002.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_Vantage_15mTorr_0003.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_Vantage_15mTorr_0004.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_Vantage_15mTorr_0005.mzML"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "Optimize CE"
+Einstellungen für den Ergebnisimport > Optimierung ist "Kollisionsenergie"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "CE_Vantage_15mTorr_0001.mzML",
+    "CE_Vantage_15mTorr_0002.mzML",
+    "CE_Vantage_15mTorr_0003.mzML",
+    "CE_Vantage_15mTorr_0004.mzML",
+    "CE_Vantage_15mTorr_0005.mzML"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "Optimize CE",
+Optimierung = "Kollisionsenergie",
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Target IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13) gelöscht
+Summary   : Target IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13) gelöscht
+All Info  :
+Target IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13) gelöscht
+
+Undo Redo : Target gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15) gelöscht
+Summary   : Target gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15) gelöscht
+All Info  :
+Target gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15) gelöscht
+
+Undo Redo : Target gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S) gelöscht
+Summary   : Target gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S) gelöscht
+All Info  :
+Target gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S) gelöscht
+
+Undo Redo : Übergangseinstellungen -- Vorhersage geändert
+Summary   : Einstellungen > Übergangseinstellungen -- Vorhersage geändert
+All Info  :
+Übergangseinstellungen -- Vorhersage geändert
+Einstellungen > Übergangseinstellungen -- Vorhersage > Optimierungsmethode geändert von "Keine" in "Übergang"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Optimierungswerte verwenden, falls vorhanden geändert von False in True
+

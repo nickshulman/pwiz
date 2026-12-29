@@ -1,12 +1,12 @@
-Undo Redo : Group Comparison > "EV-Enrich" > Use zero for missing peaks changed to True
-Summary   : Settings > Document Settings -- Group Comparisons > "EV-Enrich" > Use zero for missing peaks changed to True
+Undo Redo : Comparaison de groupes > "EV-Enrich" > Utiliser zéro pour les pics manquants : valeur changée en True
+Summary   : Paramètres > Paramètres du document -- Comparaisons de groupes > "EV-Enrich" > Utiliser zéro pour les pics manquants : valeur changée en True
 All Info  :
-Group Comparison > "EV-Enrich" > Use zero for missing peaks changed to True
-Settings > Document Settings -- Group Comparisons > "EV-Enrich" > Use zero for missing peaks changed from False to True
+Comparaison de groupes > "EV-Enrich" > Utiliser zéro pour les pics manquants : valeur changée en True
+Paramètres > Paramètres du document -- Comparaisons de groupes > "EV-Enrich" > Utiliser zéro pour les pics manquants : valeur changée de False à True
 
-Undo Redo : Peptide Settings > Imputation > Impute Missing Peaks changed to True
-Summary   : Settings > Peptide Settings > Imputation > Impute Missing Peaks changed to True
+Undo Redo : Paramètres des peptides > Imputation > Imputer les pics manquants : valeur changée en True
+Summary   : Paramètres > Paramètres des peptides > Imputation > Imputer les pics manquants : valeur changée en True
 All Info  :
-Peptide Settings > Imputation > Impute Missing Peaks changed to True
-Settings > Peptide Settings > Imputation > Impute Missing Peaks changed from False to True
+Paramètres des peptides > Imputation > Imputer les pics manquants : valeur changée en True
+Paramètres > Paramètres des peptides > Imputation > Imputer les pics manquants : valeur changée de False à True
 

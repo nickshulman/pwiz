@@ -1,0 +1,169 @@
+Undo Redo : Inicio del registro de auditoría de un documento ya existente
+Summary   : Inicio del registro de auditoría de un documento ya existente
+All Info  :
+Inicio del registro de auditoría de un documento ya existente
+Documento > Número de proteínas es "48"
+Documento > Número de péptidos es "125"
+Documento > Número de precursores es "125"
+Documento > Número de transiciones es "721"
+Configuración > Configuración de péptidos -- Predicción > Ventana de tiempo se cambió de "2" a "5"
+Configuración > Configuración de péptidos -- Filtro > Excluir AA N-terminales se cambió de "25" a "2"
+Configuración > Configuración de péptidos -- Filtro > Longitud mín. se cambió de "8" a "6"
+Configuración > Configuración de péptidos -- Filtro > Longitud máx. se cambió de "25" a "30"
+Configuración > Configuración de péptidos -- Filtro > Seleccionar automáticamente todos los péptidos coincidentes se cambió de True a False
+Configuración > Configuración de péptidos -- Biblioteca > Seleccionar de se cambió de "Biblioteca" a "Filtro"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Rat (NIST) (Rat_plasma2) (Rat_plasma)"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "Rat (NIST) (Rat_plasma2) (Rat_plasma)" > Ruta es "rat_consensus_final_true_lib.blib"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Rat (GPM) (Rat_plasma2) (Rat_plasma)"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "Rat (GPM) (Rat_plasma2) (Rat_plasma)" > Ruta es "rat_cmp_20.blib"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se quitó "Carbamidomethyl (C)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales : se agregó "Carbamidomethyl Cysteine"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Carbamidomethyl Cysteine" > Aminoácido es "C"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Carbamidomethyl Cysteine" > Fórmula química es "C2H3ON"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Carbamidomethyl Cysteine" > Masa monoisotópica es "57,021464"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones estructurales > "Carbamidomethyl Cysteine" > Masa promedio es "57,05162"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión se cambió de "Ninguno" a "Thermo"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "2", Pendiente = "0,034", Ordenada en el origen = "3,314" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "3", Pendiente = "0,044", Ordenada en el origen = "3,314" }
+Configuración > Configuración de transiciones -- Filtro > Aductos de precursores de moléculas se cambió de "[M+H]" a "[M-H], [M-], [M-2H], [M-3H], [M+], [M+H], [M+2H], [M+3H]"
+Configuración > Configuración de transiciones -- Filtro > Aductos de fragmentos de moléculas se cambió de "[M+]" a "[M-], [M-2], [M-3], [M+], [M+2], [M+3]"
+Configuración > Configuración de transiciones -- Filtro > Inicio de selección de iones producto se cambió de "m/z > precursor" a "ion 3"
+Configuración > Configuración de transiciones -- Filtro > Fin de selección de iones producto se cambió de "3 iones" a "último ion - 1"
+Configuración > Configuración de transiciones -- Filtro > Iones especiales: se quitó todo
+Configuración > Configuración de transiciones -- Filtro > Seleccionar automáticamente todas las transiciones coincidentes se cambió de True a False
+Configuración > Configuración de transiciones -- Biblioteca > Iones producto se cambió de "3" a "4"
+Configuración > Configuración de transiciones -- Biblioteca > Selección se cambió de "De cargas y tipos de ion filtrados" a "Ninguno"
+Configuración > Configuración de transiciones -- Biblioteca > Si hay un espectro de biblioteca disponible, seleccionar sus iones más intensos se cambió de True a False
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+Extra Info: Número de proteínas = "48",
+Número de péptidos = "125",
+Número de precursores = "125",
+Número de transiciones = "721"
+
+Undo Redo : Se cambió Anotaciones
+Summary   : Se cambió Configuración > Configuración del documento -- Anotaciones
+All Info  :
+Se cambió Anotaciones
+Configuración > Configuración del documento -- Anotaciones : se agregó "Cohort"
+Configuración > Configuración del documento -- Anotaciones > "Cohort" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "Cohort" > Tipo es "Lista de valores"
+Configuración > Configuración del documento -- Anotaciones > "Cohort" > Valores : contiene "Healthy"
+Configuración > Configuración del documento -- Anotaciones > "Cohort" > Valores : contiene "Diseased"
+Configuración > Configuración del documento -- Anotaciones : se agregó "SubjectID"
+Configuración > Configuración del documento -- Anotaciones > "SubjectID" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "SubjectID" > Tipo es "Texto"
+
+Undo Redo : Se cambió Configuración del documento > Conjuntos de reglas
+Summary   : Se cambió Configuración > Configuración del documento > Conjuntos de reglas
+All Info  :
+Se cambió Configuración del documento > Conjuntos de reglas
+Configuración > Configuración del documento > Conjuntos de reglas : se agregó { Nombre = "Cohort and SubjectID", Origen de filas = "pwiz.Skyline.Model.Databinding.Entities.ResultFile", Reglas = [ { Expresión regular = "D", Reemplazo = "Diseased" }, { Expresión regular = "H", Reemplazo = "Healthy" }, { Expresión regular = "(.)_(...)", Reemplazo = "$1$2" } ] }
+
+Undo Redo : Configuración del documento -- Listas : se agregó "Samples"
+Summary   : Configuración > Configuración del documento -- Listas : se agregó "Samples"
+All Info  :
+Configuración del documento -- Listas : se agregó "Samples"
+Configuración > Configuración del documento -- Listas : se agregó "Samples"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades : contiene "SubjectID"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades > "SubjectID" > Tipo es "Texto"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades : contiene "Sex"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades > "Sex" > Tipo es "Texto"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades : contiene "Weight"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades > "Weight" > Tipo es "Número"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades : contiene "Name"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedades > "Name" > Tipo es "Texto"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedad de ID es "SubjectID"
+Configuración > Configuración del documento -- Listas > "Samples" > Propiedad mostrada es "Name"
+Configuración > Configuración del documento -- Listas > "Samples" > Filas es Vacío
+
+Undo Redo : Se pegaron 13 valores en la cuadrícula de documento
+Summary   : Se pegaron 13 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 13 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "default"
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Se estableció Agregar nuevo elemento a la lista 'Samples' de Samples en 
+Extra Info: D102	M	190	Drizzle
+D103	F	245	Sniffles
+D108	F	182	Mumbles
+D138	M	210	Rattle
+D154	M	228	Fumble
+D172	F	175	Wheezy
+D196	F	195	Wobbles
+H146	M	250	Squeaks
+H147	F	240	Nibbles
+H148	M	202	Zippy
+H159	F	220	Whiskers
+H160	M	215	Skipper
+H161	F	255	Pippin
+H162	M	235	Scamper
+
+Nombre del informe = "default"
+
+Undo Redo : Anotación > "SubjectID" > Búsqueda se cambió a "Samples"
+Summary   : Configuración > Configuración del documento -- Anotaciones > "SubjectID" > Búsqueda se cambió a "Samples"
+All Info  :
+Anotación > "SubjectID" > Búsqueda se cambió a "Samples"
+Configuración > Configuración del documento -- Anotaciones > "SubjectID" > Búsqueda se cambió de Faltante a "Samples"
+
+Undo Redo : Configuración de péptidos -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con los estándares globales"
+Summary   : Configuración > Configuración de péptidos -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con los estándares globales"
+All Info  :
+Configuración de péptidos -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con los estándares globales"
+Configuración > Configuración de péptidos -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con los estándares globales"
+
+Undo Redo : Comparación de grupos : se agregó "Peptide Group Comparison"
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "Peptide Group Comparison"
+All Info  :
+Comparación de grupos : se agregó "Peptide Group Comparison"
+Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "Peptide Group Comparison"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Anotación del grupo de control es "Cohort"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Valor del grupo de control es "Healthy"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Valor con el que comparar es "Diseased"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Anotación de identidad es "SubjectID"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Método de normalización es "Método de normalización predeterminado"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Método de resumen es "Suma de las áreas de las transiciones"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Nivel de confianza es "95"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Ámbito de proteína es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Usar cero para los picos ausentes es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Valor de corte del valor q es Faltante
+Configuración > Configuración del documento -- Comparaciones de grupos > "Peptide Group Comparison" > Filas de formato es Vacío
+
+Undo Redo : Se cambió Informes
+Summary   : Se cambió Configuración > Configuración del documento > Informes
+All Info  :
+Se cambió Informes
+Configuración > Configuración del documento > Informes : se agregó "Peptide Areas"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Péptido"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Proteína"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Secuencia modificada"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Tipo de estándar"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Réplica"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Área total"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Sin procesar"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Estricto"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Mensaje"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "Área normalizada"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Columnas : contiene "annotation_SubjectID"
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Filtros : contiene { Columna = "Tipo de estándar", Operación = "Está vacío", Valor = Faltante }
+Configuración > Configuración del documento > Informes > "Peptide Areas" > Nombre del diseño predeterminado es Faltante
+Configuración > Configuración del documento > Informes : se agregó "Replicate Abundances"
+Configuración > Configuración del documento > Informes > "Replicate Abundances" > Columnas : contiene "Proteína"
+Configuración > Configuración del documento > Informes > "Replicate Abundances" > Columnas : contiene "Péptido"
+Configuración > Configuración del documento > Informes > "Replicate Abundances" > Columnas : contiene "Resultado de fold change"
+Configuración > Configuración del documento > Informes > "Replicate Abundances" > Columnas : contiene "Valor p ajustado"
+Configuración > Configuración del documento > Informes > "Replicate Abundances" > Columnas : contiene "Abundancia"
+Configuración > Configuración del documento > Informes > "Replicate Abundances" > Filtros es Vacío
+Configuración > Configuración del documento > Informes > "Replicate Abundances" > Nombre del diseño predeterminado es Faltante
+

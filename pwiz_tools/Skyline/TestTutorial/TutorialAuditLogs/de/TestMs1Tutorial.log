@@ -1,0 +1,193 @@
+Undo Redo : Spektralbibliothek "Ms1FilterTutorial" hinzugefügt
+Summary   : Spektralbibliothek "Ms1FilterTutorial" hinzugefügt
+All Info  :
+Spektralbibliothek "Ms1FilterTutorial" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "100803_0001_MCF7_TiB_L.group.xml", Score-Typ = "ProteinPilot-Konfidenz", Score-Schwellenwert = "0,95" }
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "100803_0005b_MCF7_TiTip3.group.xml", Score-Typ = "ProteinPilot-Konfidenz", Score-Schwellenwert = "0,95" }
+Spektralbibliothek erstellen > iRT-Standardpeptide ist Keine
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Spektralbibliothek erstellen > Workflow ist "DDA mit MS1-Filterung"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "100803_0001_MCF7_TiB_L.group.xml",
+        Score-Typ = "ProteinPilot-Konfidenz",
+        Score-Schwellenwert = "0,95"
+    },
+    {
+        Datei = "100803_0005b_MCF7_TiTip3.group.xml",
+        Score-Typ = "ProteinPilot-Konfidenz",
+        Score-Schwellenwert = "0,95"
+    }
+],
+iRT-Standardpeptide = Keine,
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentpeptiden filtern = False,
+Workflow = "DDA mit MS1-Filterung",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "100803_0001_MCF7_TiB_L.wiff"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "100803_0005b_MCF7_TiTip3.wiff"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "100803_000"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Oxidation (M) = M[16]"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Phospho (ST) = S, T[80]"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Phospho (Y) = Y[80]"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Einbezogene Isotopenpeaks ist "Anzahl"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Peaks ist "3"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Vorläufer-Massenanalysator ist "TOF"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Auflösungsvermögen ist "10000"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Standard"
+Peptidsuche importieren > FASTA importieren > Max. überlesene Schnittstellen ist "2"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "11_proteins.fasta"
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Zwischen Proteinen dupliziert"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "11"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "46"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "11"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "50"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "100803_0001_MCF7_TiB_L.wiff",
+        "100803_0005b_MCF7_TiTip3.wiff"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "100803_000"
+},
+Modifikationen hinzufügen = 
+{
+    Hinzugefügte Modifikationen = 
+    [
+        "Oxidation (M) = M[16]",
+        "Phospho (ST) = S, T[80]",
+        "Phospho (Y) = Y[80]"
+    ]
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Einbezogene Isotopenpeaks = "Anzahl",
+    Peaks = "3",
+    Vorläufer-Massenanalysator = "TOF",
+    Auflösungsvermögen = "10000",
+    Anreicherung der Isotopenmarkierung = "Standard"
+},
+FASTA importieren = 
+{
+    Max. überlesene Schnittstellen = "2",
+    FASTA-Datei = "11_proteins.fasta"
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Zwischen Proteinen dupliziert",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "11",
+    Zugeordnete Peptide = "46",
+    Protein-Targets = "11",
+    Peptid-Targets = "50"
+}
+
+Undo Redo : Peakgrenzen von sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++ geändert
+Summary   : Peakgrenzen von sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++ geändert
+All Info  :
+Peakgrenzen von sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++ geändert
+Startzeit aller Peaks von sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++ in "1_MCF7_TiB_L" von 38,88 in 38,79 geändert
+Endzeit aller Peaks von sp|Q09666|AHNK_HUMAN > R.ISMSEVDLNVAAPK.V [569, 582] > 777,3677++ in "1_MCF7_TiB_L" von 39,21 in 39,39 geändert
+
+Undo Redo : Peakgrenzen von sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ geändert
+Summary   : Peakgrenzen von sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ geändert
+All Info  :
+Peakgrenzen von sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ geändert
+Startzeit aller Peaks von sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ in "1_MCF7_TiB_L" von 36,79 in 36,50 geändert
+Endzeit aller Peaks von sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ in "1_MCF7_TiB_L" von 37,36 in 38,00 geändert
+
+Undo Redo : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "1_MCF7_TiB_L" bei 40,5 ausgewählt
+Summary   : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "1_MCF7_TiB_L" bei 40,5 ausgewählt
+All Info  :
+Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "1_MCF7_TiB_L" bei 40,5 ausgewählt
+
+Undo Redo : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "5b_MCF7_TiTip3" bei 40,8 ausgewählt
+Summary   : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "5b_MCF7_TiTip3" bei 40,8 ausgewählt
+All Info  :
+Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "5b_MCF7_TiTip3" bei 40,8 ausgewählt
+
+Undo Redo : 5 untergeordnete Elemente für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+Summary   : 5 untergeordnete Elemente für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+All Info  :
+5 untergeordnete Elemente für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+Untergeordnetes Element Vorläufer - 732,3099+++ (irank 2) für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+1] - 732,6442+++ (irank 1) für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+2] - 732,9785+++ (irank 3) für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+3] - 733,3127+++ (irank 4) für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+4] - 733,6468+++ (irank 5) für sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ ausgewählt
+
+Undo Redo : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "1_MCF7_TiB_L" bei 37,0 ausgewählt
+Summary   : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "1_MCF7_TiB_L" bei 37,0 ausgewählt
+All Info  :
+Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "1_MCF7_TiB_L" bei 37,0 ausgewählt
+
+Undo Redo : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "5b_MCF7_TiTip3" bei 37,4 ausgewählt
+Summary   : Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "5b_MCF7_TiTip3" bei 37,4 ausgewählt
+All Info  :
+Peak sp|Q09666|AHNK_HUMAN > K.SSKASLGSLEGEAEAEASSPK.G [5745, 5765] (1 überlesen) > 732,3099+++ > Vorläufer - 732,3099+++ (irank 2) in "5b_MCF7_TiTip3" bei 37,4 ausgewählt
+
+Undo Redo : 5 untergeordnete Elemente für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+Summary   : 5 untergeordnete Elemente für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+All Info  :
+5 untergeordnete Elemente für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+Untergeordnetes Element Vorläufer - 693,2957+++ (irank 1) für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+1] - 693,6300+++ (irank 2) für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+2] - 693,9643+++ (irank 3) für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+3] - 694,2985+++ (irank 4) für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+4] - 694,6326+++ (irank 5) für sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ ausgewählt
+
+Undo Redo : Peakgrenzen von sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ geändert
+Summary   : Peakgrenzen von sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ geändert
+All Info  :
+Peakgrenzen von sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ geändert
+Startzeit aller Peaks von sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ in "5b_MCF7_TiTip3" von 37,34 in 37,34 geändert
+Endzeit aller Peaks von sp|Q09666|AHNK_HUMAN > K.ASLGSLEGEAEAEASSPKGK.F [5748, 5767] (1 überlesen) > 693,2957+++ in "5b_MCF7_TiTip3" von 39,33 in 38,07 geändert
+
+Undo Redo : 6 untergeordnete Elemente für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+Summary   : 6 untergeordnete Elemente für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+All Info  :
+6 untergeordnete Elemente für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+Untergeordnetes Element Vorläufer - 838,3391+++ (irank 2) für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+1] - 838,6734+++ (irank 1) für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+2] - 839,0077+++ (irank 3) für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+3] - 839,3419+++ (irank 4) für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+4] - 839,6761+++ (irank 5) für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+Untergeordnetes Element Vorläufer [M+5] - 840,0103+++ (irank 6) für sp|Q9NYF8|BCLF1_HUMAN > R.AEGEWEDQEALDYFSDKESGK.Q [371, 391] (1 überlesen) > 838,3391+++ ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer - 1065,9279++++ (irank 5) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer [M+1] - 1066,1786++++ (irank 2) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer [M+2] - 1066,4293++++ (irank 1) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer [M+3] - 1066,6800++++ (irank 3) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer [M+4] - 1066,9306++++ (irank 4) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer [M+5] - 1067,1813++++ (irank 6) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer [M+6] - 1067,4320++++ (irank 7) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+Untergeordnetes Element Vorläufer [M+7] - 1067,6826++++ (irank 8) für sp|P24534|EF1B_HUMAN > K.YGPADVEDTTGSGATDSKDDDDIDLFGSDDEEESEEAKR.L [79, 117] (2 überlesen) > 1065,9279++++ ausgewählt
+
+Undo Redo : Peptideinstellungen -- Vorhersage > Zeitfenster geändert in "10"
+Summary   : Einstellungen > Peptideinstellungen -- Vorhersage > Zeitfenster geändert in "10"
+All Info  :
+Peptideinstellungen -- Vorhersage > Zeitfenster geändert in "10"
+Einstellungen > Peptideinstellungen -- Vorhersage > Zeitfenster geändert von "2" in "10"
+

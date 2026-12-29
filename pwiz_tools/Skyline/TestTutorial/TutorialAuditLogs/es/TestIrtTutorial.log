@@ -1,0 +1,143 @@
+Undo Redo : Se importaron resultados de 2 archivos
+Summary   : Se importaron resultados de 2 archivos
+All Info  :
+Se importaron resultados de 2 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Configuración de importación de resultados > Prefijo quitado es "A_D110907_SiRT_HELA_11_nsMRM_150selected_"
+Configuración de importación de resultados > Sufijo quitado es "_30min-5-35"
+Extra Info: Nombres de archivo = 
+[
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML",
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+],
+Agregar una réplica nueva = True,
+Archivos para importar simultáneamente = "Muchos",
+Prefijo quitado = "A_D110907_SiRT_HELA_11_nsMRM_150selected_",
+Sufijo quitado = "_30min-5-35"
+
+Undo Redo : Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+Summary   : Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+All Info  :
+Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calculadora es "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calculadora > Ruta de la base de datos de iRT es "iRT-C18.irtdb"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Ventana de tiempo es "10"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Regresión es Faltante
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calcular regresión automáticamente es True
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos es Vacío
+
+Undo Redo : Se importó el documento "iRT-C18 Standard.sky"
+Summary   : Se importó el documento "iRT-C18 Standard.sky"
+All Info  :
+Se importó el documento "iRT-C18 Standard.sky"
+
+Undo Redo : Dianas refinadas
+Summary   : Dianas refinadas
+All Info  :
+Dianas refinadas
+Configuración avanzada de refinamiento > Quitar tipo de marcaje es "Heavy"
+Extra Info: Quitar tipo de marcaje = "Heavy"
+
+Undo Redo : Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+Summary   : Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+All Info  :
+Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calculadora es "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calculadora > Ruta de la base de datos de iRT es "iRT-C18.irtdb"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Ventana de tiempo es "5"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Regresión es Faltante
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calcular regresión automáticamente es True
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos es Vacío
+
+Undo Redo : Se importaron resultados de 2 archivos
+Summary   : Se importaron resultados de 2 archivos
+All Info  :
+Se importaron resultados de 2 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "Cromatogramas"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_1_30min-5-35.mzML",
+    "A_D110907_SiRT_HELA_11_nsMRM_150selected_2_30min-5-35.mzML"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "Cromatogramas",
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Summary   : Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió a True
+All Info  :
+Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+
+Undo Redo : Se eliminó la diana RBM39 > K.NSAQGNVYVK.C [468, 477]
+Summary   : Se eliminó la diana RBM39 > K.NSAQGNVYVK.C [468, 477]
+All Info  :
+Se eliminó la diana RBM39 > K.NSAQGNVYVK.C [468, 477]
+
+Undo Redo : Se cambió Configuración de péptidos -- Predicción
+Summary   : Se cambió Configuración > Configuración de péptidos -- Predicción
+All Info  :
+Se cambió Configuración de péptidos -- Predicción
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calculadora es "iRT-C18"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calculadora > Ruta de la base de datos de iRT es "iRT-C18.irtdb"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Ventana de tiempo es "5"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Regresión > Pendiente es "0,15154321335222853"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Regresión > Ordenada en el origen es "15,093983970674559"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calcular regresión automáticamente es False
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos es Vacío
+Configuración > Configuración de péptidos -- Predicción > Usar tiempos de retención medidos si existen se cambió de False a True
+Configuración > Configuración de péptidos -- Predicción > Ventana de tiempo se cambió de "2" a "5"
+
+Undo Redo : Se importaron resultados de "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML"
+Summary   : Se importaron resultados de "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML"
+All Info  :
+Se importaron resultados de "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01.mzML"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "A_D110913_SiRT_HELA_11_nsMRM_150selected_90min-5-40_TRID2215_01",
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se quitaron todas las réplicas
+
+Undo Redo : Se importaron resultados de "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML"
+Summary   : Se importaron resultados de "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML"
+All Info  :
+Se importaron resultados de "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE.mzML"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "A_D110913_SiRT_HELA_11_sMRM_150selected_90min-5-40_SIMPLE",
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se quitaron 2 valores atípicos de RT
+Summary   : Se quitaron 2 valores atípicos de RT
+All Info  :
+Se quitaron 2 valores atípicos de RT
+

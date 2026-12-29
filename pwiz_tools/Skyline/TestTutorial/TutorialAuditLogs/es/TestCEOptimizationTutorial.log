@@ -1,0 +1,64 @@
+Undo Redo : Se importaron resultados de "CE_Vantage_15mTorr_unscheduled.mzML"
+Summary   : Se importaron resultados de "CE_Vantage_15mTorr_unscheduled.mzML"
+All Info  :
+Se importaron resultados de "CE_Vantage_15mTorr_unscheduled.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_Vantage_15mTorr_unscheduled.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "Unscheduled"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "CE_Vantage_15mTorr_unscheduled.mzML"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "Unscheduled",
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se importaron resultados de 5 archivos
+Summary   : Se importaron resultados de 5 archivos
+All Info  :
+Se importaron resultados de 5 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_Vantage_15mTorr_0001.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_Vantage_15mTorr_0002.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_Vantage_15mTorr_0003.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_Vantage_15mTorr_0004.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_Vantage_15mTorr_0005.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "Optimize CE"
+Configuración de importación de resultados > Optimización es "Energía de colisión"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "CE_Vantage_15mTorr_0001.mzML",
+    "CE_Vantage_15mTorr_0002.mzML",
+    "CE_Vantage_15mTorr_0003.mzML",
+    "CE_Vantage_15mTorr_0004.mzML",
+    "CE_Vantage_15mTorr_0005.mzML"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "Optimize CE",
+Optimización = "Energía de colisión",
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se eliminó la diana IPI00706094_IPI00698843|Alpha_Casein > K.EGIHAQQK.E [140, 147]
+Summary   : Se eliminó la diana IPI00706094_IPI00698843|Alpha_Casein > K.EGIHAQQK.E [140, 147]
+All Info  :
+Se eliminó la diana IPI00706094_IPI00698843|Alpha_Casein > K.EGIHAQQK.E [140, 147]
+
+Undo Redo : Se eliminó la diana gi|2194089|Beta_Lactoglobulin > K.IDALNENK.V [84, 91]
+Summary   : Se eliminó la diana gi|2194089|Beta_Lactoglobulin > K.IDALNENK.V [84, 91]
+All Info  :
+Se eliminó la diana gi|2194089|Beta_Lactoglobulin > K.IDALNENK.V [84, 91]
+
+Undo Redo : Se eliminó la diana gi|129823|Lactoperoxidase > R.LICDNTHITK.V [669, 678]
+Summary   : Se eliminó la diana gi|129823|Lactoperoxidase > R.LICDNTHITK.V [669, 678]
+All Info  :
+Se eliminó la diana gi|129823|Lactoperoxidase > R.LICDNTHITK.V [669, 678]
+
+Undo Redo : Se cambió Configuración de transiciones -- Predicción
+Summary   : Se cambió Configuración > Configuración de transiciones -- Predicción
+All Info  :
+Se cambió Configuración de transiciones -- Predicción
+Configuración > Configuración de transiciones -- Predicción > Método de optimización se cambió de "Ninguno" a "Transición"
+Configuración > Configuración de transiciones -- Predicción > Usar valores de optimización si existen se cambió de False a True
+

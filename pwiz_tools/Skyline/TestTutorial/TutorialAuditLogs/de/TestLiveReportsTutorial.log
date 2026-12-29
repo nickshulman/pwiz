@@ -1,0 +1,169 @@
+Undo Redo : Beginn des Audit-Logs für ein bereits vorhandenes Dokument
+Summary   : Beginn des Audit-Logs für ein bereits vorhandenes Dokument
+All Info  :
+Beginn des Audit-Logs für ein bereits vorhandenes Dokument
+Dokument > Proteinanzahl ist "48"
+Dokument > Peptidanzahl ist "125"
+Dokument > Vorläuferanzahl ist "125"
+Dokument > Übergangsanzahl ist "721"
+Einstellungen > Peptideinstellungen -- Vorhersage > Zeitfenster geändert von "2" in "5"
+Einstellungen > Peptideinstellungen -- Filter > N-terminale AS ausschließen geändert von "25" in "2"
+Einstellungen > Peptideinstellungen -- Filter > Min. Länge geändert von "8" in "6"
+Einstellungen > Peptideinstellungen -- Filter > Max. Länge geändert von "25" in "30"
+Einstellungen > Peptideinstellungen -- Filter > Alle passenden Peptide automatisch auswählen geändert von True in False
+Einstellungen > Peptideinstellungen -- Bibliothek > Auswählen aus geändert von "Bibliothek" in "Filter"
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Rat (NIST) (Rat_plasma2) (Rat_plasma)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "Rat (NIST) (Rat_plasma2) (Rat_plasma)" > Pfad ist "rat_consensus_final_true_lib.blib"
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Rat (GPM) (Rat_plasma2) (Rat_plasma)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "Rat (GPM) (Rat_plasma2) (Rat_plasma)" > Pfad ist "rat_cmp_20.blib"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Carbamidomethyl (C)" wurde entfernt
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Carbamidomethyl Cysteine" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Carbamidomethyl Cysteine" > Aminosäure ist "C"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Carbamidomethyl Cysteine" > Chemische Formel ist "C2H3ON"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Carbamidomethyl Cysteine" > Monoisotopische Masse ist "57,021464"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Carbamidomethyl Cysteine" > Mittlere Masse ist "57,05162"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert von "Keine" in "Thermo"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "2", Steigung = "0,034", Achsenabschnitt = "3,314" }
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "3", Steigung = "0,044", Achsenabschnitt = "3,314" }
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Vorläuferaddukte geändert von "[M+H]" in "[M-H], [M-], [M-2H], [M-3H], [M+], [M+H], [M+2H], [M+3H]"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Fragmentaddukte geändert von "[M+]" in "[M-], [M-2], [M-3], [M+], [M+2], [M+3]"
+Einstellungen > Übergangseinstellungen -- Filter > Beginn der Fragmentionenauswahl geändert von "m/z > Vorläufer" in "Ion 3"
+Einstellungen > Übergangseinstellungen -- Filter > Ende der Fragmentionenauswahl geändert von "3 Ionen" in "letztes Ion - 1"
+Einstellungen > Übergangseinstellungen -- Filter > Spezielle Ionen: alle entfernt
+Einstellungen > Übergangseinstellungen -- Filter > Alle passenden Übergänge automatisch auswählen geändert von True in False
+Einstellungen > Übergangseinstellungen -- Bibliothek > Fragmentionen geändert von "3" in "4"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Auswählen geändert von "Aus gefilterten Ionenladungen und -typen" in "Keine"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Falls ein Bibliotheksspektrum verfügbar ist, dessen intensivste Ionen auswählen geändert von True in False
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+Extra Info: Proteinanzahl = "48",
+Peptidanzahl = "125",
+Vorläuferanzahl = "125",
+Übergangsanzahl = "721"
+
+Undo Redo : Annotationen geändert
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen geändert
+All Info  :
+Annotationen geändert
+Einstellungen > Dokumenteinstellungen -- Annotationen : "Cohort" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Cohort" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Cohort" > Typ ist "Werteliste"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Cohort" > Werte : enthält "Healthy"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "Cohort" > Werte : enthält "Diseased"
+Einstellungen > Dokumenteinstellungen -- Annotationen : "SubjectID" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Annotationen > "SubjectID" > Gilt für ist "replicate"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "SubjectID" > Typ ist "Text"
+
+Undo Redo : Dokumenteinstellungen > Regelsätze geändert
+Summary   : Einstellungen > Dokumenteinstellungen > Regelsätze geändert
+All Info  :
+Dokumenteinstellungen > Regelsätze geändert
+Einstellungen > Dokumenteinstellungen > Regelsätze : { Name = "Cohort and SubjectID", Zeilenquelle = "pwiz.Skyline.Model.Databinding.Entities.ResultFile", Regeln = [ { Muster = "D", Ersetzung = "Diseased" }, { Muster = "H", Ersetzung = "Healthy" }, { Muster = "(.)_(...)", Ersetzung = "$1$2" } ] } wurde hinzugefügt
+
+Undo Redo : Dokumenteinstellungen -- Listen : "Samples" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen -- Listen : "Samples" wurde hinzugefügt
+All Info  :
+Dokumenteinstellungen -- Listen : "Samples" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Listen : "Samples" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften : enthält "SubjectID"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften > "SubjectID" > Typ ist "Text"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften : enthält "Sex"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften > "Sex" > Typ ist "Text"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften : enthält "Weight"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften > "Weight" > Typ ist "Zahl"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften : enthält "Name"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Eigenschaften > "Name" > Typ ist "Text"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > ID-Eigenschaft ist "SubjectID"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Anzeigeeigenschaft ist "Name"
+Einstellungen > Dokumenteinstellungen -- Listen > "Samples" > Zeilen ist Leer
+
+Undo Redo : 13 Werte in die Dokumenttabelle eingefügt
+Summary   : 13 Werte in die Dokumenttabelle eingefügt
+All Info  :
+13 Werte in die Dokumenttabelle eingefügt
+Dokumenttabelle > Berichtsname ist "default"
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Neues Element zu Liste 'Samples' hinzufügen von Samples auf  gesetzt
+Extra Info: D102	M	190	Drizzle
+D103	F	245	Sniffles
+D108	F	182	Mumbles
+D138	M	210	Rattle
+D154	M	228	Fumble
+D172	F	175	Wheezy
+D196	F	195	Wobbles
+H146	M	250	Squeaks
+H147	F	240	Nibbles
+H148	M	202	Zippy
+H159	F	220	Whiskers
+H160	M	215	Skipper
+H161	F	255	Pippin
+H162	M	235	Scamper
+
+Berichtsname = "default"
+
+Undo Redo : Annotation > "SubjectID" > Nachschlagen geändert in "Samples"
+Summary   : Einstellungen > Dokumenteinstellungen -- Annotationen > "SubjectID" > Nachschlagen geändert in "Samples"
+All Info  :
+Annotation > "SubjectID" > Nachschlagen geändert in "Samples"
+Einstellungen > Dokumenteinstellungen -- Annotationen > "SubjectID" > Nachschlagen geändert von Fehlend in "Samples"
+
+Undo Redo : Peptideinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu globalen Standards"
+Summary   : Einstellungen > Peptideinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu globalen Standards"
+All Info  :
+Peptideinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu globalen Standards"
+Einstellungen > Peptideinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu globalen Standards"
+
+Undo Redo : Gruppenvergleich : "Peptide Group Comparison" wurde hinzugefügt
+Summary   : Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "Peptide Group Comparison" wurde hinzugefügt
+All Info  :
+Gruppenvergleich : "Peptide Group Comparison" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche : "Peptide Group Comparison" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Annotation der Kontrollgruppe ist "Cohort"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Wert der Kontrollgruppe ist "Healthy"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Vergleichswert ist "Diseased"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Identitätsannotation ist "SubjectID"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Normalisierungsmethode ist "Standard-Normalisierungsmethode"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Zusammenfassungsmethode ist "Summe der Übergangsflächen"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Konfidenzniveau ist "95"
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Protein-Geltungsbereich ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Null für fehlende Peaks verwenden ist False
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > q-Wert-Schwellenwert ist Fehlend
+Einstellungen > Dokumenteinstellungen -- Gruppenvergleiche > "Peptide Group Comparison" > Formatierungszeilen ist Leer
+
+Undo Redo : Berichte geändert
+Summary   : Einstellungen > Dokumenteinstellungen > Berichte geändert
+All Info  :
+Berichte geändert
+Einstellungen > Dokumenteinstellungen > Berichte : "Peptide Areas" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Peptid"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Protein"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Modifizierte Sequenz"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Standardtyp"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Replikat"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Gesamtfläche"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Roh"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Strikt"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Meldung"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "Normalisierte Fläche"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Spalten : enthält "annotation_SubjectID"
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Filter : enthält { Spalte = "Standardtyp", Operation = "Ist leer", Wert = Fehlend }
+Einstellungen > Dokumenteinstellungen > Berichte > "Peptide Areas" > Name des Standardlayouts ist Fehlend
+Einstellungen > Dokumenteinstellungen > Berichte : "Replicate Abundances" wurde hinzugefügt
+Einstellungen > Dokumenteinstellungen > Berichte > "Replicate Abundances" > Spalten : enthält "Protein"
+Einstellungen > Dokumenteinstellungen > Berichte > "Replicate Abundances" > Spalten : enthält "Peptid"
+Einstellungen > Dokumenteinstellungen > Berichte > "Replicate Abundances" > Spalten : enthält "Fold-Change-Ergebnis"
+Einstellungen > Dokumenteinstellungen > Berichte > "Replicate Abundances" > Spalten : enthält "Adjustierter p-Wert"
+Einstellungen > Dokumenteinstellungen > Berichte > "Replicate Abundances" > Spalten : enthält "Abundanz"
+Einstellungen > Dokumenteinstellungen > Berichte > "Replicate Abundances" > Filter ist Leer
+Einstellungen > Dokumenteinstellungen > Berichte > "Replicate Abundances" > Name des Standardlayouts ist Fehlend
+

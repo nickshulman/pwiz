@@ -1,0 +1,322 @@
+Undo Redo : Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Summary   : Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió a True
+All Info  :
+Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+
+Undo Redo : Se agregó la biblioteca espectral "DIA-QE-tutorial"
+Summary   : Se agregó la biblioteca espectral "DIA-QE-tutorial"
+All Info  :
+Se agregó la biblioteca espectral "DIA-QE-tutorial"
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "interact.pep.xml", Tipo de puntuación = "Confianza de PeptideProphet", Umbral de puntuación = "0,95" }
+Crear biblioteca espectral > Péptidos estándar de iRT es "Biognosys-11 (iRT-C18)"
+Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Crear biblioteca espectral > Flujo de trabajo es "DIA"
+Crear biblioteca espectral > Tipo de archivo de entrada es "Resultados de búsqueda (crear biblioteca directamente)"
+Extra Info: Archivos de búsqueda = 
+[
+    {
+        Archivo = "interact.pep.xml",
+        Tipo de puntuación = "Confianza de PeptideProphet",
+        Umbral de puntuación = "0,95"
+    }
+],
+Péptidos estándar de iRT = "Biognosys-11 (iRT-C18)",
+Incluir coincidencias ambiguas = False,
+Filtrar por péptidos del documento = False,
+Flujo de trabajo = "DIA",
+Tipo de archivo de entrada = "Resultados de búsqueda (crear biblioteca directamente)"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_171-A.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_172-B.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_173-A.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_174-B.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_175-A.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_176-B.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Extraer cromatogramas > Prefijo quitado es "collinsb_X1803_17"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas del precursor es "2, 3, 4"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas de iones es "1, 2"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tipos de ion es "y, b"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Usar la ventana de precursor DIA para la exclusión es True
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tolerancia de coincidencia de iones es "0,05" m/z
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Inicio de selección de iones producto es "ion 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Fin de selección de iones producto es "último ion"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > m/z máx. de iones es "2000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Método de adquisición es "DIA"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento es "ETH QE (18 variable)"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "401", Fin = "429", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "429", Fin = "458", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "458", Fin = "482", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "482", Fin = "505", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "505", Fin = "530", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "530", Fin = "553", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "553", Fin = "575", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "575", Fin = "599", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "599", Fin = "623", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "623", Fin = "649", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "649", Fin = "675", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "675", Fin = "703", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "703", Fin = "734", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "734", Fin = "770", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "770", Fin = "809", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "809", Fin = "855", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "855", Fin = "913", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "913", Fin = "999", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "999", Fin = "1219", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de productos es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "20"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Tipo de filtro de tiempo de retención es "Usar solo barridos dentro del intervalo de tiempo del RT predicho"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "target_protein_sequences.fasta"
+Importar búsqueda de péptidos > Importar FASTA > Método de generación de señuelos es "Mezclar secuencia"
+Importar búsqueda de péptidos > Importar FASTA > Señuelos por diana es "1"
+Importar búsqueda de péptidos > Importar FASTA > Entrenar automáticamente el modelo mProphet es True
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "11"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "130"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas sin asignar es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "11"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "130"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "collinsb_X1803_171-A.mzML",
+        "collinsb_X1803_172-B.mzML",
+        "collinsb_X1803_173-A.mzML",
+        "collinsb_X1803_174-B.mzML",
+        "collinsb_X1803_175-A.mzML",
+        "collinsb_X1803_176-B.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "collinsb_X1803_17"
+},
+Establecer configuración de transiciones = 
+{
+    Cargas del precursor = "2, 3, 4",
+    Cargas de iones = "1, 2",
+    Tipos de ion = "y, b",
+    Usar la ventana de precursor DIA para la exclusión = True,
+    Tolerancia de coincidencia de iones = "0,05" m/z,
+    Seleccionar mín. de iones producto = "6",
+    Seleccionar iones producto = "6",
+    Inicio de selección de iones producto = "ion 3",
+    Fin de selección de iones producto = "último ion",
+    m/z máx. de iones = "2000"
+},
+Establecer configuración de barrido completo = 
+{
+    Método de adquisición = "DIA",
+    Esquema de aislamiento = "ETH QE (18 variable)": 
+{
+        Ventanas de aislamiento predefinidas = 
+        [
+            {
+                Inicio = "401",
+                Fin = "429",
+                Margen = "1"
+            },
+            {
+                Inicio = "429",
+                Fin = "458",
+                Margen = "1"
+            },
+            {
+                Inicio = "458",
+                Fin = "482",
+                Margen = "1"
+            },
+            {
+                Inicio = "482",
+                Fin = "505",
+                Margen = "1"
+            },
+            {
+                Inicio = "505",
+                Fin = "530",
+                Margen = "1"
+            },
+            {
+                Inicio = "530",
+                Fin = "553",
+                Margen = "1"
+            },
+            {
+                Inicio = "553",
+                Fin = "575",
+                Margen = "1"
+            },
+            {
+                Inicio = "575",
+                Fin = "599",
+                Margen = "1"
+            },
+            {
+                Inicio = "599",
+                Fin = "623",
+                Margen = "1"
+            },
+            {
+                Inicio = "623",
+                Fin = "649",
+                Margen = "1"
+            },
+            {
+                Inicio = "649",
+                Fin = "675",
+                Margen = "1"
+            },
+            {
+                Inicio = "675",
+                Fin = "703",
+                Margen = "1"
+            },
+            {
+                Inicio = "703",
+                Fin = "734",
+                Margen = "1"
+            },
+            {
+                Inicio = "734",
+                Fin = "770",
+                Margen = "1"
+            },
+            {
+                Inicio = "770",
+                Fin = "809",
+                Margen = "1"
+            },
+            {
+                Inicio = "809",
+                Fin = "855",
+                Margen = "1"
+            },
+            {
+                Inicio = "855",
+                Fin = "913",
+                Margen = "1"
+            },
+            {
+                Inicio = "913",
+                Fin = "999",
+                Margen = "1"
+            },
+            {
+                Inicio = "999",
+                Fin = "1219",
+                Margen = "1"
+            }
+        ]
+    },
+    Analizador de masas de productos = "Centroide",
+    Exactitud de masa = "20",
+    Tipo de filtro de tiempo de retención = "Usar solo barridos dentro del intervalo de tiempo del RT predicho"
+},
+Importar FASTA = 
+{
+    Archivo FASTA = "target_protein_sequences.fasta",
+    Método de generación de señuelos = "Mezclar secuencia",
+    Señuelos por diana = "1",
+    Entrenar automáticamente el modelo mProphet = True
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "11",
+    Péptidos asignados = "130",
+    Proteínas sin asignar = "1",
+    Dianas proteicas = "11",
+    Dianas peptídicas = "130"
+}
+
+Undo Redo : Se cambió Anotaciones
+Summary   : Se cambió Configuración > Configuración del documento -- Anotaciones
+All Info  :
+Se cambió Anotaciones
+Configuración > Configuración del documento -- Anotaciones : se agregó "Condition"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Tipo es "Lista de valores"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "A"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "B"
+Configuración > Configuración del documento -- Anotaciones : se agregó "BioReplicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Tipo es "Texto"
+
+Undo Redo : Se pegaron 12 valores en la cuadrícula de documento
+Summary   : Se pegaron 12 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 12 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Réplicas"
+Se estableció Condition de 1-A en "A"
+Se estableció BioReplicate de 1-A en "1"
+Se estableció Condition de 2-B en "B"
+Se estableció BioReplicate de 2-B en "1"
+Se estableció Condition de 3-A en "A"
+Se estableció BioReplicate de 3-A en "2"
+Se estableció Condition de 4-B en "B"
+Se estableció BioReplicate de 4-B en "2"
+Se estableció Condition de 5-A en "A"
+Se estableció BioReplicate de 5-A en "3"
+Se estableció Condition de 6-B en "B"
+Se estableció BioReplicate de 6-B en "3"
+Extra Info: A	1
+B	1
+A	2
+B	2
+A	3
+B	3
+
+Nombre del informe = "Réplicas"
+
+Undo Redo : Comparación de grupos : se agregó "By Condition"
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "By Condition"
+All Info  :
+Comparación de grupos : se agregó "By Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "By Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Anotación del grupo de control es "Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Valor del grupo de control es "A"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Valor con el que comparar es "B"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Anotación de identidad es "BioReplicate"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de normalización es "Ninguno"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de resumen es "Suma de las áreas de las transiciones"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Nivel de confianza es "95"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Ámbito de proteína es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Usar cero para los picos ausentes es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Valor de corte del valor q es "0,01"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato es Vacío
+
+Undo Redo : Se cambió Comparación de grupos > "By Condition" > Filas de formato
+Summary   : Se cambió Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato
+All Info  :
+Se cambió Comparación de grupos > "By Condition" > Filas de formato
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato : se agregó { Expresión = "ProteinName: ECOLI", Con etiqueta = False, Tamaño = "Normal", Símbolo = "Círculo", RGB = "128, 0, 255" }
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato : se agregó { Expresión = "ProteinName: YEAS", Con etiqueta = False, Tamaño = "Normal", Símbolo = "Círculo", RGB = "255, 128, 0" }
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Filas de formato : se agregó { Expresión = "ProteinName: HUMAN", Con etiqueta = False, Tamaño = "Normal", Símbolo = "Círculo", RGB = "0, 128, 0" }
+
+Undo Redo : Comparación de grupos > "By Condition" > Ámbito de proteína se cambió a True
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Ámbito de proteína se cambió a True
+All Info  :
+Comparación de grupos > "By Condition" > Ámbito de proteína se cambió a True
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Ámbito de proteína se cambió de False a True
+
+Undo Redo : Comparación de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+All Info  :
+Comparación de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+Configuración > Configuración del documento -- Comparaciones de grupos > "By Condition" > Método de resumen se cambió de "Suma de las áreas de las transiciones" a "Pulido de medianas de Tukey"
+

@@ -1,33 +1,33 @@
-Undo Redo : Peptide Settings changed
-Summary   : Settings > Peptide Settings changed
+Undo Redo : Paramètres des peptides : modification
+Summary   : Paramètres > Paramètres des peptides : modification
 All Info  :
-Peptide Settings changed
-Settings > Peptide Settings > Background proteome changed from "None" to "Yeast_mini"
-Settings > Peptide Settings > Background proteome > Background proteome database path is "Yeast_MRMer_mini.protdb"
-Settings > Peptide Settings -- Library > Libraries : "Yeast_mini" was added
-Settings > Peptide Settings -- Library > Libraries > "Yeast_mini" > Path is "Yeast_MRMer_min.blib"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(2) (C-term K)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Amino acid is "K"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopic mass is "8,014199"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Average mass is "7,941847"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(4) (C-term R)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Amino acid is "R"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Monoisotopic mass is "10,008269"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Average mass is "9,928665"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N is True
+Paramètres des peptides : modification
+Paramètres > Paramètres des peptides > Protéome de fond : valeur changée de "None" à "Yeast_mini"
+Paramètres > Paramètres des peptides > Protéome de fond > Chemin de la base de données du protéome de fond : "Yeast_MRMer_mini.protdb"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Yeast_mini"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Yeast_mini" > Chemin : "Yeast_MRMer_min.blib"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(2) (C-term K)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Acide aminé : "K"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse monoisotopique : "8,014199"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse moyenne : "7,941847"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(4) (C-term R)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Acide aminé : "R"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masse monoisotopique : "10,008269"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masse moyenne : "9,928665"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N : True
 
-Undo Redo : Imported a transition list from the clipboard
-Summary   : Imported a transition list from the clipboard
+Undo Redo : Liste de transitions importée depuis le Presse-papiers
+Summary   : Liste de transitions importée depuis le Presse-papiers
 All Info  :
-Imported a transition list from the clipboard
-Extra Info: 296 transitions added
-Associate Proteins enabled
-Columns identified as 'Protein Name';'Peptide Modified Sequence';'Precursor m/z';'Product m/z'
+Liste de transitions importée depuis le Presse-papiers
+Extra Info: 296 transitions ajoutées
+Association des protéines activée
+Colonnes identifiées comme 'Nom de la protéine';'Séquence modifiée du peptide';'m/z du précurseur';'m/z du produit'
 YAL038W	TANDVLTIR	501,778	830,474
 YAL038W	TANDVLTIR	506,7821345	840,482269
 YAL038W	TANDVLTIR	501,778	601,4072
@@ -325,62 +325,62 @@ YKL035W	YEIISQQPENVSNLSK	928,9790995	1338,686899
 YKL035W	YEIISQQPENVSNLSK	924,972	1115,5802
 YKL035W	YEIISQQPENVSNLSK	928,9790995	1123,594399
 
-Undo Redo : Imported results from "silac_1_to_4.mzXML"
-Summary   : Imported results from "silac_1_to_4.mzXML"
+Undo Redo : Résultats importés depuis "silac_1_to_4.mzXML"
+Summary   : Résultats importés depuis "silac_1_to_4.mzXML"
 All Info  :
-Imported results from "silac_1_to_4.mzXML"
-Import results settings > File names : contains "silac_1_to_4.mzXML"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis "silac_1_to_4.mzXML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "silac_1_to_4.mzXML"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "silac_1_to_4.mzXML"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Changed quantitative on 4 transitions
-Summary   : Targets > YDL055C > K.ETFPILVEEK.Q [197, 206] changed
+Undo Redo : Propriété « Quantitatif » modifiée pour 4 transitions
+Summary   : Cibles > YDL055C > K.ETFPILVEEK.Q [197, 206] : modification
 All Info  :
-Changed quantitative on 4 transitions
-Targets > YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ > V [y4] - 504,2664+ (rank 3) > Quantitative changed from True to False
-Targets > YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ > E [y3] - 405,1980+ (rank 2) > Quantitative changed from True to False
-Targets > YDL055C > K.ETFPILVEEK.Q [197, 206] > 606,8337++ (heavy) > V [y4] - 512,2806+ (rank 3) > Quantitative changed from True to False
-Targets > YDL055C > K.ETFPILVEEK.Q [197, 206] > 606,8337++ (heavy) > E [y3] - 413,2122+ (rank 2) > Quantitative changed from True to False
+Propriété « Quantitatif » modifiée pour 4 transitions
+Cibles > YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ > V [y4] - 504,2664+ (rang 3) > Quantitative : valeur changée de True à False
+Cibles > YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ > E [y3] - 405,1980+ (rang 2) > Quantitative : valeur changée de True à False
+Cibles > YDL055C > K.ETFPILVEEK.Q [197, 206] > 606,8337++ (heavy) > V [y4] - 512,2806+ (rang 3) > Quantitative : valeur changée de True à False
+Cibles > YDL055C > K.ETFPILVEEK.Q [197, 206] > 606,8337++ (heavy) > E [y3] - 413,2122+ (rang 2) > Quantitative : valeur changée de True à False
 
-Undo Redo : Changed peak bounds of YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++
-Summary   : Changed peak bounds of YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++
+Undo Redo : Limites du pic de YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ modifiées
+Summary   : Limites du pic de YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ modifiées
 All Info  :
-Changed peak bounds of YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++
-Changed start time of all peaks of YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ in "silac_1_to_4" from 29,63 to 29,80
-Changed end time of all peaks of YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ in "silac_1_to_4" from 30,47 to 30,40
+Limites du pic de YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ modifiées
+Temps de début de tous les pics de YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ dans "silac_1_to_4" modifié de 29,63 à 29,80
+Temps de fin de tous les pics de YDL055C > K.ETFPILVEEK.Q [197, 206] > 602,8266++ dans "silac_1_to_4" modifié de 30,47 à 30,40
 
-Undo Redo : Peptide Settings changed
-Summary   : Settings > Peptide Settings changed
+Undo Redo : Paramètres des peptides : modification
+Summary   : Paramètres > Paramètres des peptides : modification
 All Info  :
-Peptide Settings changed
-Settings > Peptide Settings > Background proteome changed from "Yeast_mini" to "None"
-Settings > Peptide Settings -- Library > Libraries: removed all
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(4) (C-term R)" was removed
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6) (C-term R)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6) (C-term R)" > Amino acid is "R"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6) (C-term R)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6) (C-term R)" > Monoisotopic mass is "6,020129"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6) (C-term R)" > Average mass is "5,955029"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6) (C-term R)" > 13C is True
+Paramètres des peptides : modification
+Paramètres > Paramètres des peptides > Protéome de fond : valeur changée de "Yeast_mini" à "None"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : tout supprimé
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : suppression de "Label:13C(6)15N(4) (C-term R)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6) (C-term R)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6) (C-term R)" > Acide aminé : "R"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6) (C-term R)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6) (C-term R)" > Masse monoisotopique : "6,020129"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6) (C-term R)" > Masse moyenne : "5,955029"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6) (C-term R)" > 13C : True
 
-Undo Redo : Transition Settings -- Instrument > Max m/z changed to "1800"
-Summary   : Settings > Transition Settings -- Instrument > Max m/z changed to "1800"
+Undo Redo : Paramètres des transitions -- Instrument > m/z max. : valeur changée en "1800"
+Summary   : Paramètres > Paramètres des transitions -- Instrument > m/z max. : valeur changée en "1800"
 All Info  :
-Transition Settings -- Instrument > Max m/z changed to "1800"
-Settings > Transition Settings -- Instrument > Max m/z changed from "1500" to "1800"
+Paramètres des transitions -- Instrument > m/z max. : valeur changée en "1800"
+Paramètres > Paramètres des transitions -- Instrument > m/z max. : valeur changée de "1500" à "1800"
 
-Undo Redo : Imported a transition list from the clipboard
-Summary   : Imported a transition list from the clipboard
+Undo Redo : Liste de transitions importée depuis le Presse-papiers
+Summary   : Liste de transitions importée depuis le Presse-papiers
 All Info  :
-Imported a transition list from the clipboard
-Extra Info: 57 transitions added
-Columns identified as 'Precursor m/z';'Product m/z';'Ignore Column';'Peptide Modified Sequence';'Ignore Column';'Ignore Column'
+Liste de transitions importée depuis le Presse-papiers
+Extra Info: 57 transitions ajoutées
+Colonnes identifiées comme 'm/z du précurseur';'m/z du produit';'Ignorer la colonne';'Séquence modifiée du peptide';'Ignorer la colonne';'Ignorer la colonne'
 744,8	858,39	10	APR.AGLCQTFVYGGCR.y7.light	105	40
 744,8	959,44	11	APR.AGLCQTFVYGGCR.y8.light	105	39
 744,8	1087,5	12	APR.AGLCQTFVYGGCR.y9.light	105	39
@@ -439,136 +439,136 @@ Columns identified as 'Precursor m/z';'Product m/z';'Ignore Column';'Peptide Mod
 911	1181,58	71	CRP.YEVQGEVFTKPQLWP.b10.light	95	34
 911	1519,78	72	CRP.YEVQGEVFTKPQLWP.b13.light	95	37
 
-Undo Redo : Modified APR > AGLCQTFVYGGCR
-Summary   : Targets > APR > AGLCQTFVYGGCR > Heavy modifications : "Label:13C residue V at position 8" was added
+Undo Redo : Modification de APR > AGLCQTFVYGGCR
+Summary   : Cibles > APR > AGLCQTFVYGGCR > Modifications lourdes : ajout de "Label:13C, résidu V en position 8"
 All Info  :
-Modified APR > AGLCQTFVYGGCR
-Targets > APR > AGLCQTFVYGGCR > Heavy modifications : "Label:13C residue V at position 8" was added
+Modification de APR > AGLCQTFVYGGCR
+Cibles > APR > AGLCQTFVYGGCR > Modifications lourdes : ajout de "Label:13C, résidu V en position 8"
 
-Undo Redo : Picked 2 children for APR > AGLCQTFVYGGCR
-Summary   : Picked 2 children for APR > AGLCQTFVYGGCR
+Undo Redo : 2 éléments enfants sélectionnés pour APR > AGLCQTFVYGGCR
+Summary   : 2 éléments enfants sélectionnés pour APR > AGLCQTFVYGGCR
 All Info  :
-Picked 2 children for APR > AGLCQTFVYGGCR
-Picked child 744,8398++ for APR > AGLCQTFVYGGCR
-Picked child 747,3481++ (heavy) for APR > AGLCQTFVYGGCR
+2 éléments enfants sélectionnés pour APR > AGLCQTFVYGGCR
+Élément enfant 744,8398++ sélectionné pour APR > AGLCQTFVYGGCR
+Élément enfant 747,3481++ (heavy) sélectionné pour APR > AGLCQTFVYGGCR
 
-Undo Redo : Modified PSA > IVGGWECEK
-Summary   : Targets > PSA > IVGGWECEK > Heavy modifications : "Label:13C residue V at position 2" was added
+Undo Redo : Modification de PSA > IVGGWECEK
+Summary   : Cibles > PSA > IVGGWECEK > Modifications lourdes : ajout de "Label:13C, résidu V en position 2"
 All Info  :
-Modified PSA > IVGGWECEK
-Targets > PSA > IVGGWECEK > Heavy modifications : "Label:13C residue V at position 2" was added
+Modification de PSA > IVGGWECEK
+Cibles > PSA > IVGGWECEK > Modifications lourdes : ajout de "Label:13C, résidu V en position 2"
 
-Undo Redo : Picked 2 children for PSA > IVGGWECEK
-Summary   : Picked 2 children for PSA > IVGGWECEK
+Undo Redo : 2 éléments enfants sélectionnés pour PSA > IVGGWECEK
+Summary   : 2 éléments enfants sélectionnés pour PSA > IVGGWECEK
 All Info  :
-Picked 2 children for PSA > IVGGWECEK
-Picked child 539,2553++ for PSA > IVGGWECEK
-Picked child 541,7637++ (heavy) for PSA > IVGGWECEK
+2 éléments enfants sélectionnés pour PSA > IVGGWECEK
+Élément enfant 539,2553++ sélectionné pour PSA > IVGGWECEK
+Élément enfant 541,7637++ (heavy) sélectionné pour PSA > IVGGWECEK
 
-Undo Redo : Modified CRP > YEVQGEVFTKPQLWP
-Summary   : Targets > CRP > YEVQGEVFTKPQLWP > Heavy modifications : "Label:13C residue L at position 13" was added
+Undo Redo : Modification de CRP > YEVQGEVFTKPQLWP
+Summary   : Cibles > CRP > YEVQGEVFTKPQLWP > Modifications lourdes : ajout de "Label:13C, résidu L en position 13"
 All Info  :
-Modified CRP > YEVQGEVFTKPQLWP
-Targets > CRP > YEVQGEVFTKPQLWP > Heavy modifications : "Label:13C residue L at position 13" was added
+Modification de CRP > YEVQGEVFTKPQLWP
+Cibles > CRP > YEVQGEVFTKPQLWP > Modifications lourdes : ajout de "Label:13C, résidu L en position 13"
 
-Undo Redo : Picked 2 children for CRP > YEVQGEVFTKPQLWP
-Summary   : Picked 2 children for CRP > YEVQGEVFTKPQLWP
+Undo Redo : 2 éléments enfants sélectionnés pour CRP > YEVQGEVFTKPQLWP
+Summary   : 2 éléments enfants sélectionnés pour CRP > YEVQGEVFTKPQLWP
 All Info  :
-Picked 2 children for CRP > YEVQGEVFTKPQLWP
-Picked child 910,9645++ for CRP > YEVQGEVFTKPQLWP
-Picked child 913,9746++ (heavy) for CRP > YEVQGEVFTKPQLWP
+2 éléments enfants sélectionnés pour CRP > YEVQGEVFTKPQLWP
+Élément enfant 910,9645++ sélectionné pour CRP > YEVQGEVFTKPQLWP
+Élément enfant 913,9746++ (heavy) sélectionné pour CRP > YEVQGEVFTKPQLWP
 
-Undo Redo : Imported results from 4 files
-Summary   : Imported results from 4 files
+Undo Redo : Résultats importés depuis 4 fichiers
+Summary   : Résultats importés depuis 4 fichiers
 All Info  :
-Imported results from 4 files
-Import results settings > File names : contains "CPTAC_7_3_080829.wiff"
-Import results settings > File names : contains "CPTAC_7_3_080829.wiff"
-Import results settings > File names : contains "CPTAC_7_3_080829.wiff"
-Import results settings > File names : contains "CPTAC_7_3_080829.wiff"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Import results settings > Removed prefix is "7_3_"
-Extra Info: File names = 
+Résultats importés depuis 4 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "CPTAC_7_3_080829.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CPTAC_7_3_080829.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CPTAC_7_3_080829.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CPTAC_7_3_080829.wiff"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Paramètres d'importation des résultats > Préfixe supprimé : "7_3_"
+Extra Info: Noms des fichiers = 
 [
     "CPTAC_7_3_080829.wiff",
     "CPTAC_7_3_080829.wiff",
     "CPTAC_7_3_080829.wiff",
     "CPTAC_7_3_080829.wiff"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many",
-Removed prefix = "7_3_"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup",
+Préfixe supprimé = "7_3_"
 
-Undo Redo : Applied peak CRP > ESDTSYVSLK > 568,7817++ (heavy) to all
-Summary   : Applied peak CRP > ESDTSYVSLK > 568,7817++ (heavy) to all
+Undo Redo : Pic CRP > ESDTSYVSLK > 568,7817++ (heavy) appliqué à tous
+Summary   : Pic CRP > ESDTSYVSLK > 568,7817++ (heavy) appliqué à tous
 All Info  :
-Applied peak CRP > ESDTSYVSLK > 568,7817++ (heavy) to all
+Pic CRP > ESDTSYVSLK > 568,7817++ (heavy) appliqué à tous
 
-Undo Redo : Applied peak CRP > ESDTSYVSLK > 564,7746++ to all
-Summary   : Applied peak CRP > ESDTSYVSLK > 564,7746++ to all
+Undo Redo : Pic CRP > ESDTSYVSLK > 564,7746++ appliqué à tous
+Summary   : Pic CRP > ESDTSYVSLK > 564,7746++ appliqué à tous
 All Info  :
-Applied peak CRP > ESDTSYVSLK > 564,7746++ to all
+Pic CRP > ESDTSYVSLK > 564,7746++ appliqué à tous
 
-Undo Redo : Applied peak CRP > ESDTSYVSLK > 568,7817++ (heavy) to all
-Summary   : Applied peak CRP > ESDTSYVSLK > 568,7817++ (heavy) to all
+Undo Redo : Pic CRP > ESDTSYVSLK > 568,7817++ (heavy) appliqué à tous
+Summary   : Pic CRP > ESDTSYVSLK > 568,7817++ (heavy) appliqué à tous
 All Info  :
-Applied peak CRP > ESDTSYVSLK > 568,7817++ (heavy) to all
+Pic CRP > ESDTSYVSLK > 568,7817++ (heavy) appliqué à tous
 
-Undo Redo : Deleted target CRP > YEVQGEVFTKPQLWP
-Summary   : Deleted target CRP > YEVQGEVFTKPQLWP
+Undo Redo : Cible CRP > YEVQGEVFTKPQLWP supprimée
+Summary   : Cible CRP > YEVQGEVFTKPQLWP supprimée
 All Info  :
-Deleted target CRP > YEVQGEVFTKPQLWP
+Cible CRP > YEVQGEVFTKPQLWP supprimée
 
-Undo Redo : Transition Settings -- Instrument > Method match tolerance m/z changed to "0,065"
-Summary   : Settings > Transition Settings -- Instrument > Method match tolerance m/z changed to "0,065"
+Undo Redo : Paramètres des transitions -- Instrument > Tolérance de correspondance avec la méthode (m/z) : valeur changée en "0,065"
+Summary   : Paramètres > Paramètres des transitions -- Instrument > Tolérance de correspondance avec la méthode (m/z) : valeur changée en "0,065"
 All Info  :
-Transition Settings -- Instrument > Method match tolerance m/z changed to "0,065"
-Settings > Transition Settings -- Instrument > Method match tolerance m/z changed from "0,055" to "0,065"
+Paramètres des transitions -- Instrument > Tolérance de correspondance avec la méthode (m/z) : valeur changée en "0,065"
+Paramètres > Paramètres des transitions -- Instrument > Tolérance de correspondance avec la méthode (m/z) : valeur changée de "0,055" à "0,065"
 
-Undo Redo : Transition Settings -- Integration > Integrate All changed to True
-Summary   : Settings > Transition Settings -- Integration > Integrate All changed to True
+Undo Redo : Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Summary   : Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
 All Info  :
-Transition Settings -- Integration > Integrate All changed to True
-Settings > Transition Settings -- Integration > Integrate All changed from False to True
+Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée de False à True
 
-Undo Redo : Set Analyte Concentration of A_01 to "0"
-Summary   : Set Analyte Concentration of A_01 to "0"
+Undo Redo : Valeur Concentration de l'analyte de A_01 définie sur "0"
+Summary   : Valeur Concentration de l'analyte de A_01 définie sur "0"
 All Info  :
-Set Analyte Concentration of A_01 to "0"
+Valeur Concentration de l'analyte de A_01 définie sur "0"
 
-Undo Redo : Set Sample Type of A_01 to "Blank"
-Summary   : Set Sample Type of A_01 to "Blank"
+Undo Redo : Valeur Type d'échantillon de A_01 définie sur "Blanc"
+Summary   : Valeur Type d'échantillon de A_01 définie sur "Blanc"
 All Info  :
-Set Sample Type of A_01 to "Blank"
+Valeur Type d'échantillon de A_01 définie sur "Blanc"
 
-Undo Redo : Set Analyte Concentration of A_02 to "0"
-Summary   : Set Analyte Concentration of A_02 to "0"
+Undo Redo : Valeur Concentration de l'analyte de A_02 définie sur "0"
+Summary   : Valeur Concentration de l'analyte de A_02 définie sur "0"
 All Info  :
-Set Analyte Concentration of A_02 to "0"
+Valeur Concentration de l'analyte de A_02 définie sur "0"
 
-Undo Redo : Set Sample Type of A_02 to "Blank"
-Summary   : Set Sample Type of A_02 to "Blank"
+Undo Redo : Valeur Type d'échantillon de A_02 définie sur "Blanc"
+Summary   : Valeur Type d'échantillon de A_02 définie sur "Blanc"
 All Info  :
-Set Sample Type of A_02 to "Blank"
+Valeur Type d'échantillon de A_02 définie sur "Blanc"
 
-Undo Redo : Set Analyte Concentration of C_03 to "175"
-Summary   : Set Analyte Concentration of C_03 to "175"
+Undo Redo : Valeur Concentration de l'analyte de C_03 définie sur "175"
+Summary   : Valeur Concentration de l'analyte de C_03 définie sur "175"
 All Info  :
-Set Analyte Concentration of C_03 to "175"
+Valeur Concentration de l'analyte de C_03 définie sur "175"
 
-Undo Redo : Set Sample Type of C_03 to "Standard"
-Summary   : Set Sample Type of C_03 to "Standard"
+Undo Redo : Valeur Type d'échantillon de C_03 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de C_03 définie sur "Standard"
 All Info  :
-Set Sample Type of C_03 to "Standard"
+Valeur Type d'échantillon de C_03 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of C_04 to "175"
-Summary   : Set Analyte Concentration of C_04 to "175"
+Undo Redo : Valeur Concentration de l'analyte de C_04 définie sur "175"
+Summary   : Valeur Concentration de l'analyte de C_04 définie sur "175"
 All Info  :
-Set Analyte Concentration of C_04 to "175"
+Valeur Concentration de l'analyte de C_04 définie sur "175"
 
-Undo Redo : Set Sample Type of C_04 to "Standard"
-Summary   : Set Sample Type of C_04 to "Standard"
+Undo Redo : Valeur Type d'échantillon de C_04 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de C_04 définie sur "Standard"
 All Info  :
-Set Sample Type of C_04 to "Standard"
+Valeur Type d'échantillon de C_04 définie sur "Standard"
 

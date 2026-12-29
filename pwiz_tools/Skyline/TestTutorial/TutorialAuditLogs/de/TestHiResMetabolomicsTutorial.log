@@ -1,0 +1,159 @@
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y" in "y, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "p"
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "2"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "Orbitrap"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösungsvermögen geändert von Fehlend in "70000"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösungsvermögen bei m/z geändert von Fehlend in "200"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Anreicherung der Isotopenmarkierung geändert von Fehlend in "Standard"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Typ des Retentionszeitfilters geändert von "Nur Scans im Zeitfenster der MS/MS-IDs verwenden" in "Alle passenden Scans einschließen"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "5" in "0"
+
+Undo Redo : Übergangsliste aus der Zwischenablage importiert
+Summary   : Übergangsliste aus der Zwischenablage importiert
+All Info  :
+Übergangsliste aus der Zwischenablage importiert
+Extra Info: 14 Übergänge hinzugefügt
+Spalten erkannt als 'Moleküllistenname';'Molekülname';'Summenformel';'Vorläuferaddukt';'Spalte ignorieren';'Explizite Retentionszeit'
+Molecule List Name;Precursor Name;Precursor Formula;Precursor Adduct;Precursor Charge;Explicit Retention Time
+Fatty Acid;FA 18:2 omega-6 (LA);C18H32O2;[M-H];1;1,3
+Fatty Acid;FA 18:2 omega-6 (LA);C18H28H'4O2;[M-H];1;1,3
+Fatty Acid;FA 18:3 omega-3 (ALA);C18H30O2;[M-H];1;1,1
+Fatty Acid;FA 20:4 omega-6 (AA);C20H32O2;[M-H];1;1,2
+Fatty Acid;FA 20:4 omega-6 (AA);C20H24H'8O2;[M-H];1;1,2
+Fatty Acid;FA 22:6 omega-3 (DHA);C22H32O2;[M-H];1;1,1
+Fatty Acid;FA 22:6 omega-3 (DHA);C22H27H'5O2;[M-H];1;1,1
+
+Undo Redo : Standardtyp für FA 22:6 omega-3 (DHA) (C22H32O2) festgelegt
+Summary   : Targets > Fatty Acid > FA 22:6 omega-3 (DHA) (C22H32O2) > Standardtyp geändert von Fehlend in "Surrogatstandard"
+All Info  :
+Standardtyp für FA 22:6 omega-3 (DHA) (C22H32O2) festgelegt
+Targets > Fatty Acid > FA 22:6 omega-3 (DHA) (C22H32O2) > Standardtyp geändert von Fehlend in "Surrogatstandard"
+
+Undo Redo : Ergebnisse aus 16 Dateien importiert
+Summary   : Ergebnisse aus 16 Dateien importiert
+All Info  :
+Ergebnisse aus 16 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "GW1_01.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "GW2_01.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "GW3_01.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31607_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31609_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31613_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31624_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31627_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31630_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31632_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31640_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31653_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "ID31654_01_E749_4745_091517.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "NIST1_01.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "NIST2_01.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "NIST3_01.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "GW1_01.mzML",
+    "GW2_01.mzML",
+    "GW3_01.mzML",
+    "ID31607_01_E749_4745_091517.mzML",
+    "ID31609_01_E749_4745_091517.mzML",
+    "ID31613_01_E749_4745_091517.mzML",
+    "ID31624_01_E749_4745_091517.mzML",
+    "ID31627_01_E749_4745_091517.mzML",
+    "ID31630_01_E749_4745_091517.mzML",
+    "ID31632_01_E749_4745_091517.mzML",
+    "ID31640_01_E749_4745_091517.mzML",
+    "ID31653_01_E749_4745_091517.mzML",
+    "ID31654_01_E749_4745_091517.mzML",
+    "NIST1_01.mzML",
+    "NIST2_01.mzML",
+    "NIST3_01.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Moleküleinstellungen -- Quantifizierung geändert
+Summary   : Einstellungen > Moleküleinstellungen -- Quantifizierung geändert
+All Info  :
+Moleküleinstellungen -- Quantifizierung geändert
+Einstellungen > Moleküleinstellungen -- Quantifizierung > Regressionsanpassung geändert von "Keine" in "Linear durch Null"
+Einstellungen > Moleküleinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu schwer"
+Einstellungen > Moleküleinstellungen -- Quantifizierung > Einheiten geändert von Fehlend in "uM"
+
+Undo Redo : Probentyp von GW1_01 auf "QC-Probe" gesetzt
+Summary   : Probentyp von GW1_01 auf "QC-Probe" gesetzt
+All Info  :
+Probentyp von GW1_01 auf "QC-Probe" gesetzt
+
+Undo Redo : Probentyp von GW2_01 auf "QC-Probe" gesetzt
+Summary   : Probentyp von GW2_01 auf "QC-Probe" gesetzt
+All Info  :
+Probentyp von GW2_01 auf "QC-Probe" gesetzt
+
+Undo Redo : Probentyp von GW3_01 auf "QC-Probe" gesetzt
+Summary   : Probentyp von GW3_01 auf "QC-Probe" gesetzt
+All Info  :
+Probentyp von GW3_01 auf "QC-Probe" gesetzt
+
+Undo Redo : Probentyp von NIST1_01 auf "Standard" gesetzt
+Summary   : Probentyp von NIST1_01 auf "Standard" gesetzt
+All Info  :
+Probentyp von NIST1_01 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von NIST1_01 auf "1" gesetzt
+Summary   : Analytkonzentration von NIST1_01 auf "1" gesetzt
+All Info  :
+Analytkonzentration von NIST1_01 auf "1" gesetzt
+
+Undo Redo : Probentyp von NIST2_01 auf "Standard" gesetzt
+Summary   : Probentyp von NIST2_01 auf "Standard" gesetzt
+All Info  :
+Probentyp von NIST2_01 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von NIST2_01 auf "1" gesetzt
+Summary   : Analytkonzentration von NIST2_01 auf "1" gesetzt
+All Info  :
+Analytkonzentration von NIST2_01 auf "1" gesetzt
+
+Undo Redo : Probentyp von NIST3_01 auf "Standard" gesetzt
+Summary   : Probentyp von NIST3_01 auf "Standard" gesetzt
+All Info  :
+Probentyp von NIST3_01 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von NIST3_01 auf "1" gesetzt
+Summary   : Analytkonzentration von NIST3_01 auf "1" gesetzt
+All Info  :
+Analytkonzentration von NIST3_01 auf "1" gesetzt
+
+Undo Redo : Konzentrationsmultiplikator von FA 18:2 omega-6 (LA) auf "2838" gesetzt
+Summary   : Konzentrationsmultiplikator von FA 18:2 omega-6 (LA) auf "2838" gesetzt
+All Info  :
+Konzentrationsmultiplikator von FA 18:2 omega-6 (LA) auf "2838" gesetzt
+
+Undo Redo : Konzentrationsmultiplikator von FA 18:3 omega-3 (ALA) auf "54" gesetzt
+Summary   : Konzentrationsmultiplikator von FA 18:3 omega-3 (ALA) auf "54" gesetzt
+All Info  :
+Konzentrationsmultiplikator von FA 18:3 omega-3 (ALA) auf "54" gesetzt
+
+Undo Redo : Normalisierungsmethode von FA 18:3 omega-3 (ALA) auf "Verhältnis zum Surrogatstandard FA 22:6 omega-3 (DHA) (Heavy)" gesetzt
+Summary   : Normalisierungsmethode von FA 18:3 omega-3 (ALA) auf "Verhältnis zum Surrogatstandard FA 22:6 omega-3 (DHA) (Heavy)" gesetzt
+All Info  :
+Normalisierungsmethode von FA 18:3 omega-3 (ALA) auf "Verhältnis zum Surrogatstandard FA 22:6 omega-3 (DHA) (Heavy)" gesetzt
+
+Undo Redo : Konzentrationsmultiplikator von FA 20:4 omega-6 (AA) auf "984" gesetzt
+Summary   : Konzentrationsmultiplikator von FA 20:4 omega-6 (AA) auf "984" gesetzt
+All Info  :
+Konzentrationsmultiplikator von FA 20:4 omega-6 (AA) auf "984" gesetzt
+
+Undo Redo : Konzentrationsmultiplikator von FA 22:6 omega-3 (DHA) auf "118" gesetzt
+Summary   : Konzentrationsmultiplikator von FA 22:6 omega-3 (DHA) auf "118" gesetzt
+All Info  :
+Konzentrationsmultiplikator von FA 22:6 omega-3 (DHA) auf "118" gesetzt
+

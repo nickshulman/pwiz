@@ -1,55 +1,55 @@
-Undo Redo : Peptide Settings changed
-Summary   : Settings > Peptide Settings changed
+Undo Redo : Paramètres des peptides : modification
+Summary   : Paramètres > Paramètres des peptides : modification
 All Info  :
-Peptide Settings changed
-Settings > Peptide Settings > Background proteome changed from "None" to "TubercuList_v2-6"
-Settings > Peptide Settings > Background proteome > Background proteome database path is "TubercuList_v2_6.protdb"
-Settings > Peptide Settings -- Filter > Exclude N-terminal AAs changed from "25" to "0"
-Settings > Peptide Settings -- Filter > Min length changed from "8" to "7"
-Settings > Peptide Settings -- Library > Libraries : "Mtb_proteome_library" was added
-Settings > Peptide Settings -- Library > Libraries > "Mtb_proteome_library" > Path is "Mtb_DirtyPeptides_QT_filtered_cons.sptxt"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(2) (C-term K)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Amino acid is "K"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopic mass is "8,014199"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Average mass is "7,941847"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(4) (C-term R)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Amino acid is "R"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Monoisotopic mass is "10,008269"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Average mass is "9,928665"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N is True
+Paramètres des peptides : modification
+Paramètres > Paramètres des peptides > Protéome de fond : valeur changée de "None" à "TubercuList_v2-6"
+Paramètres > Paramètres des peptides > Protéome de fond > Chemin de la base de données du protéome de fond : "TubercuList_v2_6.protdb"
+Paramètres > Paramètres des peptides -- Filtre > Exclure les AA N-terminaux : valeur changée de "25" à "0"
+Paramètres > Paramètres des peptides -- Filtre > Longueur min. : valeur changée de "8" à "7"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Mtb_proteome_library"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Mtb_proteome_library" > Chemin : "Mtb_DirtyPeptides_QT_filtered_cons.sptxt"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(2) (C-term K)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Acide aminé : "K"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse monoisotopique : "8,014199"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse moyenne : "7,941847"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(4) (C-term R)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Acide aminé : "R"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masse monoisotopique : "10,008269"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masse moyenne : "9,928665"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N : True
 
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Prediction > Collision energy changed from "None" to "SCIEX"
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "2", Slope = "0,049", Intercept = "-1" }
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "3", Slope = "0,048", Intercept = "-2" }
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "4", Slope = "0,05", Intercept = "-2" }
-Settings > Transition Settings -- Prediction > Collision energy > Step size is "3"
-Settings > Transition Settings -- Prediction > Collision energy > Step count is "3"
-Settings > Transition Settings -- Filter > Peptide Precursor charges changed from "2" to "2, 3"
-Settings > Transition Settings -- Filter > Peptide Ion charges changed from "1" to "1, 2"
-Settings > Transition Settings -- Filter > Product ion selection start changed from "m/z > precursor" to "ion 1"
-Settings > Transition Settings -- Filter > Product ion selection end changed from "3 ions" to "last ion"
-Settings > Transition Settings -- Filter > Special ions: removed all
-Settings > Transition Settings -- Filter > Precursor m/z exclusion window changed from "0" to "5"
-Settings > Transition Settings -- Library > Ion match tolerance changed from "0,5" m/z to "1" m/z
-Settings > Transition Settings -- Library > Product ions changed from "3" to "5"
-Settings > Transition Settings -- Library > Pick changed from "From filtered ion charges and types" to "From filtered product ions"
-Settings > Transition Settings -- Instrument > Min m/z changed from "50" to "300"
-Settings > Transition Settings -- Instrument > Max m/z changed from "1500" to "1250"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision : valeur changée de "Aucun" à "SCIEX"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "2", Pente = "0,049", Ordonnée à l'origine = "-1" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "3", Pente = "0,048", Ordonnée à l'origine = "-2" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "4", Pente = "0,05", Ordonnée à l'origine = "-2" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Taille du pas : "3"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Nombre de pas : "3"
+Paramètres > Paramètres des transitions -- Filtre > Charges des précurseurs de peptides : valeur changée de "2" à "2, 3"
+Paramètres > Paramètres des transitions -- Filtre > Charges des ions de peptides : valeur changée de "1" à "1, 2"
+Paramètres > Paramètres des transitions -- Filtre > Début de la sélection des ions produits : valeur changée de "m/z > précurseur" à "ion 1"
+Paramètres > Paramètres des transitions -- Filtre > Fin de la sélection des ions produits : valeur changée de "3 ions" à "dernier ion"
+Paramètres > Paramètres des transitions -- Filtre > Ions spéciaux : tout supprimé
+Paramètres > Paramètres des transitions -- Filtre > Fenêtre d'exclusion du m/z du précurseur : valeur changée de "0" à "5"
+Paramètres > Paramètres des transitions -- Bibliothèque > Tolérance de correspondance des ions : valeur changée de "0,5" m/z à "1" m/z
+Paramètres > Paramètres des transitions -- Bibliothèque > Ions produits : valeur changée de "3" à "5"
+Paramètres > Paramètres des transitions -- Bibliothèque > Sélection : valeur changée de "À partir des charges et types d'ions filtrés" à "À partir des ions produits filtrés"
+Paramètres > Paramètres des transitions -- Instrument > m/z min. : valeur changée de "50" à "300"
+Paramètres > Paramètres des transitions -- Instrument > m/z max. : valeur changée de "1500" à "1250"
 
-Undo Redo : Inserted 30 peptides
-Summary   : Inserted 30 peptides
+Undo Redo : 30 peptides insérés
+Summary   : 30 peptides insérés
 All Info  :
-Inserted 30 peptides
-Extra Info: Peptide Sequence	Protein Name	Protein Description
+30 peptides insérés
+Extra Info: Séquence peptidique	Nom de la protéine	Description de la protéine
 VTTSTGASYSYDR	Rv1812c_Rv1812c	
 VIGVPAMFAAGDVAAAR	Rv1812c_Rv1812c	
 ADLLAAAAPR	Rv1812c_Rv1812c	
@@ -82,45 +82,45 @@ LPDGNGIELC[+57]R	Rv3133c_devR
 TLLGLLSEGLTNK	Rv3133c_devR	
 		
 
-Undo Redo : Transition Settings -- Library > Minimum product ions changed to "3"
-Summary   : Settings > Transition Settings -- Library > Minimum product ions changed to "3"
+Undo Redo : Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "3"
+Summary   : Paramètres > Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "3"
 All Info  :
-Transition Settings -- Library > Minimum product ions changed to "3"
-Settings > Transition Settings -- Library > Minimum product ions changed from "0" to "3"
+Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "3"
+Paramètres > Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée de "0" à "3"
 
-Undo Redo : Transition Settings -- Library > Minimum product ions changed to "4"
-Summary   : Settings > Transition Settings -- Library > Minimum product ions changed to "4"
+Undo Redo : Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "4"
+Summary   : Paramètres > Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "4"
 All Info  :
-Transition Settings -- Library > Minimum product ions changed to "4"
-Settings > Transition Settings -- Library > Minimum product ions changed from "0" to "4"
+Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "4"
+Paramètres > Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée de "0" à "4"
 
-Undo Redo : Transition Settings -- Library > Minimum product ions changed to "5"
-Summary   : Settings > Transition Settings -- Library > Minimum product ions changed to "5"
+Undo Redo : Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "5"
+Summary   : Paramètres > Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "5"
 All Info  :
-Transition Settings -- Library > Minimum product ions changed to "5"
-Settings > Transition Settings -- Library > Minimum product ions changed from "0" to "5"
+Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée en "5"
+Paramètres > Paramètres des transitions -- Bibliothèque > Nb min. d'ions produits : valeur changée de "0" à "5"
 
-Undo Redo : Peptide Settings -- Library > Libraries : "Mtb_hDP_20140210" was added
-Summary   : Settings > Peptide Settings -- Library > Libraries : "Mtb_hDP_20140210" was added
+Undo Redo : Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Mtb_hDP_20140210"
+Summary   : Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Mtb_hDP_20140210"
 All Info  :
-Peptide Settings -- Library > Libraries : "Mtb_hDP_20140210" was added
-Settings > Peptide Settings -- Library > Libraries : "Mtb_hDP_20140210" was added
-Settings > Peptide Settings -- Library > Libraries > "Mtb_hDP_20140210" > Path is "Mtb_hDP_20140210.blib"
+Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Mtb_hDP_20140210"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Mtb_hDP_20140210"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Mtb_hDP_20140210" > Chemin : "Mtb_hDP_20140210.blib"
 
-Undo Redo : Transition Settings -- Prediction > Collision energy changed
-Summary   : Settings > Transition Settings -- Prediction > Collision energy changed
+Undo Redo : Paramètres des transitions -- Prédiction > Énergie de collision : modification
+Summary   : Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision : modification
 All Info  :
-Transition Settings -- Prediction > Collision energy changed
-Settings > Transition Settings -- Prediction > Collision energy > Step size changed from "3" to "2"
-Settings > Transition Settings -- Prediction > Collision energy > Step count changed from "3" to "5"
+Paramètres des transitions -- Prédiction > Énergie de collision : modification
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Taille du pas : valeur changée de "3" à "2"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Nombre de pas : valeur changée de "3" à "5"
 
-Undo Redo : Imported a transition list from the clipboard
-Summary   : Imported a transition list from the clipboard
+Undo Redo : Liste de transitions importée depuis le Presse-papiers
+Summary   : Liste de transitions importée depuis le Presse-papiers
 All Info  :
-Imported a transition list from the clipboard
-Extra Info: 143 transitions added
-Associate Proteins enabled
-Columns identified as 'Protein Name';'Peptide Modified Sequence';'Precursor m/z';'Product m/z'
+Liste de transitions importée depuis le Presse-papiers
+Extra Info: 143 transitions ajoutées
+Association des protéines activée
+Colonnes identifiées comme 'Nom de la protéine';'Séquence modifiée du peptide';'m/z du précurseur';'m/z du produit'
 Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1217,530841
 Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1116,483162
 Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1029,451134
@@ -265,73 +265,73 @@ Rv3133c_devR	TLLGLLSEGLTNK	683,905216	869,481822
 Rv3133c_devR	TLLGLLSEGLTNK	683,905216	756,397758
 Rv3133c_devR	TLLGLLSEGLTNK	683,905216	540,323136
 
-Undo Redo : Imported results from 4 files
-Summary   : Imported results from 4 files
+Undo Redo : Résultats importés depuis 4 fichiers
+Summary   : Résultats importés depuis 4 fichiers
 All Info  :
-Imported results from 4 files
-Import results settings > File names : contains "CEO_1.wiff"
-Import results settings > File names : contains "CEO_2.wiff"
-Import results settings > File names : contains "CEO_3.wiff"
-Import results settings > File names : contains "CEO_4.wiff"
-Import results settings > Add one new replicate is True
-Import results settings > Replicate name is "CEO"
-Import results settings > Optimizing is "Collision Energy"
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis 4 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "CEO_1.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CEO_2.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CEO_3.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CEO_4.wiff"
+Paramètres d'importation des résultats > Ajouter un nouveau réplicat : True
+Paramètres d'importation des résultats > Nom du réplicat : "CEO"
+Paramètres d'importation des résultats > Optimisation : "Énergie de collision"
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "CEO_1.wiff",
     "CEO_2.wiff",
     "CEO_3.wiff",
     "CEO_4.wiff"
 ],
-Add one new replicate = True,
-Replicate name = "CEO",
-Optimizing = "Collision Energy",
-Files to import simultaneously = "Many"
+Ajouter un nouveau réplicat = True,
+Nom du réplicat = "CEO",
+Optimisation = "Énergie de collision",
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Imported results from 2 files
-Summary   : Imported results from 2 files
+Undo Redo : Résultats importés depuis 2 fichiers
+Summary   : Résultats importés depuis 2 fichiers
 All Info  :
-Imported results from 2 files
-Import results settings > File names : contains "CE_plus10.wiff"
-Import results settings > File names : contains "CE_minus10.wiff"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis 2 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_plus10.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_minus10.wiff"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "CE_plus10.wiff",
     "CE_minus10.wiff"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Prediction > Collision energy changed from "SCIEX" to "SRMcourse_20140211_Parameters_custom-CE-equation"
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "2", Slope = "0,0239", Intercept = "9,2348" }
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "3", Slope = "0,057", Intercept = "-8,077" }
-Settings > Transition Settings -- Instrument > Method match tolerance m/z changed from "0,055" to "0,01"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision : valeur changée de "SCIEX" à "SRMcourse_20140211_Parameters_custom-CE-equation"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "2", Pente = "0,0239", Ordonnée à l'origine = "9,2348" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "3", Pente = "0,057", Ordonnée à l'origine = "-8,077" }
+Paramètres > Paramètres des transitions -- Instrument > Tolérance de correspondance avec la méthode (m/z) : valeur changée de "0,055" à "0,01"
 
-Undo Redo : Managed results
-Summary   : Managed results
+Undo Redo : Gestion des résultats
+Summary   : Gestion des résultats
 All Info  :
-Managed results
-Removed all replicates
+Gestion des résultats
+Tous les réplicats supprimés
 
-Undo Redo : Imported results from 5 files
-Summary   : Imported results from 5 files
+Undo Redo : Résultats importés depuis 5 fichiers
+Summary   : Résultats importés depuis 5 fichiers
 All Info  :
-Imported results from 5 files
-Import results settings > File names : contains "unscheduled_dwell10ms.wiff"
-Import results settings > File names : contains "unscheduled_dwell20ms.wiff"
-Import results settings > File names : contains "unscheduled_dwell40ms.wiff"
-Import results settings > File names : contains "unscheduled_dwell60ms.wiff"
-Import results settings > File names : contains "unscheduled_dwell100ms.wiff"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis 5 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "unscheduled_dwell10ms.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "unscheduled_dwell20ms.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "unscheduled_dwell40ms.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "unscheduled_dwell60ms.wiff"
+Paramètres d'importation des résultats > Noms des fichiers : contient "unscheduled_dwell100ms.wiff"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "unscheduled_dwell10ms.wiff",
     "unscheduled_dwell20ms.wiff",
@@ -339,6 +339,6 @@ Extra Info: File names =
     "unscheduled_dwell60ms.wiff",
     "unscheduled_dwell100ms.wiff"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup"
 

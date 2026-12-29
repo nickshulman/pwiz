@@ -1,0 +1,407 @@
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se quitaron todas las réplicas
+
+Undo Redo : Se importaron resultados de 15 archivos
+Summary   : Se importaron resultados de 15 archivos
+All Info  :
+Se importaron resultados de 15 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0001.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0002.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0003.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0004.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0005.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0006.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0007.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0008.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0009.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0010.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0011.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0012.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0013.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0014.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0015.mzML"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "Unrefined"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "worm_0001.mzML",
+    "worm_0002.mzML",
+    "worm_0003.mzML",
+    "worm_0004.mzML",
+    "worm_0005.mzML",
+    "worm_0006.mzML",
+    "worm_0007.mzML",
+    "worm_0008.mzML",
+    "worm_0009.mzML",
+    "worm_0010.mzML",
+    "worm_0011.mzML",
+    "worm_0012.mzML",
+    "worm_0013.mzML",
+    "worm_0014.mzML",
+    "worm_0015.mzML"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "Unrefined",
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se importaron resultados de 24 archivos
+Summary   : Se importaron resultados de 24 archivos
+All Info  :
+Se importaron resultados de 24 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0016.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0017.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0018.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0019.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0020.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0021.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0022.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0023.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0024.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0025.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0026.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0027.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0028.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0029.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0030.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0031.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0032.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0033.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0034.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0035.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0036.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0037.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0038.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "worm_0039.mzML"
+Configuración de importación de resultados > Nombre de réplica es "Unrefined"
+Configuración de importación de resultados > Agregar archivos a una réplica existente es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "worm_0016.mzML",
+    "worm_0017.mzML",
+    "worm_0018.mzML",
+    "worm_0019.mzML",
+    "worm_0020.mzML",
+    "worm_0021.mzML",
+    "worm_0022.mzML",
+    "worm_0023.mzML",
+    "worm_0024.mzML",
+    "worm_0025.mzML",
+    "worm_0026.mzML",
+    "worm_0027.mzML",
+    "worm_0028.mzML",
+    "worm_0029.mzML",
+    "worm_0030.mzML",
+    "worm_0031.mzML",
+    "worm_0032.mzML",
+    "worm_0033.mzML",
+    "worm_0034.mzML",
+    "worm_0035.mzML",
+    "worm_0036.mzML",
+    "worm_0037.mzML",
+    "worm_0038.mzML",
+    "worm_0039.mzML"
+],
+Nombre de réplica = "Unrefined",
+Agregar archivos a una réplica existente = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se eliminó la diana peptides1 > YLGAYLLATLGGNASPSAQDVLK
+Summary   : Se eliminó la diana peptides1 > YLGAYLLATLGGNASPSAQDVLK
+All Info  :
+Se eliminó la diana peptides1 > YLGAYLLATLGGNASPSAQDVLK
+
+Undo Redo : Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "WormUnrefined"
+Summary   : Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "WormUnrefined"
+All Info  :
+Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "WormUnrefined"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención se cambió de "None" a "WormUnrefined"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calculadora es "SSRCalc 3.0 (300A)"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Ventana de tiempo es "15,7657"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Regresión > Pendiente es "1,5287454814455765"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Regresión > Ordenada en el origen es "2,4923343987967783"
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Calcular regresión automáticamente es False
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VLEAGGLDC[+57.021464]DMENANSVVDALK", Tiempo de retención = "63,782966613769531" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "WNTENQLGTVIEVNEQFGR", Tiempo de retención = "66,264732360839844" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VTLDSLYAPHAGK", Tiempo de retención = "36,489315032958984" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LDWALPTAR", Tiempo de retención = "50,241500854492188" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VTADVGVTSAPVINAAGVFSR", Tiempo de retención = "58,491748809814453" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "DGWLIGAAATFDSSSNK", Tiempo de retención = "60,198017120361328" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VASNVEVGTQLGWK", Tiempo de retención = "44,1672019958496" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VGGNGADYALATK", Tiempo de retención = "26,685182571411133" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VNSSSQVAVAATHSLSPALK", Tiempo de retención = "39,6108169555664" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GYSFTTTAER", Tiempo de retención = "29,353799819946289" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SYELPDGQVITVGNER", Tiempo de retención = "52,3012351989746" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "EITALAPSTMK", Tiempo de retención = "35,898166656494141" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LC[+57.021464]YVALDFEQEMATAASSSSLEK", Tiempo de retención = "72,4520034790039" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AGFAGDDAPR", Tiempo de retención = "20,364599227905273" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AVFPSIVGRPR", Tiempo de retención = "37,576416015625" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "MTLLEEELER", Tiempo de retención = "54,367717742919922" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LAMVEADLER", Tiempo de retención = "41,9283332824707" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "IVELEEELR", Tiempo de retención = "44,5607681274414" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "HITIFSPEGR", Tiempo de retención = "33,8763313293457" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ELYDEVAEALR", Tiempo de retención = "59,773632049560547" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NFDLSPGVLR", Tiempo de retención = "40,067832946777344" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "QLPQSGLLLVTGPHK", Tiempo de retención = "47,2397346496582" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "IGQAFVIATSLK", Tiempo de retención = "53,0170669555664" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FLFGYLGTR", Tiempo de retención = "61,822517395019531" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NDYVC[+57.021464]DGEPDC[+57.021464]R", Tiempo de retención = "24,5976676940918" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FSGNGNSDQSADVILR", Tiempo de retención = "37,602798461914062" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VVSQGDNIVLK", Tiempo de retención = "31,0259838104248" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VTGDPSAVISWTK", Tiempo de retención = "47,923381805419922" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NGLVSEIQFSSEDAEWSK", Tiempo de retención = "59,6649513244629" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VQQTDSQNAHAVFYLR", Tiempo de retención = "37,5485496520996" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ALFFYEAER", Tiempo de retención = "53,432449340820312" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LNQVNVVSEYK", Tiempo de retención = "34,568531036376953" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "TMEGDC[+57.021464]EVAYTIVQEGEK", Tiempo de retención = "53,366767883300781" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "KESYSVYIYR", Tiempo de retención = "33,905433654785156" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AMSIMNSFVNDVFER", Tiempo de retención = "62,034782409667969" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LEAYENNYIC[+57.021464]R", Tiempo de retención = "36,3798828125" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VNNDVWDALGNQDFVR", Tiempo de retención = "62,887016296386719" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "EIWSFGSGYGGNSLLGK", Tiempo de retención = "64,136871337890625" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LYAINPEAGFFGVAPGTSNK", Tiempo de retención = "63,862983703613281" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SEATAAAEFTGK", Tiempo de retención = "28,865867614746094" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LDGEQEIGVETPIGTVPAK", Tiempo de retención = "49,653518676757812" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FLDEQVGEDLPEPVR", Tiempo de retención = "53,042366027832031" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ISGQVSPAFYGVVQAVK", Tiempo de retención = "56,1754150390625" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "IIGEYC[+57.021464]GLC[+57.021464]K", Tiempo de retención = "35,470432281494141" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AILTDYFASK", Tiempo de retención = "51,8763656616211" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LIVTVGEPLQVK", Tiempo de retención = "50,6995849609375" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NIYIEVVEPSR", Tiempo de retención = "47,249683380126953" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "EDQIDFLEER", Tiempo de retención = "49,650917053222656" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NPDDISNEEYAEFYK", Tiempo de retención = "47,585700988769531" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "DVVAASAFVER", Tiempo de retención = "42,6260986328125" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "IVLNSFSNGEWGK", Tiempo de retención = "50,987518310546875" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NGDISFHFNPR", Tiempo de retención = "38,36090087890625" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NSLAANEWGNEER", Tiempo de retención = "32,7248306274414" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VHMVAIDIFTSK", Tiempo de retención = "57,859916687011719" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LPDTELGQQIR", Tiempo de retención = "38,122867584228516" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SPGSDTYIIFGEAK", Tiempo de retención = "51,3842658996582" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AFASAGDGLVELR", Tiempo de retención = "49,168384552001953" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GVTIVDKDEEFTK", Tiempo de retención = "32,464324951171875" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "TLNPTC[+57.021464]TGTSVIALQYK", Tiempo de retención = "49,3599853515625" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ALHGYLTSLLYAK", Tiempo de retención = "55,124099731445312" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VDATEGVVLGK", Tiempo de retención = "32,391883850097656" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NVESFYPYVEVVFNIR", Tiempo de retención = "67,46197509765625" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GLSATDLGVVASQAALK", Tiempo de retención = "55,766807556152344" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SGLQIAVNGLVK", Tiempo de retención = "51,1222152709961" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LPFESIQAINLEGK", Tiempo de retención = "59,994834899902344" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FQVLHQYTGNALEASK", Tiempo de retención = "40,211849212646484" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "YAVSSAIAASGIPALLQAR", Tiempo de retención = "68,8909683227539" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GHVIDQVAEVPLVVSDKVESFR", Tiempo de retención = "61,1251335144043" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LGPVVIYGQDAEC[+57.021464]AR", Tiempo de retención = "44,2327003479004" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "QIVSSTGALSLGQVPK", Tiempo de retención = "47,347282409667969" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GVQIHLPVDFVIADK", Tiempo de retención = "61,619968414306641" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "IFAAAIQR", Tiempo de retención = "32,153816223144531" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LPTVAAIIYR", Tiempo de retención = "55,574798583984375" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ALGC[+57.021464]LSQLIWAR", Tiempo de retención = "66,392448425292969" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ALVFDTWNGPLEVR", Tiempo de retención = "66,75579833984375" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FWEVISDEHGIQPDGTFK", Tiempo de retención = "56,774185180664062" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GHYTEGAELVDNVLDVIR", Tiempo de retención = "70,022468566894531" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LHFFMPGFAPLSAK", Tiempo de retención = "63,638832092285156" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "NSSYFVEWIPNNVK", Tiempo de retención = "61,684150695800781" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "MAATFVGNSTAIQELFK", Tiempo de retención = "63,565265655517578" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "TSGTVSGFDYSAANK", Tiempo de retención = "31,999799728393555" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LALDVEIATYR", Tiempo de retención = "57,557533264160156" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GSFANFGAVELGTVAAK", Tiempo de retención = "58,548782348632812" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GGAVAIGHPLGMSGLR", Tiempo de retención = "42,5939826965332" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "YLIQETLVDIEK", Tiempo de retención = "61,5980339050293" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "QAGGFVDDVSALVAK", Tiempo de retención = "50,928184509277344" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LQIITVIEDLK", Tiempo de retención = "72,476303100585938" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SEDDFLNALK", Tiempo de retención = "54,328681945800781" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "DSIAKEFPILTGFFKNEK", Tiempo de retención = "72,1143035888672" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VASQPHLITSLVSR", Tiempo de retención = "42,579265594482422" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AVINMLQVNILK", Tiempo de retención = "64,8378219604492" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SDNQEPTFSFTNVER", Tiempo de retención = "48,892917633056641" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "EQDDEPTEQVAIVER", Tiempo de retención = "36,651016235351562" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VLIADDIEQEC[+57.021464]VDILK", Tiempo de retención = "65,854751586914062" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GMLLGQLPC[+57.021464]LK", Tiempo de retención = "59,7459487915039" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ISQWTNAIADAQSEVEMLR", Tiempo de retención = "66,4744186401367" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VGLTQMVEQAVK", Tiempo de retención = "43,918632507324219" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FLLTPVAIAAGR", Tiempo de retención = "59,535465240478516" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "IGSIANVFNDLLSGGR", Tiempo de retención = "72,443984985351562" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "TGFDFVNNLIDAMVQR", Tiempo de retención = "72,349868774414062" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ALQLEYFFTSGEDEVK", Tiempo de retención = "68,1234130859375" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FDVDLDQC[+57.021464]GTMILDALIK", Tiempo de retención = "71,8396530151367" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SPYLYPLYGLGELPQGFAR", Tiempo de retención = "72,8489990234375" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LIESNDTVVFPEGVTFTVK", Tiempo de retención = "63,962966918945312" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SVYAHFPINVTLQDGNR", Tiempo de retención = "50,886283874511719" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FSIQYGSGSC[+57.021464]NGYLGK", Tiempo de retención = "45,931941986083984" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VTVVDDQSVILK", Tiempo de retención = "42,388984680175781" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ARPEYMLPVNFYGK", Tiempo de retención = "51,653068542480469" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SQVTIEYESR", Tiempo de retención = "27,600749969482422" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VSIWEKPWENFK", Tiempo de retención = "54,9279670715332" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VGLTNYAAAYATGLLLAR", Tiempo de retención = "72,431266784667969" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FLAAGLNADNLVATYQK", Tiempo de retención = "57,222251892089844" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "QFNFTAITAGSSAFGR", Tiempo de retención = "47,177284240722656" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "THPNIEGVSNLEVIK", Tiempo de retención = "42,944950103759766" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "TFEIGVLNLETIFPK", Tiempo de retención = "72,848030090332031" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "SIFEITSFTDELC[+57.021464]NLR", Tiempo de retención = "61,016216278076172" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VVGLYFSASWC[+57.021464]PPC[+57.021464]R", Tiempo de retención = "56,8641014099121" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LALVSEFTQETASVIFGGEIK", Tiempo de retención = "72,543563842773438" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "DQTAVFVQAGAQDVEK", Tiempo de retención = "43,735500335693359" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LAQIPAGFANFPAGVR", Tiempo de retención = "59,3487319946289" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VPITDNTIVEQSLGK", Tiempo de retención = "48,7998161315918" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LGANSLLDLVIFGR", Tiempo de retención = "71,9197006225586" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "YNVLFITDEVQSGLGR", Tiempo de retención = "68,033432006835938" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ILAAGGEIITLDQLALK", Tiempo de retención = "69,4173049926758" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GILLFGPPGTGK", Tiempo de retención = "56,369499206542969" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VSDQYAEFITPAAADEFR", Tiempo de retención = "59,920166015625" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GFITVNEPITDEDSLELALNVEK", Tiempo de retención = "71,8601837158203" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "EETYEYLFDKEFLLVR", Tiempo de retención = "72,929946899414062" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FLIDLASGGTAAAVSK", Tiempo de retención = "46,594600677490234" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AVLVDLEPGTMDSVR", Tiempo de retención = "54,2030029296875" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "YDANNIYLAANYGETR", Tiempo de retención = "47,722759246826172" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VAADWADFQK", Tiempo de retención = "42,564056396484375" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "VNQIGSVTESIEAAK", Tiempo de retención = "44,468299865722656" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "DIDDFMMALDGSENK", Tiempo de retención = "49,224151611328125" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "TISEVIAQGK", Tiempo de retención = "29,824501037597656" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LSAGGSTTAFEEAIGK", Tiempo de retención = "47,6387825012207" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "ILAAELR", Tiempo de retención = "30,542366027832031" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "FPQFSEIVK", Tiempo de retención = "52,675716400146484" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LSADEADELLK", Tiempo de retención = "46,2990493774414" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "LVQAFQFVEK", Tiempo de retención = "50,508518218994141" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "QITINDLPVGR", Tiempo de retención = "47,40118408203125" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GLFIIDPSQNLR", Tiempo de retención = "61,262233734130859" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "EQGTYADFYEGLK", Tiempo de retención = "50,425285339355469" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "AVVQVFEGTSGIDAK", Tiempo de retención = "46,594600677490234" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "EIFNLYDEELDGK", Tiempo de retención = "58,3353500366211" }
+Configuración > Configuración de péptidos -- Predicción > Predictor de tiempo de retención > Péptidos medidos : contiene { Secuencia modificada = "GPPVLAEDFLDINGQPINPWSR", Tiempo de retención = "72,799964904785156" }
+
+Undo Redo : Se eliminó la diana peptides1 > VLEAGGLDCDMENANSVVDALK
+Summary   : Se eliminó la diana peptides1 > VLEAGGLDCDMENANSVVDALK
+All Info  :
+Se eliminó la diana peptides1 > VLEAGGLDCDMENANSVVDALK
+
+Undo Redo : Se eliminó la diana peptides1 > WNTENQLGTVIEVNEQFGR
+Summary   : Se eliminó la diana peptides1 > WNTENQLGTVIEVNEQFGR
+All Info  :
+Se eliminó la diana peptides1 > WNTENQLGTVIEVNEQFGR
+
+Undo Redo : Se eliminaron 18 dianas
+Summary   : Se eliminaron 18 dianas
+All Info  :
+Se eliminaron 18 dianas
+Dianas > peptides1 > VTLDSLYAPHAGK > 686,3670++ : se quitó L [y11] - 1171,6106+ (rango 7)
+Dianas > peptides1 > VTLDSLYAPHAGK > 686,3670++ : se quitó D [y10] - 1058,5265+ (rango 5)
+Dianas > peptides1 > VTLDSLYAPHAGK > 686,3670++ : se quitó S [y9] - 943,4996+ (rango 4)
+Dianas > peptides1 > VTLDSLYAPHAGK > 686,3670++ : se quitó L [y8] - 856,4676+ (rango 6)
+Dianas > peptides1 > VTLDSLYAPHAGK > 686,3670++ : se quitó H [y4] - 412,2303+ (rango 8)
+Dianas > peptides1 > VTLDSLYAPHAGK > 686,3670++ : se quitó A [y3] - 275,1714+ (rango 9)
+Dianas > peptides1 > LDWALPTAR > 521,7876++ : se quitó W [y7] - 814,4570+ (rango 3)
+Dianas > peptides1 > LDWALPTAR > 521,7876++ : se quitó T [y3] - 347,2037+ (rango 5)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó V [y15] - 1488,8169+ (rango 11)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó A [y12] - 1201,6688+ (rango 3)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó V [y10] - 1033,5789+
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó I [y9] - 934,5105+ (rango 8)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó N [y8] - 821,4264+ (rango 5)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó A [y7] - 707,3835+ (rango 9)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó A [y6] - 636,3464+ (rango 10)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó G [y5] - 565,3093+ (rango 7)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó V [y4] - 508,2878+ (rango 12)
+Dianas > peptides1 > VTADVGVTSAPVINAAGVFSR > 1016,0471++ : se quitó F [y3] - 409,2194+ (rango 6)
+
+Undo Redo : Dianas refinadas
+Summary   : Dianas refinadas
+All Info  :
+Dianas refinadas
+Configuración avanzada de refinamiento > Rango máx. de pico de transición es "3"
+Configuración avanzada de refinamiento > Preferir iones producto más grandes es True
+Configuración avanzada de refinamiento > Quitar nodos sin resultados es True
+Configuración avanzada de refinamiento > Valor de r deseado para la regresión lineal es "0,95"
+Configuración avanzada de refinamiento > dotp mín. es "0,8"
+Extra Info: Rango máx. de pico de transición = "3",
+Preferir iones producto más grandes = True,
+Quitar nodos sin resultados = True,
+Valor de r deseado para la regresión lineal = "0,95",
+dotp mín. = "0,8"
+
+Undo Redo : Dianas refinadas
+Summary   : Dianas refinadas
+All Info  :
+Dianas refinadas
+Configuración avanzada de refinamiento > Rango máx. de pico de transición es "6"
+Configuración avanzada de refinamiento > Quitar nodos sin resultados es True
+Configuración avanzada de refinamiento > Valor de r deseado para la regresión lineal es "0,9"
+Configuración avanzada de refinamiento > dotp mín. es "0,712"
+Extra Info: Rango máx. de pico de transición = "6",
+Quitar nodos sin resultados = True,
+Valor de r deseado para la regresión lineal = "0,9",
+dotp mín. = "0,712"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se quitaron todas las réplicas
+
+Undo Redo : Se importaron resultados de 4 archivos
+Summary   : Se importaron resultados de 4 archivos
+All Info  :
+Se importaron resultados de 4 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "Unscheduled_REP01_0001.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Unscheduled_REP01_0002.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Unscheduled_REP02_0001.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Unscheduled_REP02_0002.mzML"
+Configuración de importación de resultados > Agregar réplicas de varias inyecciones en directorios es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "Unscheduled_REP01_0001.mzML",
+    "Unscheduled_REP01_0002.mzML",
+    "Unscheduled_REP02_0001.mzML",
+    "Unscheduled_REP02_0002.mzML"
+],
+Agregar réplicas de varias inyecciones en directorios = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se quitaron los resultados faltantes
+Summary   : Se quitaron los resultados faltantes
+All Info  :
+Se quitaron los resultados faltantes
+
+Undo Redo : Configuración de péptidos -- Predicción > Ventana de tiempo se cambió a "4"
+Summary   : Configuración > Configuración de péptidos -- Predicción > Ventana de tiempo se cambió a "4"
+All Info  :
+Configuración de péptidos -- Predicción > Ventana de tiempo se cambió a "4"
+Configuración > Configuración de péptidos -- Predicción > Ventana de tiempo se cambió de "2" a "4"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se quitaron todas las réplicas
+
+Undo Redo : Se importaron resultados de 5 archivos
+Summary   : Se importaron resultados de 5 archivos
+All Info  :
+Se importaron resultados de 5 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "Scheduled_REP01.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Scheduled_REP02.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Scheduled_REP03.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Scheduled_REP04.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Scheduled_REP05.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Configuración de importación de resultados > Prefijo quitado es "Scheduled_REP0"
+Extra Info: Nombres de archivo = 
+[
+    "Scheduled_REP01.mzML",
+    "Scheduled_REP02.mzML",
+    "Scheduled_REP03.mzML",
+    "Scheduled_REP04.mzML",
+    "Scheduled_REP05.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos",
+Prefijo quitado = "Scheduled_REP0"
+
+Undo Redo : Se quitaron los resultados faltantes
+Summary   : Se quitaron los resultados faltantes
+All Info  :
+Se quitaron los resultados faltantes
+

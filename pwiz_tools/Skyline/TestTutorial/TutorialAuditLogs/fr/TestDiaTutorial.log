@@ -1,155 +1,155 @@
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Filter > Ion types changed from "y" to "y, p"
-Settings > Transition Settings -- Filter > Molecule Ion types changed from "f" to "f, p"
-Settings > Transition Settings -- Filter > Use DIA precursor window for exlucison changed from False to True
-Settings > Transition Settings -- Full-Scan > Acquisition method changed from "None" to "DIA"
-Settings > Transition Settings -- Full-Scan > Isolation scheme changed from Missing to "500 to 900 by 20"
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "500,477375", End = "520,48647" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "520,48647", End = "540,495565" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "540,495565", End = "560,50466" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "560,50466", End = "580,513755" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "580,513755", End = "600,52285" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "600,52285", End = "620,531945" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "620,531945", End = "640,54104" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "640,54104", End = "660,550135" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "660,550135", End = "680,55923" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "680,55923", End = "700,568325" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "700,568325", End = "720,57742" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "720,57742", End = "740,586515" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "740,586515", End = "760,59561" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "760,59561", End = "780,604705" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "780,604705", End = "800,6138" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "800,6138", End = "820,622895" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "820,622895", End = "840,63199" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "840,63199", End = "860,641085" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "860,641085", End = "880,65018" }
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows : contains { Start = "880,65018", End = "900,659275" }
-Settings > Transition Settings -- Full-Scan > Product mass analyzer changed from "None" to "Centroided"
-Settings > Transition Settings -- Full-Scan > Mass accuracy changed from Missing to "20"
-Settings > Transition Settings -- Full-Scan > Isotope peaks included changed from "None" to "Count"
-Settings > Transition Settings -- Full-Scan > Peaks changed from Missing to "3"
-Settings > Transition Settings -- Full-Scan > Precursor mass analyzer changed from "None" to "Centroided"
-Settings > Transition Settings -- Full-Scan > Mass accuracy changed from Missing to "20"
-Settings > Transition Settings -- Full-Scan > Isotope labeling enrichment changed from Missing to "Default"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions : valeur changée de "y" à "y, p"
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions de molécules : valeur changée de "f" à "f, p"
+Paramètres > Paramètres des transitions -- Filtre > Utiliser la fenêtre de précurseurs DIA pour l'exclusion : valeur changée de False à True
+Paramètres > Paramètres des transitions -- Balayage complet > Méthode d'acquisition : valeur changée de "Aucun" à "DIA"
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement : valeur changée de Manquants à "500 to 900 by 20"
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "500,477375", Fin = "520,48647" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "520,48647", Fin = "540,495565" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "540,495565", Fin = "560,50466" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "560,50466", Fin = "580,513755" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "580,513755", Fin = "600,52285" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "600,52285", Fin = "620,531945" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "620,531945", Fin = "640,54104" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "640,54104", Fin = "660,550135" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "660,550135", Fin = "680,55923" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "680,55923", Fin = "700,568325" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "700,568325", Fin = "720,57742" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "720,57742", Fin = "740,586515" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "740,586515", Fin = "760,59561" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "760,59561", Fin = "780,604705" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "780,604705", Fin = "800,6138" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "800,6138", Fin = "820,622895" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "820,622895", Fin = "840,63199" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "840,63199", Fin = "860,641085" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "860,641085", Fin = "880,65018" }
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "880,65018", Fin = "900,659275" }
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du produit : valeur changée de "Aucun" à "Centroïde"
+Paramètres > Paramètres des transitions -- Balayage complet > Exactitude de masse : valeur changée de Manquants à "20"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics isotopiques inclus : valeur changée de "Aucun" à "Nombre"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics : valeur changée de Manquants à "3"
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du précurseur : valeur changée de "Aucun" à "Centroïde"
+Paramètres > Paramètres des transitions -- Balayage complet > Exactitude de masse : valeur changée de Manquants à "20"
+Paramètres > Paramètres des transitions -- Balayage complet > Enrichissement du marquage isotopique : valeur changée de Manquants à "Par défaut"
 
-Undo Redo : Added spectral library "DIA-tutorial"
-Summary   : Added spectral library "DIA-tutorial"
+Undo Redo : Bibliothèque spectrale "DIA-tutorial" ajoutée
+Summary   : Bibliothèque spectrale "DIA-tutorial" ajoutée
 All Info  :
-Added spectral library "DIA-tutorial"
-Build Spectral Library > Search files : contains { File = "interact-20130311_DDA_Pit01.pep.xml", Score type = "PeptideProphet confidence", Score threshold = "0,95" }
-Build Spectral Library > iRT standard peptides is None
-Build Spectral Library > Include ambiguous matches is False
-Build Spectral Library > Filter for document peptides is False
-Build Spectral Library > Workflow is "DIA"
-Build Spectral Library > Input File Type is "Search results (build library directly)"
-Extra Info: Search files = 
+Bibliothèque spectrale "DIA-tutorial" ajoutée
+Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "interact-20130311_DDA_Pit01.pep.xml", Type de score = "Confiance de PeptideProphet", Seuil de score = "0,95" }
+Créer une bibliothèque spectrale > Peptides standards iRT : Aucun
+Créer une bibliothèque spectrale > Inclure les correspondances ambiguës : False
+Créer une bibliothèque spectrale > Filtrer sur les peptides du document : False
+Créer une bibliothèque spectrale > Flux de travail : "DIA"
+Créer une bibliothèque spectrale > Type de fichier d'entrée : "Résultats de recherche (création directe de la bibliothèque)"
+Extra Info: Fichiers de recherche = 
 [
     {
-        File = "interact-20130311_DDA_Pit01.pep.xml",
-        Score type = "PeptideProphet confidence",
-        Score threshold = "0,95"
+        Fichier = "interact-20130311_DDA_Pit01.pep.xml",
+        Type de score = "Confiance de PeptideProphet",
+        Seuil de score = "0,95"
     }
 ],
-iRT standard peptides = None,
-Include ambiguous matches = False,
-Filter for document peptides = False,
-Workflow = "DIA",
-Input File Type = "Search results (build library directly)"
+Peptides standards iRT = Aucun,
+Inclure les correspondances ambiguës = False,
+Filtrer sur les peptides du document = False,
+Flux de travail = "DIA",
+Type de fichier d'entrée = "Résultats de recherche (création directe de la bibliothèque)"
 
-Undo Redo : Imported a peptide search
-Summary   : Imported a peptide search
+Undo Redo : Recherche de peptides importée
+Summary   : Recherche de peptides importée
 All Info  :
-Imported a peptide search
-Import Peptide Search > Extract Chromatograms > Found results files is Empty
-Import Peptide Search > Extract Chromatograms > Files to import simultaneously is "Many"
-Import Peptide Search > Configure Transition Settings > Precursor charges is "2, 3"
-Import Peptide Search > Configure Transition Settings > Ion charges is "1, 2"
-Import Peptide Search > Configure Transition Settings > Ion types is "y, b, p"
-Import Peptide Search > Configure Transition Settings > Ion match tolerance is "0,05" m/z
-Import Peptide Search > Configure Transition Settings > Pick min product ions is "6"
-Import Peptide Search > Configure Transition Settings > Pick product ions is "6"
-Import Peptide Search > Configure Transition Settings > Product ion selection start is "ion 3"
-Import Peptide Search > Configure Transition Settings > Product ion selection end is "last ion"
-Import Peptide Search > Configure Transition Settings > Max ion m/z is "2000"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme is "500 to 900 by 20"
-Import Peptide Search > Configure Full-Scan Settings > Isotope labeling enrichment is "Default"
-Import Peptide Search > Import FASTA > FASTA file is "pituitary_database.fasta"
-Import Peptide Search > Associate Proteins > Group proteins is False
-Import Peptide Search > Associate Proteins > Find minimal protein list is False
-Import Peptide Search > Associate Proteins > Remove subset proteins is False
-Import Peptide Search > Associate Proteins > Shared peptides option is "Duplicated between proteins"
-Import Peptide Search > Associate Proteins > Min peptides per protein is "1"
-Import Peptide Search > Associate Proteins > Proteins mapped is "6"
-Import Peptide Search > Associate Proteins > Peptides mapped is "21"
-Import Peptide Search > Associate Proteins > Protein targets is "6"
-Import Peptide Search > Associate Proteins > Peptide targets is "21"
-Extra Info: Extract Chromatograms = 
+Recherche de peptides importée
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : Vide
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers à importer simultanément : "Beaucoup"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des précurseurs : "2, 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des ions : "1, 2"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Types d'ions : "y, b, p"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Tolérance de correspondance des ions : "0,05" m/z
+Importer une recherche de peptides > Configurer les paramètres des transitions > Nb min. d'ions produits à sélectionner : "6"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Sélectionner les ions produits : "6"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Début de la sélection des ions produits : "ion 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Fin de la sélection des ions produits : "dernier ion"
+Importer une recherche de peptides > Configurer les paramètres des transitions > m/z max. des ions : "2000"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement : "500 to 900 by 20"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Enrichissement du marquage isotopique : "Par défaut"
+Importer une recherche de peptides > Importer un fichier FASTA > Fichier FASTA : "pituitary_database.fasta"
+Importer une recherche de peptides > Associer les protéines > Grouper les protéines : False
+Importer une recherche de peptides > Associer les protéines > Trouver la liste minimale de protéines : False
+Importer une recherche de peptides > Associer les protéines > Supprimer les protéines sous-ensembles : False
+Importer une recherche de peptides > Associer les protéines > Option des peptides partagés : "Dupliqués entre les protéines"
+Importer une recherche de peptides > Associer les protéines > Nb min. de peptides par protéine : "1"
+Importer une recherche de peptides > Associer les protéines > Protéines associées : "6"
+Importer une recherche de peptides > Associer les protéines > Peptides associés : "21"
+Importer une recherche de peptides > Associer les protéines > Protéines cibles : "6"
+Importer une recherche de peptides > Associer les protéines > Peptides cibles : "21"
+Extra Info: Extraire les chromatogrammes = 
 {
-    Found results files = Empty,
-    Files to import simultaneously = "Many"
+    Fichiers de résultats trouvés = Vide,
+    Fichiers à importer simultanément = "Beaucoup"
 },
-Configure Transition Settings = 
+Configurer les paramètres des transitions = 
 {
-    Precursor charges = "2, 3",
-    Ion charges = "1, 2",
-    Ion types = "y, b, p",
-    Ion match tolerance = "0,05" m/z,
-    Pick min product ions = "6",
-    Pick product ions = "6",
-    Product ion selection start = "ion 3",
-    Product ion selection end = "last ion",
-    Max ion m/z = "2000"
+    Charges des précurseurs = "2, 3",
+    Charges des ions = "1, 2",
+    Types d'ions = "y, b, p",
+    Tolérance de correspondance des ions = "0,05" m/z,
+    Nb min. d'ions produits à sélectionner = "6",
+    Sélectionner les ions produits = "6",
+    Début de la sélection des ions produits = "ion 3",
+    Fin de la sélection des ions produits = "dernier ion",
+    m/z max. des ions = "2000"
 },
-Configure Full-Scan Settings = 
+Configurer les paramètres de balayage complet = 
 {
-    Isolation scheme = "500 to 900 by 20",
-    Isotope labeling enrichment = "Default"
+    Schéma d'isolement = "500 to 900 by 20",
+    Enrichissement du marquage isotopique = "Par défaut"
 },
-Import FASTA = 
+Importer un fichier FASTA = 
 {
-    FASTA file = "pituitary_database.fasta"
+    Fichier FASTA = "pituitary_database.fasta"
 },
-Associate Proteins = 
+Associer les protéines = 
 {
-    Group proteins = False,
-    Find minimal protein list = False,
-    Remove subset proteins = False,
-    Shared peptides option = "Duplicated between proteins",
-    Min peptides per protein = "1",
-    Proteins mapped = "6",
-    Peptides mapped = "21",
-    Protein targets = "6",
-    Peptide targets = "21"
+    Grouper les protéines = False,
+    Trouver la liste minimale de protéines = False,
+    Supprimer les protéines sous-ensembles = False,
+    Option des peptides partagés = "Dupliqués entre les protéines",
+    Nb min. de peptides par protéine = "1",
+    Protéines associées = "6",
+    Peptides associés = "21",
+    Protéines cibles = "6",
+    Peptides cibles = "21"
 }
 
-Undo Redo : Changed peak bounds of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
-Summary   : Changed peak bounds of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+Undo Redo : Limites du pic de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ modifiées
+Summary   : Limites du pic de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ modifiées
 All Info  :
-Changed peak bounds of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
-Changed start time of all peaks of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit01" from 45,96 to 45,30
-Changed end time of all peaks of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit01" from 46,39 to 46,30
+Limites du pic de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ modifiées
+Temps de début de tous les pics de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ dans "Pit01" modifié de 45,96 à 45,30
+Temps de fin de tous les pics de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ dans "Pit01" modifié de 46,39 à 46,30
 
-Undo Redo : Changed peak bounds of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
-Summary   : Changed peak bounds of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
+Undo Redo : Limites du pic de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ modifiées
+Summary   : Limites du pic de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ modifiées
 All Info  :
-Changed peak bounds of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++
-Changed start time of all peaks of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit02" from 45,85 to 45,41
-Changed end time of all peaks of sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit02" from 46,29 to 46,41
+Limites du pic de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ modifiées
+Temps de début de tous les pics de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ dans "Pit02" modifié de 45,85 à 45,41
+Temps de fin de tous les pics de sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ dans "Pit02" modifié de 46,29 à 46,41
 
-Undo Redo : Changed peak bounds of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
-Summary   : Changed peak bounds of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+Undo Redo : Limites du pic de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ modifiées
+Summary   : Limites du pic de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ modifiées
 All Info  :
-Changed peak bounds of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
-Changed start time of all peaks of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit01" from 65,36 to 65,36
-Changed end time of all peaks of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit01" from 66,05 to 66,70
+Limites du pic de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ modifiées
+Temps de début de tous les pics de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ dans "Pit01" modifié de 65,36 à 65,36
+Temps de fin de tous les pics de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ dans "Pit01" modifié de 66,05 à 66,70
 
-Undo Redo : Changed peak bounds of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
-Summary   : Changed peak bounds of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
+Undo Redo : Limites du pic de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ modifiées
+Summary   : Limites du pic de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ modifiées
 All Info  :
-Changed peak bounds of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++
-Changed start time of all peaks of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit02" from 64,89 to 64,89
-Changed end time of all peaks of sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit02" from 65,69 to 66,19
+Limites du pic de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ modifiées
+Temps de début de tous les pics de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ dans "Pit02" modifié de 64,89 à 64,89
+Temps de fin de tous les pics de sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ dans "Pit02" modifié de 65,69 à 66,19
 

@@ -1,0 +1,115 @@
+Undo Redo : Configuración de péptidos -- Modificaciones > Tipos de estándar interno : se quitó "Heavy"
+Summary   : Configuración > Configuración de péptidos -- Modificaciones > Tipos de estándar interno : se quitó "Heavy"
+All Info  :
+Configuración de péptidos -- Modificaciones > Tipos de estándar interno : se quitó "Heavy"
+Configuración > Configuración de péptidos -- Modificaciones > Tipos de estándar interno: se quitó todo
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML", Tipo de puntuación = "Valor q", Umbral de puntuación = "0,01" }
+Importar búsqueda de péptidos > Crear biblioteca espectral > Péptidos estándar de iRT es Ninguno
+Importar búsqueda de péptidos > Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Importar búsqueda de péptidos > Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Importar búsqueda de péptidos > Crear biblioteca espectral > Flujo de trabajo es "DDA con filtrado de MS1"
+Importar búsqueda de péptidos > Crear biblioteca espectral > Tipo de archivo de entrada es "Datos DDA sin procesar (buscar y crear biblioteca)"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "QE_140221_01_UPS1_100fmolspiked.mz5"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Carbamidomethyl (C) = C[57] (fija)"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Label:13C(6)15N(2) (C-term K) = K[8] (marcaje isotópico)"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Label:13C(6)15N(4) (C-term R) = R[10] (marcaje isotópico)"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Oxidation (M) = M[16] (variable)"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos isotópicos incluidos es "Recuento"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Picos es "3"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de precursores es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "20"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Predeterminado"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "2014_01_HUMAN_UPS.fasta"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Asignados a la primera proteína"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "8721"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "5216"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas sin asignar es "79806"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "2624"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "5273"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Motor de búsqueda es "MSFragger"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tolerancia de precursor es "5" ppm
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tolerancia de fragmentos es "10" ppm
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Máx. de modificaciones variables por péptido es "3"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tipos de ion fragmento es "b,y"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tipo de puntuación es "Valor q máx."
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Umbral de puntuación es "0,01"
+Extra Info: Crear biblioteca espectral = 
+{
+    Archivos de búsqueda = 
+    [
+        {
+            Archivo = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML",
+            Tipo de puntuación = "Valor q",
+            Umbral de puntuación = "0,01"
+        }
+    ],
+    Péptidos estándar de iRT = Ninguno,
+    Incluir coincidencias ambiguas = False,
+    Filtrar por péptidos del documento = False,
+    Flujo de trabajo = "DDA con filtrado de MS1",
+    Tipo de archivo de entrada = "Datos DDA sin procesar (buscar y crear biblioteca)"
+},
+Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "QE_140221_01_UPS1_100fmolspiked.mz5"
+    ],
+    Archivos para importar simultáneamente = "Muchos"
+},
+Agregar modificaciones = 
+{
+    Modificaciones agregadas = 
+    [
+        "Carbamidomethyl (C) = C[57] (fija)",
+        "Label:13C(6)15N(2) (C-term K) = K[8] (marcaje isotópico)",
+        "Label:13C(6)15N(4) (C-term R) = R[10] (marcaje isotópico)",
+        "Oxidation (M) = M[16] (variable)"
+    ]
+},
+Establecer configuración de barrido completo = 
+{
+    Picos isotópicos incluidos = "Recuento",
+    Picos = "3",
+    Analizador de masas de precursores = "Centroide",
+    Exactitud de masa = "20",
+    Enriquecimiento del marcaje isotópico = "Predeterminado"
+},
+Importar FASTA = 
+{
+    Archivo FASTA = "2014_01_HUMAN_UPS.fasta"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Asignados a la primera proteína",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "8721",
+    Péptidos asignados = "5216",
+    Proteínas sin asignar = "79806",
+    Dianas proteicas = "2624",
+    Dianas peptídicas = "5273"
+},
+Configuración de búsqueda DDA = 
+{
+    Motor de búsqueda = "MSFragger",
+    Tolerancia de precursor = "5" ppm,
+    Tolerancia de fragmentos = "10" ppm,
+    Máx. de modificaciones variables por péptido = "3",
+    Tipos de ion fragmento = "b,y",
+    Tipo de puntuación = "Valor q máx.",
+    Umbral de puntuación = "0,01"
+}
+

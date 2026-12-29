@@ -1,0 +1,167 @@
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert von "Keine" in "Thermo TSQ Vantage"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "2", Steigung = "0,03", Achsenabschnitt = "2,905" }
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "3", Steigung = "0,038", Achsenabschnitt = "2,281" }
+Einstellungen > Übergangseinstellungen -- Filter > Beginn der Fragmentionenauswahl geändert von "m/z > Vorläufer" in "Ion 3"
+Einstellungen > Übergangseinstellungen -- Filter > Ende der Fragmentionenauswahl geändert von "3 Ionen" in "letztes Ion - 1"
+Einstellungen > Übergangseinstellungen -- Filter > Spezielle Ionen: alle entfernt
+
+Undo Redo : Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Summary   : Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+All Info  :
+Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminosäure ist "K"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus ist "C"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopische Masse ist "8,014199"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Mittlere Masse ist "7,941847"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N ist True
+
+Undo Redo : Peptid IEAIPQIDK eingefügt
+Summary   : Peptid IEAIPQIDK eingefügt
+All Info  :
+Peptid IEAIPQIDK eingefügt
+Extra Info: Peptidsequenz	Proteinname	Proteinbeschreibung
+IEAIPQIDK	GST-tag	
+		
+
+Undo Redo : Ergebnisse aus 8 Dateien importiert
+Summary   : Ergebnisse aus 8 Dateien importiert
+All Info  :
+Ergebnisse aus 8 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_1.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_2.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_3.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_4.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_5.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_6.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_7.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "Standard_8.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "Standard_1.mzML",
+    "Standard_2.mzML",
+    "Standard_3.mzML",
+    "Standard_4.mzML",
+    "Standard_5.mzML",
+    "Standard_6.mzML",
+    "Standard_7.mzML",
+    "Standard_8.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Ergebnisse aus "FOXN1-GST.mzML" importiert
+Summary   : Ergebnisse aus "FOXN1-GST.mzML" importiert
+All Info  :
+Ergebnisse aus "FOXN1-GST.mzML" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "FOXN1-GST.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "FOXN1-GST.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Summary   : Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+All Info  :
+Übergangseinstellungen -- Integration > Alle integrieren geändert in True
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+
+Undo Redo : Peptideinstellungen -- Quantifizierung geändert
+Summary   : Einstellungen > Peptideinstellungen -- Quantifizierung geändert
+All Info  :
+Peptideinstellungen -- Quantifizierung geändert
+Einstellungen > Peptideinstellungen -- Quantifizierung > Regressionsanpassung geändert von "Keine" in "Linear"
+Einstellungen > Peptideinstellungen -- Quantifizierung > Normalisierungsmethode geändert von "Keine" in "Verhältnis zu schwer"
+Einstellungen > Peptideinstellungen -- Quantifizierung > Einheiten geändert von Fehlend in "fmol/ul"
+
+Undo Redo : Probentyp von Standard_1 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_1 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_1 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_1 auf "40" gesetzt
+Summary   : Analytkonzentration von Standard_1 auf "40" gesetzt
+All Info  :
+Analytkonzentration von Standard_1 auf "40" gesetzt
+
+Undo Redo : Probentyp von Standard_2 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_2 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_2 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_2 auf "12,5" gesetzt
+Summary   : Analytkonzentration von Standard_2 auf "12,5" gesetzt
+All Info  :
+Analytkonzentration von Standard_2 auf "12,5" gesetzt
+
+Undo Redo : Probentyp von Standard_3 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_3 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_3 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_3 auf "5" gesetzt
+Summary   : Analytkonzentration von Standard_3 auf "5" gesetzt
+All Info  :
+Analytkonzentration von Standard_3 auf "5" gesetzt
+
+Undo Redo : Probentyp von Standard_4 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_4 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_4 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_4 auf "2,5" gesetzt
+Summary   : Analytkonzentration von Standard_4 auf "2,5" gesetzt
+All Info  :
+Analytkonzentration von Standard_4 auf "2,5" gesetzt
+
+Undo Redo : Probentyp von Standard_5 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_5 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_5 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_5 auf "1" gesetzt
+Summary   : Analytkonzentration von Standard_5 auf "1" gesetzt
+All Info  :
+Analytkonzentration von Standard_5 auf "1" gesetzt
+
+Undo Redo : Probentyp von Standard_6 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_6 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_6 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_6 auf "0,5" gesetzt
+Summary   : Analytkonzentration von Standard_6 auf "0,5" gesetzt
+All Info  :
+Analytkonzentration von Standard_6 auf "0,5" gesetzt
+
+Undo Redo : Probentyp von Standard_7 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_7 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_7 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_7 auf "0,25" gesetzt
+Summary   : Analytkonzentration von Standard_7 auf "0,25" gesetzt
+All Info  :
+Analytkonzentration von Standard_7 auf "0,25" gesetzt
+
+Undo Redo : Probentyp von Standard_8 auf "Standard" gesetzt
+Summary   : Probentyp von Standard_8 auf "Standard" gesetzt
+All Info  :
+Probentyp von Standard_8 auf "Standard" gesetzt
+
+Undo Redo : Analytkonzentration von Standard_8 auf "0,1" gesetzt
+Summary   : Analytkonzentration von Standard_8 auf "0,1" gesetzt
+All Info  :
+Analytkonzentration von Standard_8 auf "0,1" gesetzt
+

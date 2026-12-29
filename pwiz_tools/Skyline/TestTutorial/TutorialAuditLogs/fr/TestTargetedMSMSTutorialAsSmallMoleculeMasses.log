@@ -1,261 +1,261 @@
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Filter > Ion types changed from "y, b" to "y, b, p"
-Settings > Transition Settings -- Filter > Molecule Ion types changed from "f" to "f, p"
-Settings > Transition Settings -- Library > Ion match tolerance changed from "0,5" m/z to "0,7" m/z
-Settings > Transition Settings -- Full-Scan > Acquisition method changed from "None" to "PRM"
-Settings > Transition Settings -- Full-Scan > Product mass analyzer changed from "None" to "QIT"
-Settings > Transition Settings -- Full-Scan > Resolution changed from Missing to "0,7"
-Settings > Transition Settings -- Full-Scan > Isotope peaks included changed from "None" to "Count"
-Settings > Transition Settings -- Full-Scan > Peaks changed from Missing to "1"
-Settings > Transition Settings -- Full-Scan > Precursor mass analyzer changed from "None" to "QIT"
-Settings > Transition Settings -- Full-Scan > Resolution changed from Missing to "0,7"
-Settings > Transition Settings -- Full-Scan > Retention time filter length changed from "5" to "2"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions : valeur changée de "y, b" à "y, b, p"
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions de molécules : valeur changée de "f" à "f, p"
+Paramètres > Paramètres des transitions -- Bibliothèque > Tolérance de correspondance des ions : valeur changée de "0,5" m/z à "0,7" m/z
+Paramètres > Paramètres des transitions -- Balayage complet > Méthode d'acquisition : valeur changée de "Aucun" à "PRM"
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du produit : valeur changée de "Aucun" à "QIT"
+Paramètres > Paramètres des transitions -- Balayage complet > Résolution : valeur changée de Manquants à "0,7"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics isotopiques inclus : valeur changée de "Aucun" à "Nombre"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics : valeur changée de Manquants à "1"
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du précurseur : valeur changée de "Aucun" à "QIT"
+Paramètres > Paramètres des transitions -- Balayage complet > Résolution : valeur changée de Manquants à "0,7"
+Paramètres > Paramètres des transitions -- Balayage complet > Largeur du filtre de temps de rétention : valeur changée de "5" à "2"
 
-Undo Redo : Picked 7 children for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Summary   : Picked 7 children for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
+Undo Redo : 7 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Summary   : 7 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
 All Info  :
-Picked 7 children for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Picked child precursor - 582,3190[M+2H] for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Picked child 1050,5466+ for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Picked child 951,4782+ for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Picked child 837,4353+ for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Picked child 708,3927+ for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Picked child 595,3086+ for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
-Picked child 1017,5251+ for sp|P02769|ALBU_BOVIN > Molecule [1162,623390/1163,328090] > 582,3190[M+2H]
+7 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Élément enfant précurseur - 582,3190[M+2H] sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Élément enfant 1050,5466+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Élément enfant 951,4782+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Élément enfant 837,4353+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Élément enfant 708,3927+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Élément enfant 595,3086+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
+Élément enfant 1017,5251+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1162,623390/1163,328090] > 582,3190[M+2H]
 
-Undo Redo : Picked 14 children for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Summary   : Picked 14 children for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
+Undo Redo : 14 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Summary   : 14 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
 All Info  :
-Picked 14 children for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child precursor - 473,9027[M+3H] for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 868,3869+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 721,3185+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 664,2971+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 549,2701+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 420,2275+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 444,8921+++ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 552,3140+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 699,3824+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 756,4039+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 1000,4734+ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 500,7404++ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 557,2824++ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
-Picked child 637,2977++ for sp|P02769|ALBU_BOVIN > Molecule [1418,686401/1419,611020] > 473,9027[M+3H]
+14 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant précurseur - 473,9027[M+3H] sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 868,3869+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 721,3185+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 664,2971+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 549,2701+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 420,2275+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 444,8921+++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 552,3140+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 699,3824+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 756,4039+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 1000,4734+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 500,7404++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 557,2824++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
+Élément enfant 637,2977++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1418,686401/1419,611020] > 473,9027[M+3H]
 
-Undo Redo : Picked 9 children for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Summary   : Picked 9 children for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
+Undo Redo : 9 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Summary   : 9 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
 All Info  :
-Picked 9 children for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child precursor - 722,3247[M+2H] for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 1167,4946+ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 1007,4640+ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 892,4371+ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 778,3941+ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 640,7930++ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 584,2510++ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 1123,4725+ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
-Picked child 649,2719++ for sp|P02769|ALBU_BOVIN > Molecule [1442,634759/1443,544310] > 722,3247[M+2H]
+9 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant précurseur - 722,3247[M+2H] sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 1167,4946+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 1007,4640+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 892,4371+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 778,3941+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 640,7930++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 584,2510++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 1123,4725+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
+Élément enfant 649,2719++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1442,634759/1443,544310] > 722,3247[M+2H]
 
-Undo Redo : Picked 8 children for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Summary   : Picked 8 children for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
+Undo Redo : 8 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Summary   : 8 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
 All Info  :
-Picked 8 children for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child precursor - 653,3617[M+2H] for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child 1168,6572+ for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child 1055,5732+ for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child 956,5047+ for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child 841,4778+ for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child 712,4352+ for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child 465,2456+ for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
-Picked child 594,2882+ for sp|P02769|ALBU_BOVIN > Molecule [1304,708851/1305,487940] > 653,3617[M+2H]
+8 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant précurseur - 653,3617[M+2H] sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant 1168,6572+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant 1055,5732+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant 956,5047+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant 841,4778+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant 712,4352+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant 465,2456+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
+Élément enfant 594,2882+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1304,708851/1305,487940] > 653,3617[M+2H]
 
-Undo Redo : Picked 7 children for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Summary   : Picked 7 children for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
+Undo Redo : 7 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Summary   : 7 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
 All Info  :
-Picked 7 children for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Picked child precursor - 820,4725[M+2H] for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Picked child 1412,7744+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Picked child 1187,6630+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Picked child 1088,5946+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Picked child 900,5149+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Picked child 756,4250++ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
-Picked child 706,8908++ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 820,4725[M+2H]
+7 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Élément enfant précurseur - 820,4725[M+2H] sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Élément enfant 1412,7744+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Élément enfant 1187,6630+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Élément enfant 1088,5946+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Élément enfant 900,5149+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Élément enfant 756,4250++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
+Élément enfant 706,8908++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 820,4725[M+2H]
 
-Undo Redo : Picked 9 children for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Summary   : Picked 9 children for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
+Undo Redo : 9 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Summary   : 9 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
 All Info  :
-Picked 9 children for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child precursor - 547,3174[M+3H] for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 589,3304+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 490,2620+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 450,7611++ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 639,3824+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 740,4301+ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 526,3109++ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 575,8452++ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
-Picked child 640,3665++ for sp|P02769|ALBU_BOVIN > Molecule [1638,930471/1639,901840] > 547,3174[M+3H]
+9 éléments enfants sélectionnés pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant précurseur - 547,3174[M+3H] sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 589,3304+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 490,2620+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 450,7611++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 639,3824+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 740,4301+ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 526,3109++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 575,8452++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
+Élément enfant 640,3665++ sélectionné pour sp|P02769|ALBU_BOVIN > Molécule [1638,930471/1639,901840] > 547,3174[M+3H]
 
-Undo Redo : Picked 8 children for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Summary   : Picked 8 children for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
+Undo Redo : 8 éléments enfants sélectionnés pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Summary   : 8 éléments enfants sélectionnés pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
 All Info  :
-Picked 8 children for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child precursor - 523,7745[M+2H] for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child 775,4137+ for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child 263,1390+ for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child 466,2611++ for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child 647,3511+ for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child 784,4100+ for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child 392,7087++ for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
-Picked child 441,2350++ for sp|P01019|ANGT_HUMAN > Molecule [1045,534515/1046,186140] > 523,7745[M+2H]
+8 éléments enfants sélectionnés pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant précurseur - 523,7745[M+2H] sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant 775,4137+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant 263,1390+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant 466,2611++ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant 647,3511+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant 784,4100+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant 392,7087++ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
+Élément enfant 441,2350++ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1045,534515/1046,186140] > 523,7745[M+2H]
 
-Undo Redo : Picked 8 children for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Summary   : Picked 8 children for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
+Undo Redo : 8 éléments enfants sélectionnés pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Summary   : 8 éléments enfants sélectionnés pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
 All Info  :
-Picked 8 children for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child precursor - 563,7577[M+2H] for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child 855,3801+ for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child 263,1390+ for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child 506,2442++ for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child 727,3175+ for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child 864,3764+ for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child 432,6918++ for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
-Picked child 481,2182++ for sp|P01019|ANGT_HUMAN > Molecule [1125,500846/1126,166041] > 563,7577[M+2H]
+8 éléments enfants sélectionnés pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant précurseur - 563,7577[M+2H] sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant 855,3801+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant 263,1390+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant 506,2442++ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant 727,3175+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant 864,3764+ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant 432,6918++ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
+Élément enfant 481,2182++ sélectionné pour sp|P01019|ANGT_HUMAN > Molécule [1125,500846/1126,166041] > 563,7577[M+2H]
 
-Undo Redo : Picked 8 children for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Summary   : Picked 8 children for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
+Undo Redo : 8 éléments enfants sélectionnés pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Summary   : 8 éléments enfants sélectionnés pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
 All Info  :
-Picked 8 children for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child precursor - 417,8946[M+3H] for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child 455,1885+ for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child 340,1615+ for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child 569,7962++ for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child 505,7487++ for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child 448,7272++ for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child 597,3719+ for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
-Picked child 505,2875++ for sp|P41520|CCKN_BOVIN > Molecule [1250,661900/1251,396900] > 417,8946[M+3H]
+8 éléments enfants sélectionnés pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant précurseur - 417,8946[M+3H] sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant 455,1885+ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant 340,1615+ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant 569,7962++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant 505,7487++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant 448,7272++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant 597,3719+ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
+Élément enfant 505,2875++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1250,661900/1251,396900] > 417,8946[M+3H]
 
-Undo Redo : Picked 10 children for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Summary   : Picked 10 children for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
+Undo Redo : 10 éléments enfants sélectionnés pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Summary   : 10 éléments enfants sélectionnés pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
 All Info  :
-Picked 10 children for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child precursor - 444,5500[M+3H] for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 455,1885+ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 340,1615+ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 609,7794++ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 545,7319++ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 488,7104++ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 406,8553+++ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 597,3719+ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 496,7443++ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
-Picked child 545,2706++ for sp|P41520|CCKN_BOVIN > Molecule [1330,628231/1331,376801] > 444,5500[M+3H]
+10 éléments enfants sélectionnés pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant précurseur - 444,5500[M+3H] sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 455,1885+ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 340,1615+ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 609,7794++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 545,7319++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 488,7104++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 406,8553+++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 597,3719+ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 496,7443++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
+Élément enfant 545,2706++ sélectionné pour sp|P41520|CCKN_BOVIN > Molécule [1330,628231/1331,376801] > 444,5500[M+3H]
 
-Undo Redo : Added spectral library "BSA_Protea_label_free_meth3.converted_to_small_molecules"
-Summary   : Added spectral library "BSA_Protea_label_free_meth3.converted_to_small_molecules"
+Undo Redo : Bibliothèque spectrale "BSA_Protea_label_free_meth3.converted_to_small_molecules" ajoutée
+Summary   : Bibliothèque spectrale "BSA_Protea_label_free_meth3.converted_to_small_molecules" ajoutée
 All Info  :
-Added spectral library "BSA_Protea_label_free_meth3.converted_to_small_molecules"
-Build Spectral Library > Search files : contains { File = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml", Score type = "Percolator q-value", Score threshold = "0,01" }
-Build Spectral Library > Search files : contains { File = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml", Score type = "Percolator q-value", Score threshold = "0,01" }
-Build Spectral Library > iRT standard molecules is None
-Build Spectral Library > Include ambiguous matches is False
-Build Spectral Library > Filter for document molecules is True
-Build Spectral Library > Workflow is "PRM"
-Build Spectral Library > Input File Type is "Search results (build library directly)"
-Extra Info: Search files = 
+Bibliothèque spectrale "BSA_Protea_label_free_meth3.converted_to_small_molecules" ajoutée
+Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml", Type de score = "Valeur q de Percolator", Seuil de score = "0,01" }
+Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml", Type de score = "Valeur q de Percolator", Seuil de score = "0,01" }
+Créer une bibliothèque spectrale > Molécules standards iRT : Aucun
+Créer une bibliothèque spectrale > Inclure les correspondances ambiguës : False
+Créer une bibliothèque spectrale > Filtrer sur les molécules du document : True
+Créer une bibliothèque spectrale > Flux de travail : "PRM"
+Créer une bibliothèque spectrale > Type de fichier d'entrée : "Résultats de recherche (création directe de la bibliothèque)"
+Extra Info: Fichiers de recherche = 
 [
     {
-        File = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml",
-        Score type = "Percolator q-value",
-        Score threshold = "0,01"
+        Fichier = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml",
+        Type de score = "Valeur q de Percolator",
+        Seuil de score = "0,01"
     },
     {
-        File = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml",
-        Score type = "Percolator q-value",
-        Score threshold = "0,01"
+        Fichier = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml",
+        Type de score = "Valeur q de Percolator",
+        Seuil de score = "0,01"
     }
 ],
-iRT standard molecules = None,
-Include ambiguous matches = False,
-Filter for document molecules = True,
-Workflow = "PRM",
-Input File Type = "Search results (build library directly)"
+Molécules standards iRT = Aucun,
+Inclure les correspondances ambiguës = False,
+Filtrer sur les molécules du document = True,
+Flux de travail = "PRM",
+Type de fichier d'entrée = "Résultats de recherche (création directe de la bibliothèque)"
 
-Undo Redo : Imported a molecule search
-Summary   : Imported a molecule search
+Undo Redo : Recherche de molécules importée
+Summary   : Recherche de molécules importée
 All Info  :
-Imported a molecule search
-Import Molecule Search > Extract Chromatograms > Found results files : contains "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML"
-Import Molecule Search > Extract Chromatograms > Found results files : contains "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
-Import Molecule Search > Extract Chromatograms > Files to import simultaneously is "Many"
-Import Molecule Search > Extract Chromatograms > Removed prefix is "klc_20100329v_Protea_Peptide_Curve_"
-Import Molecule Search > Extract Chromatograms > Removed suffix is "_uL_tech1"
-Import Molecule Search > Configure Transition Settings > Pick min product ions is "6"
-Import Molecule Search > Configure Transition Settings > Product ion selection start is "ion 1"
-Import Molecule Search > Configure Transition Settings > Product ion selection end is "last ion"
-Extra Info: Extract Chromatograms = 
+Recherche de molécules importée
+Importer une recherche de molécules > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML"
+Importer une recherche de molécules > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
+Importer une recherche de molécules > Extraire les chromatogrammes > Fichiers à importer simultanément : "Beaucoup"
+Importer une recherche de molécules > Extraire les chromatogrammes > Préfixe supprimé : "klc_20100329v_Protea_Peptide_Curve_"
+Importer une recherche de molécules > Extraire les chromatogrammes > Suffixe supprimé : "_uL_tech1"
+Importer une recherche de molécules > Configurer les paramètres des transitions > Nb min. d'ions produits à sélectionner : "6"
+Importer une recherche de molécules > Configurer les paramètres des transitions > Début de la sélection des ions produits : "ion 1"
+Importer une recherche de molécules > Configurer les paramètres des transitions > Fin de la sélection des ions produits : "dernier ion"
+Extra Info: Extraire les chromatogrammes = 
 {
-    Found results files = 
+    Fichiers de résultats trouvés = 
     [
         "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML",
         "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
     ],
-    Files to import simultaneously = "Many",
-    Removed prefix = "klc_20100329v_Protea_Peptide_Curve_",
-    Removed suffix = "_uL_tech1"
+    Fichiers à importer simultanément = "Beaucoup",
+    Préfixe supprimé = "klc_20100329v_Protea_Peptide_Curve_",
+    Suffixe supprimé = "_uL_tech1"
 },
-Configure Transition Settings = 
+Configurer les paramètres des transitions = 
 {
-    Pick min product ions = "6",
-    Product ion selection start = "ion 1",
-    Product ion selection end = "last ion"
+    Nb min. d'ions produits à sélectionner = "6",
+    Début de la sélection des ions produits = "ion 1",
+    Fin de la sélection des ions produits = "dernier ion"
 }
 
-Undo Redo : Imported results from "6-BSA-500fmol.mzML"
-Summary   : Imported results from "6-BSA-500fmol.mzML"
+Undo Redo : Résultats importés depuis "6-BSA-500fmol.mzML"
+Summary   : Résultats importés depuis "6-BSA-500fmol.mzML"
 All Info  :
-Imported results from "6-BSA-500fmol.mzML"
-Import results settings > File names : contains "6-BSA-500fmol.mzML"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis "6-BSA-500fmol.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "6-BSA-500fmol.mzML"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "6-BSA-500fmol.mzML"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Filter > Ion types changed from "y, b" to "y, b, p"
-Settings > Transition Settings -- Filter > Molecule Ion types changed from "f" to "f, p"
-Settings > Transition Settings -- Full-Scan > Acquisition method changed from "None" to "PRM"
-Settings > Transition Settings -- Full-Scan > Product mass analyzer changed from "None" to "Centroided"
-Settings > Transition Settings -- Full-Scan > Mass accuracy changed from Missing to "20"
-Settings > Transition Settings -- Full-Scan > Isotope peaks included changed from "None" to "Count"
-Settings > Transition Settings -- Full-Scan > Peaks changed from Missing to "3"
-Settings > Transition Settings -- Full-Scan > Precursor mass analyzer changed from "None" to "Centroided"
-Settings > Transition Settings -- Full-Scan > Mass accuracy changed from Missing to "20"
-Settings > Transition Settings -- Full-Scan > Isotope labeling enrichment changed from Missing to "Default"
-Settings > Transition Settings -- Full-Scan > Retention time filter type changed from "Use only scans within time frame of MS/MS IDs" to "Include all matching scans"
-Settings > Transition Settings -- Full-Scan > Retention time filter length changed from "5" to "0"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions : valeur changée de "y, b" à "y, b, p"
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions de molécules : valeur changée de "f" à "f, p"
+Paramètres > Paramètres des transitions -- Balayage complet > Méthode d'acquisition : valeur changée de "Aucun" à "PRM"
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du produit : valeur changée de "Aucun" à "Centroïde"
+Paramètres > Paramètres des transitions -- Balayage complet > Exactitude de masse : valeur changée de Manquants à "20"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics isotopiques inclus : valeur changée de "Aucun" à "Nombre"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics : valeur changée de Manquants à "3"
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du précurseur : valeur changée de "Aucun" à "Centroïde"
+Paramètres > Paramètres des transitions -- Balayage complet > Exactitude de masse : valeur changée de Manquants à "20"
+Paramètres > Paramètres des transitions -- Balayage complet > Enrichissement du marquage isotopique : valeur changée de Manquants à "Par défaut"
+Paramètres > Paramètres des transitions -- Balayage complet > Type de filtre de temps de rétention : valeur changée de "Utiliser uniquement les scans dans l'intervalle de temps des identifications MS/MS" à "Inclure tous les scans correspondants"
+Paramètres > Paramètres des transitions -- Balayage complet > Largeur du filtre de temps de rétention : valeur changée de "5" à "0"
 
-Undo Redo : Imported results from 6 files
-Summary   : Imported results from 6 files
+Undo Redo : Résultats importés depuis 6 fichiers
+Summary   : Résultats importés depuis 6 fichiers
 All Info  :
-Imported results from 6 files
-Import results settings > File names : contains "1-BSA-50amol.mzML"
-Import results settings > File names : contains "2-BSA-100amol.mzML"
-Import results settings > File names : contains "3-BSA-1fmol.mzML"
-Import results settings > File names : contains "4-BSA-10fmol.mzML"
-Import results settings > File names : contains "5-BSA-100fmol.mzML"
-Import results settings > File names : contains "6-BSA-500fmol.mzML"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis 6 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "1-BSA-50amol.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "2-BSA-100amol.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "3-BSA-1fmol.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "4-BSA-10fmol.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "5-BSA-100fmol.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "6-BSA-500fmol.mzML"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "1-BSA-50amol.mzML",
     "2-BSA-100amol.mzML",
@@ -264,6 +264,6 @@ Extra Info: File names =
     "5-BSA-100fmol.mzML",
     "6-BSA-500fmol.mzML"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup"
 

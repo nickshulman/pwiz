@@ -1,62 +1,62 @@
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Filter > Molecule Precursor adducts changed from "[M+H]" to "[M-H], [M+HCOO], [M+CH3COO]"
-Settings > Transition Settings -- Filter > Molecule Fragment adducts changed from "[M+]" to "[M-]"
-Settings > Transition Settings -- Filter > Ion types changed from "y" to "y, p"
-Settings > Transition Settings -- Filter > Molecule Ion types changed from "f" to "f, p"
-Settings > Transition Settings -- Full-Scan > Use high-selectivity extraction changed from False to True
-Settings > Transition Settings -- Full-Scan > Acquisition method changed from "None" to "DIA"
-Settings > Transition Settings -- Full-Scan > Isolation scheme changed from Missing to "All Ions"
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Isolation width is "Results"
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Deconvolution is "All Ions"
-Settings > Transition Settings -- Full-Scan > Isolation scheme > Prespecified isolation windows is Empty
-Settings > Transition Settings -- Full-Scan > Product mass analyzer changed from "None" to "TOF"
-Settings > Transition Settings -- Full-Scan > Resolving power changed from Missing to "20000"
-Settings > Transition Settings -- Full-Scan > Isotope peaks included changed from "None" to "Count"
-Settings > Transition Settings -- Full-Scan > Peaks changed from Missing to "3"
-Settings > Transition Settings -- Full-Scan > Precursor mass analyzer changed from "None" to "TOF"
-Settings > Transition Settings -- Full-Scan > Resolving power changed from Missing to "20000"
-Settings > Transition Settings -- Full-Scan > Isotope labeling enrichment changed from Missing to "Default"
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Filtre > Adduits des précurseurs de molécules : valeur changée de "[M+H]" à "[M-H], [M+HCOO], [M+CH3COO]"
+Paramètres > Paramètres des transitions -- Filtre > Adduits des fragments de molécules : valeur changée de "[M+]" à "[M-]"
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions : valeur changée de "y" à "y, p"
+Paramètres > Paramètres des transitions -- Filtre > Types d'ions de molécules : valeur changée de "f" à "f, p"
+Paramètres > Paramètres des transitions -- Balayage complet > Utiliser l'extraction à haute sélectivité : valeur changée de False à True
+Paramètres > Paramètres des transitions -- Balayage complet > Méthode d'acquisition : valeur changée de "Aucun" à "DIA"
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement : valeur changée de Manquants à "All Ions"
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Largeur d'isolement : "Résultats"
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Déconvolution : "All Ions"
+Paramètres > Paramètres des transitions -- Balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : Vide
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du produit : valeur changée de "Aucun" à "TOF"
+Paramètres > Paramètres des transitions -- Balayage complet > Pouvoir de résolution : valeur changée de Manquants à "20000"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics isotopiques inclus : valeur changée de "Aucun" à "Nombre"
+Paramètres > Paramètres des transitions -- Balayage complet > Pics : valeur changée de Manquants à "3"
+Paramètres > Paramètres des transitions -- Balayage complet > Analyseur de masse du précurseur : valeur changée de "Aucun" à "TOF"
+Paramètres > Paramètres des transitions -- Balayage complet > Pouvoir de résolution : valeur changée de Manquants à "20000"
+Paramètres > Paramètres des transitions -- Balayage complet > Enrichissement du marquage isotopique : valeur changée de Manquants à "Par défaut"
 
-Undo Redo : Molecule Settings -- Library > Libraries : "Drosophila Lipids" was added
-Summary   : Settings > Molecule Settings -- Library > Libraries : "Drosophila Lipids" was added
+Undo Redo : Paramètres des molécules -- Bibliothèque > Bibliothèques : ajout de "Drosophila Lipids"
+Summary   : Paramètres > Paramètres des molécules -- Bibliothèque > Bibliothèques : ajout de "Drosophila Lipids"
 All Info  :
-Molecule Settings -- Library > Libraries : "Drosophila Lipids" was added
-Settings > Molecule Settings -- Library > Libraries : "Drosophila Lipids" was added
-Settings > Molecule Settings -- Library > Libraries > "Drosophila Lipids" > Path is "Drosophila_Lipids_Neg.blib"
+Paramètres des molécules -- Bibliothèque > Bibliothèques : ajout de "Drosophila Lipids"
+Paramètres > Paramètres des molécules -- Bibliothèque > Bibliothèques : ajout de "Drosophila Lipids"
+Paramètres > Paramètres des molécules -- Bibliothèque > Bibliothèques > "Drosophila Lipids" > Chemin : "Drosophila_Lipids_Neg.blib"
 
-Undo Redo : Added all (38) molecules from the library "Drosophila Lipids"
-Summary   : Added all (38) molecules from the library "Drosophila Lipids"
+Undo Redo : Tous les molécules (38) de la bibliothèque "Drosophila Lipids" ajoutés
+Summary   : Tous les molécules (38) de la bibliothèque "Drosophila Lipids" ajoutés
 All Info  :
-Added all (38) molecules from the library "Drosophila Lipids"
+Tous les molécules (38) de la bibliothèque "Drosophila Lipids" ajoutés
 
-Undo Redo : Imported results from 2 files
-Summary   : Imported results from 2 files
+Undo Redo : Résultats importés depuis 2 fichiers
+Summary   : Résultats importés depuis 2 fichiers
 All Info  :
-Imported results from 2 files
-Import results settings > File names : contains "Flies_Ctrl_F_A_018_Neg.d"
-Import results settings > File names : contains "Flies_Ctrl_M_A_001_Neg.d"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Import results settings > Removed prefix is "Flies_Ctrl_"
-Import results settings > Removed suffix is "_Neg"
-Extra Info: File names = 
+Résultats importés depuis 2 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "Flies_Ctrl_F_A_018_Neg.d"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Flies_Ctrl_M_A_001_Neg.d"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Paramètres d'importation des résultats > Préfixe supprimé : "Flies_Ctrl_"
+Paramètres d'importation des résultats > Suffixe supprimé : "_Neg"
+Extra Info: Noms des fichiers = 
 [
     "Flies_Ctrl_F_A_018_Neg.d",
     "Flies_Ctrl_M_A_001_Neg.d"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many",
-Removed prefix = "Flies_Ctrl_",
-Removed suffix = "_Neg"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup",
+Préfixe supprimé = "Flies_Ctrl_",
+Suffixe supprimé = "_Neg"
 
-Undo Redo : Transition Settings -- Ion mobility changed
-Summary   : Settings > Transition Settings -- Ion mobility changed
+Undo Redo : Paramètres des transitions -- Mobilité ionique : modification
+Summary   : Paramètres > Paramètres des transitions -- Mobilité ionique : modification
 All Info  :
-Transition Settings -- Ion mobility changed
-Settings > Transition Settings -- Ion mobility > Use spectral library ion mobility values changed from False to True
-Settings > Transition Settings -- Ion mobility > Ion mobility filter window width calculation type changed from "None" to "Resolving power"
-Settings > Transition Settings -- Ion mobility > Resolving power changed from "0" to "50"
+Paramètres des transitions -- Mobilité ionique : modification
+Paramètres > Paramètres des transitions -- Mobilité ionique > Utiliser les valeurs de mobilité ionique de la bibliothèque spectrale : valeur changée de False à True
+Paramètres > Paramètres des transitions -- Mobilité ionique > Type de calcul de la largeur de fenêtre du filtre de mobilité ionique : valeur changée de "Aucun" à "Pouvoir de résolution"
+Paramètres > Paramètres des transitions -- Mobilité ionique > Pouvoir de résolution : valeur changée de "0" à "50"
 

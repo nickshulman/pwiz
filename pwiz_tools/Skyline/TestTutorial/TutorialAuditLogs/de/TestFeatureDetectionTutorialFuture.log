@@ -1,0 +1,199 @@
+Undo Redo : Molekülsuche importiert
+Summary   : Molekülsuche importiert
+All Info  :
+Molekülsuche importiert
+Molekülsuche importieren > Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro", Score-Typ = "Hardklor idotp", Score-Schwellenwert = "0,9" }
+Molekülsuche importieren > Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro", Score-Typ = "Hardklor idotp", Score-Schwellenwert = "0,9" }
+Molekülsuche importieren > Spektralbibliothek erstellen > iRT-Standardmoleküle ist Keine
+Molekülsuche importieren > Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist True
+Molekülsuche importieren > Spektralbibliothek erstellen > Nach Dokumentmolekülen filtern ist False
+Molekülsuche importieren > Spektralbibliothek erstellen > Workflow ist "Feature-Erkennung"
+Molekülsuche importieren > Spektralbibliothek erstellen > Eingabedateityp ist "DDA-Rohdaten (suchen und Bibliothek erstellen)"
+Molekülsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "Orbi3_SA_IP_pHis3_01.RAW"
+Molekülsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "Orbi3_SA_IP_SMC1_01.RAW"
+Molekülsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Molekülsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "Orbi3_SA_IP_"
+Molekülsuche importieren > Chromatogramme extrahieren > Entferntes Suffix ist "_01"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Vorläufer-Massenanalysator ist "Centroidiert"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Massengenauigkeit ist "20"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Auflösungsvermögen bei m/z ist Fehlend
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Default"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Länge des Retentionszeitfilters ist "5"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Min. idotp ist "0,9"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Signal-Rausch-Verhältnis ist "3,01"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Gerät ist "TOF"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Auflösung ist "10000"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Ladungen : enthält "2"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Ladungen : enthält "3"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Min. Intensität PPM ist "5"
+Extra Info: Spektralbibliothek erstellen = 
+{
+    Suchdateien = 
+    [
+        {
+            Datei = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro",
+            Score-Typ = "Hardklor idotp",
+            Score-Schwellenwert = "0,9"
+        },
+        {
+            Datei = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro",
+            Score-Typ = "Hardklor idotp",
+            Score-Schwellenwert = "0,9"
+        }
+    ],
+    iRT-Standardmoleküle = Keine,
+    Mehrdeutige Übereinstimmungen einschließen = True,
+    Nach Dokumentmolekülen filtern = False,
+    Workflow = "Feature-Erkennung",
+    Eingabedateityp = "DDA-Rohdaten (suchen und Bibliothek erstellen)"
+},
+Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "Orbi3_SA_IP_pHis3_01.RAW",
+        "Orbi3_SA_IP_SMC1_01.RAW"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "Orbi3_SA_IP_",
+    Entferntes Suffix = "_01"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Vorläufer-Massenanalysator = "Centroidiert",
+    Massengenauigkeit = "20",
+    Auflösungsvermögen bei m/z = Fehlend,
+    Anreicherung der Isotopenmarkierung = "Default",
+    Länge des Retentionszeitfilters = "5"
+},
+Hardklor-Sucheinstellungen = 
+{
+    Min. idotp = "0,9",
+    Signal-Rausch-Verhältnis = "3,01",
+    Gerät = "TOF",
+    Auflösung = "10000",
+    Ladungen = 
+    [
+        "2",
+        "3"
+    ],
+    Min. Intensität PPM = "5"
+}
+
+Undo Redo : Molekülsuche importiert
+Summary   : Molekülsuche importiert
+All Info  :
+Molekülsuche importiert
+Molekülsuche importieren > Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro", Score-Typ = "Hardklor idotp", Score-Schwellenwert = "0,9" }
+Molekülsuche importieren > Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro", Score-Typ = "Hardklor idotp", Score-Schwellenwert = "0,9" }
+Molekülsuche importieren > Spektralbibliothek erstellen > iRT-Standardmoleküle ist Keine
+Molekülsuche importieren > Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist True
+Molekülsuche importieren > Spektralbibliothek erstellen > Nach Dokumentmolekülen filtern ist False
+Molekülsuche importieren > Spektralbibliothek erstellen > Workflow ist "Feature-Erkennung"
+Molekülsuche importieren > Spektralbibliothek erstellen > Eingabedateityp ist "DDA-Rohdaten (suchen und Bibliothek erstellen)"
+Molekülsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "Orbi3_SA_IP_pHis3_01.RAW"
+Molekülsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "Orbi3_SA_IP_SMC1_01.RAW"
+Molekülsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Molekülsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "Orbi3_SA_IP_"
+Molekülsuche importieren > Chromatogramme extrahieren > Entferntes Suffix ist "_01"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Einbezogene Isotopenpeaks ist "Anzahl"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Peaks ist "3"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Vorläufer-Massenanalysator ist "Centroidiert"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Massengenauigkeit ist "20"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Default"
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung > Atome für stabile Isotopenmarkierung : enthält { Atom = "H'", Anreicherungsgrad in Prozent = "0,98", Symbol = "H" }
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung > Atome für stabile Isotopenmarkierung : enthält { Atom = "C'", Anreicherungsgrad in Prozent = "0,995", Symbol = "C" }
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung > Atome für stabile Isotopenmarkierung : enthält { Atom = "N'", Anreicherungsgrad in Prozent = "0,995", Symbol = "N" }
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung > Atome für stabile Isotopenmarkierung : enthält { Atom = "O"", Anreicherungsgrad in Prozent = "0,99", Symbol = "O" }
+Molekülsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung > Atome für stabile Isotopenmarkierung : enthält { Atom = "O'", Anreicherungsgrad in Prozent = "0,99", Symbol = "O" }
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Min. idotp ist "0,9"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Signal-Rausch-Verhältnis ist "3,01"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Gerät ist "TOF"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Auflösung ist "10000"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Ladungen : enthält "2"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Ladungen : enthält "3"
+Molekülsuche importieren > Hardklor-Sucheinstellungen > Min. Intensität PPM ist "5"
+Extra Info: Spektralbibliothek erstellen = 
+{
+    Suchdateien = 
+    [
+        {
+            Datei = "Orbi3_SA_IP_pHis3_01.mzML.hk.bs.kro",
+            Score-Typ = "Hardklor idotp",
+            Score-Schwellenwert = "0,9"
+        },
+        {
+            Datei = "Orbi3_SA_IP_SMC1_01.mzML.hk.bs.kro",
+            Score-Typ = "Hardklor idotp",
+            Score-Schwellenwert = "0,9"
+        }
+    ],
+    iRT-Standardmoleküle = Keine,
+    Mehrdeutige Übereinstimmungen einschließen = True,
+    Nach Dokumentmolekülen filtern = False,
+    Workflow = "Feature-Erkennung",
+    Eingabedateityp = "DDA-Rohdaten (suchen und Bibliothek erstellen)"
+},
+Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "Orbi3_SA_IP_pHis3_01.RAW",
+        "Orbi3_SA_IP_SMC1_01.RAW"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "Orbi3_SA_IP_",
+    Entferntes Suffix = "_01"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Einbezogene Isotopenpeaks = "Anzahl",
+    Peaks = "3",
+    Vorläufer-Massenanalysator = "Centroidiert",
+    Massengenauigkeit = "20",
+    Anreicherung der Isotopenmarkierung = "Default": 
+{
+        Atome für stabile Isotopenmarkierung = 
+        [
+            {
+                Atom = "H'",
+                Anreicherungsgrad in Prozent = "0,98",
+                Symbol = "H"
+            },
+            {
+                Atom = "C'",
+                Anreicherungsgrad in Prozent = "0,995",
+                Symbol = "C"
+            },
+            {
+                Atom = "N'",
+                Anreicherungsgrad in Prozent = "0,995",
+                Symbol = "N"
+            },
+            {
+                Atom = "O"",
+                Anreicherungsgrad in Prozent = "0,99",
+                Symbol = "O"
+            },
+            {
+                Atom = "O'",
+                Anreicherungsgrad in Prozent = "0,99",
+                Symbol = "O"
+            }
+        ]
+    }
+},
+Hardklor-Sucheinstellungen = 
+{
+    Min. idotp = "0,9",
+    Signal-Rausch-Verhältnis = "3,01",
+    Gerät = "TOF",
+    Auflösung = "10000",
+    Ladungen = 
+    [
+        "2",
+        "3"
+    ],
+    Min. Intensität PPM = "5"
+}
+

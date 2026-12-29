@@ -1,0 +1,253 @@
+Undo Redo : Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "PROCAL"
+Summary   : Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "PROCAL"
+All Info  :
+Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "PROCAL"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "PROCAL"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "PROCAL" > Ruta es "PROCAL.blib"
+
+Undo Redo : Se importó un archivo FASTA de "PROCAL.FASTA"
+Summary   : Se importó un archivo FASTA de "PROCAL.FASTA"
+All Info  :
+Se importó un archivo FASTA de "PROCAL.FASTA"
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion se cambió de "y" a "y, b, p"
+Configuración > Configuración de transiciones -- Filtro > Tipos de ion de moléculas se cambió de "f" a "f, p"
+Configuración > Configuración de transiciones -- Filtro > Inicio de selección de iones producto se cambió de "m/z > precursor" a "ion 2"
+Configuración > Configuración de transiciones -- Filtro > Fin de selección de iones producto se cambió de "3 iones" a "último ion"
+Configuración > Configuración de transiciones -- Filtro > Iones especiales: se quitó todo
+Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió de "0" a "6"
+Configuración > Configuración de transiciones -- Biblioteca > Iones producto se cambió de "3" a "6"
+Configuración > Configuración de transiciones -- Biblioteca > Selección se cambió de "De cargas y tipos de ion filtrados" a "De iones producto filtrados"
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+Configuración > Configuración de transiciones -- Instrumento > m/z mín. se cambió de "50" a "350"
+Configuración > Configuración de transiciones -- Barrido completo > Picos isotópicos incluidos se cambió de "Ninguno" a "Recuento"
+Configuración > Configuración de transiciones -- Barrido completo > Picos se cambió de Faltante a "3"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de precursores se cambió de "Ninguno" a "Centroide"
+Configuración > Configuración de transiciones -- Barrido completo > Exactitud de masa se cambió de Faltante a "10"
+Configuración > Configuración de transiciones -- Barrido completo > Enriquecimiento del marcaje isotópico se cambió de Faltante a "Predeterminado"
+
+Undo Redo : Se cambió Configuración de transiciones -- Barrido completo
+Summary   : Se cambió Configuración > Configuración de transiciones -- Barrido completo
+All Info  :
+Se cambió Configuración de transiciones -- Barrido completo
+Configuración > Configuración de transiciones -- Barrido completo > Método de adquisición se cambió de "Ninguno" a "PRM"
+Configuración > Configuración de transiciones -- Barrido completo > Analizador de masas de productos se cambió de "Ninguno" a "Centroide"
+Configuración > Configuración de transiciones -- Barrido completo > Exactitud de masa se cambió de Faltante a "10"
+Configuración > Configuración de transiciones -- Barrido completo > Tipo de filtro de tiempo de retención se cambió de "Usar solo barridos dentro del intervalo de tiempo de las identificaciones MS/MS" a "Incluir todos los barridos coincidentes"
+Configuración > Configuración de transiciones -- Barrido completo > Longitud del filtro de tiempo de retención se cambió de "5" a "0"
+
+Undo Redo : Se importaron resultados de 4 archivos
+Summary   : Se importaron resultados de 4 archivos
+All Info  :
+Se importaron resultados de 4 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "PRM_01fmol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "PRM_1fmol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "PRM_10fmol.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "PRM_100fmol.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "PRM_01fmol.mzML",
+    "PRM_1fmol.mzML",
+    "PRM_10fmol.mzML",
+    "PRM_100fmol.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se agregó la biblioteca espectral "Tutorial_DIA"
+Summary   : Se agregó la biblioteca espectral "Tutorial_DIA"
+All Info  :
+Se agregó la biblioteca espectral "Tutorial_DIA"
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "DIA_PROCAL.tsv.speclib", Tipo de puntuación = "Valor q", Umbral de puntuación = "0,01" }
+Crear biblioteca espectral > Péptidos estándar de iRT es Ninguno
+Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Crear biblioteca espectral > Flujo de trabajo es "DIA"
+Crear biblioteca espectral > Tipo de archivo de entrada es "Resultados de búsqueda (crear biblioteca directamente)"
+Extra Info: Archivos de búsqueda = 
+[
+    {
+        Archivo = "DIA_PROCAL.tsv.speclib",
+        Tipo de puntuación = "Valor q",
+        Umbral de puntuación = "0,01"
+    }
+],
+Péptidos estándar de iRT = Ninguno,
+Incluir coincidencias ambiguas = False,
+Filtrar por péptidos del documento = False,
+Flujo de trabajo = "DIA",
+Tipo de archivo de entrada = "Resultados de búsqueda (crear biblioteca directamente)"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DIA_01fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DIA_1fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DIA_10fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DIA_100fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas del precursor es "2, 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tolerancia de coincidencia de iones es "0,05" m/z
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > m/z máx. de iones es "2000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Método de adquisición es "DIA"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento es "DIA_40windows"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ancho de aislamiento es "Resultados"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas es Vacío
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Predeterminado"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Tipo de filtro de tiempo de retención es "Usar solo barridos dentro del intervalo de tiempo de las identificaciones MS/MS"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Longitud del filtro de tiempo de retención es "5"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "PROCAL.fasta"
+Importar búsqueda de péptidos > Importar FASTA > Método de generación de señuelos es "Mezclar secuencia"
+Importar búsqueda de péptidos > Importar FASTA > Señuelos por diana es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "40"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "40"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "DIA_01fmol.mzML",
+        "DIA_1fmol.mzML",
+        "DIA_10fmol.mzML",
+        "DIA_100fmol.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos"
+},
+Establecer configuración de transiciones = 
+{
+    Cargas del precursor = "2, 3",
+    Tolerancia de coincidencia de iones = "0,05" m/z,
+    Seleccionar mín. de iones producto = "3",
+    m/z máx. de iones = "2000"
+},
+Establecer configuración de barrido completo = 
+{
+    Método de adquisición = "DIA",
+    Esquema de aislamiento = "DIA_40windows": 
+{
+        Ancho de aislamiento = "Resultados",
+        Ventanas de aislamiento predefinidas = Vacío
+    },
+    Enriquecimiento del marcaje isotópico = "Predeterminado",
+    Tipo de filtro de tiempo de retención = "Usar solo barridos dentro del intervalo de tiempo de las identificaciones MS/MS",
+    Longitud del filtro de tiempo de retención = "5"
+},
+Importar FASTA = 
+{
+    Archivo FASTA = "PROCAL.fasta",
+    Método de generación de señuelos = "Mezclar secuencia",
+    Señuelos por diana = "1"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "1",
+    Péptidos asignados = "40",
+    Dianas proteicas = "1",
+    Dianas peptídicas = "40"
+}
+
+Undo Redo : Se agregó la biblioteca espectral "Tutorial_DDA"
+Summary   : Se agregó la biblioteca espectral "Tutorial_DDA"
+All Info  :
+Se agregó la biblioteca espectral "Tutorial_DDA"
+Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "msms.txt", Tipo de puntuación = "MaxQuant PEP", Umbral de puntuación = "0,05" }
+Crear biblioteca espectral > Péptidos estándar de iRT es Ninguno
+Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Crear biblioteca espectral > Flujo de trabajo es "DDA con filtrado de MS1"
+Crear biblioteca espectral > Tipo de archivo de entrada es "Resultados de búsqueda (crear biblioteca directamente)"
+Extra Info: Archivos de búsqueda = 
+[
+    {
+        Archivo = "msms.txt",
+        Tipo de puntuación = "MaxQuant PEP",
+        Umbral de puntuación = "0,05"
+    }
+],
+Péptidos estándar de iRT = Ninguno,
+Incluir coincidencias ambiguas = False,
+Filtrar por péptidos del documento = False,
+Flujo de trabajo = "DDA con filtrado de MS1",
+Tipo de archivo de entrada = "Resultados de búsqueda (crear biblioteca directamente)"
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DDA_01fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DDA_1fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DDA_10fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "DDA_100fmol.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Método de adquisición es "Ninguno"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de productos es "Ninguno"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Resolución es Faltante
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Enriquecimiento del marcaje isotópico es "Predeterminado"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Tipo de filtro de tiempo de retención es "Usar solo barridos dentro del intervalo de tiempo de las identificaciones MS/MS"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Longitud del filtro de tiempo de retención es "5"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "PROCAL.fasta"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "40"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "40"
+Extra Info: Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "DDA_01fmol.mzML",
+        "DDA_1fmol.mzML",
+        "DDA_10fmol.mzML",
+        "DDA_100fmol.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos"
+},
+Establecer configuración de barrido completo = 
+{
+    Método de adquisición = "Ninguno",
+    Analizador de masas de productos = "Ninguno",
+    Resolución = Faltante,
+    Enriquecimiento del marcaje isotópico = "Predeterminado",
+    Tipo de filtro de tiempo de retención = "Usar solo barridos dentro del intervalo de tiempo de las identificaciones MS/MS",
+    Longitud del filtro de tiempo de retención = "5"
+},
+Importar FASTA = 
+{
+    Archivo FASTA = "PROCAL.fasta"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "1",
+    Péptidos asignados = "40",
+    Dianas proteicas = "1",
+    Dianas peptídicas = "40"
+}
+

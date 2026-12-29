@@ -1,0 +1,299 @@
+Undo Redo : 29 Peptid-Decoys mit der Methode Umgekehrte Sequenz hinzugefügt
+Summary   : 29 Peptid-Decoys mit der Methode Umgekehrte Sequenz hinzugefügt
+All Info  :
+29 Peptid-Decoys mit der Methode Umgekehrte Sequenz hinzugefügt
+
+Undo Redo : Ergebnisse aus 5 Dateien importiert
+Summary   : Ergebnisse aus 5 Dateien importiert
+All Info  :
+Ergebnisse aus 5 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "olgas_S130501_006_StC-DosR_B2.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "olgas_S130501_007_StC-DosR_C2.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "olgas_S130501_008_StC-DosR_A4.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "olgas_S130501_009_StC-DosR_B4.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "olgas_S130501_010_StC-DosR_C4.wiff"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Einstellungen für den Ergebnisimport > Entferntes Präfix ist "olgas_S130501_0"
+Extra Info: Dateinamen = 
+[
+    "olgas_S130501_006_StC-DosR_B2.wiff",
+    "olgas_S130501_007_StC-DosR_C2.wiff",
+    "olgas_S130501_008_StC-DosR_A4.wiff",
+    "olgas_S130501_009_StC-DosR_B4.wiff",
+    "olgas_S130501_010_StC-DosR_C4.wiff"
+],
+Ein neues Replikat hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele",
+Entferntes Präfix = "olgas_S130501_0"
+
+Undo Redo : Standardtyp für IPVDSIYSPVLK festgelegt
+Summary   : Targets > PosCtrl > IPVDSIYSPVLK > Standardtyp geändert von Fehlend in "QC"
+All Info  :
+Standardtyp für IPVDSIYSPVLK festgelegt
+Targets > PosCtrl > IPVDSIYSPVLK > Standardtyp geändert von Fehlend in "QC"
+
+Undo Redo : Standardtyp für YFNDGDIVEGTIVK festgelegt
+Summary   : Targets > PosCtrl > YFNDGDIVEGTIVK > Standardtyp geändert von Fehlend in "QC"
+All Info  :
+Standardtyp für YFNDGDIVEGTIVK festgelegt
+Targets > PosCtrl > YFNDGDIVEGTIVK > Standardtyp geändert von Fehlend in "QC"
+
+Undo Redo : Standardtyp für DFDSLGTLR festgelegt
+Summary   : Targets > PosCtrl > DFDSLGTLR > Standardtyp geändert von Fehlend in "QC"
+All Info  :
+Standardtyp für DFDSLGTLR festgelegt
+Targets > PosCtrl > DFDSLGTLR > Standardtyp geändert von Fehlend in "QC"
+
+Undo Redo : Standardtyp für R.GGYAGMLVGSVGETVAQLAR.T [267, 286] festgelegt
+Summary   : Targets > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Standardtyp geändert von Fehlend in "QC"
+All Info  :
+Standardtyp für R.GGYAGMLVGSVGETVAQLAR.T [267, 286] festgelegt
+Targets > Rv2623|TB31.7 > R.GGYAGMLVGSVGETVAQLAR.T [267, 286] > Standardtyp geändert von Fehlend in "QC"
+
+Undo Redo : Target iRTpeptides > LGGNEQVTR gelöscht
+Summary   : Target iRTpeptides > LGGNEQVTR gelöscht
+All Info  :
+Target iRTpeptides > LGGNEQVTR gelöscht
+
+Undo Redo : Target Decoys > GGYAGMLVGSVGETVAQLAR gelöscht
+Summary   : Target Decoys > GGYAGMLVGSVGETVAQLAR gelöscht
+All Info  :
+Target Decoys > GGYAGMLVGSVGETVAQLAR gelöscht
+
+Undo Redo : Peaks mit "test1" neu integriert
+Summary   : Peaks mit "test1" neu integriert
+All Info  :
+Peaks mit "test1" neu integriert
+Neu integrieren > Peak-Scoring-Modell ist "test1"
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Intensität", Gewicht = "-0,10947836875728521", Prozentualer Beitrag = "-0,03" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Retentionszeitdifferenz", Gewicht = "-0,76894443580353344", Prozentualer Beitrag = "0,067" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Bibliotheks-Skalarprodukt der Intensitäten", Gewicht = "1,91473907688983", Prozentualer Beitrag = "0,071" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Form (gewichtet)", Gewicht = "0,96466968520142871", Prozentualer Beitrag = "0,064" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Koelution (gewichtet)", Gewicht = "0,026509426067219982", Prozentualer Beitrag = "-0,023" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Anzahl Koelutionen", Gewicht = "0,18216008395060473", Prozentualer Beitrag = "0,062" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Signal-Rausch-Verhältnis", Gewicht = "0,22290546128402258", Prozentualer Beitrag = "0,053" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Referenz-Skalarprodukt der Intensitäten", Gewicht = "0,55286410992793522", Prozentualer Beitrag = "0,023" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Referenzform (gewichtet)", Gewicht = "6,5432884658800239", Prozentualer Beitrag = "0,406" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Referenz-Koelution (gewichtet)", Gewicht = "-0,035670132456496063", Prozentualer Beitrag = "0,028" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Anzahl Koelutionen der Referenz", Gewicht = "0,52845914321359422", Prozentualer Beitrag = "0,099" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Intensität des Standards", Gewicht = "0,65850313905602031", Prozentualer Beitrag = "0,181" }
+Neu integrieren > Peak-Scoring-Modell > Decoys verwenden ist True
+Neu integrieren > Peak-Scoring-Modell > Verwendet zweitbeste Peaks ist False
+Neu integrieren > Alle Peaks integrieren ist True
+Neu integrieren > Manuelle Integration überschreiben ist True
+Extra Info: Peak-Scoring-Modell = "test1": 
+{
+    Feature-Scores = 
+    [
+        {
+            Score-Name = "Intensität",
+            Gewicht = "-0,10947836875728521",
+            Prozentualer Beitrag = "-0,03"
+        },
+        {
+            Score-Name = "Retentionszeitdifferenz",
+            Gewicht = "-0,76894443580353344",
+            Prozentualer Beitrag = "0,067"
+        },
+        {
+            Score-Name = "Bibliotheks-Skalarprodukt der Intensitäten",
+            Gewicht = "1,91473907688983",
+            Prozentualer Beitrag = "0,071"
+        },
+        {
+            Score-Name = "Form (gewichtet)",
+            Gewicht = "0,96466968520142871",
+            Prozentualer Beitrag = "0,064"
+        },
+        {
+            Score-Name = "Koelution (gewichtet)",
+            Gewicht = "0,026509426067219982",
+            Prozentualer Beitrag = "-0,023"
+        },
+        {
+            Score-Name = "Anzahl Koelutionen",
+            Gewicht = "0,18216008395060473",
+            Prozentualer Beitrag = "0,062"
+        },
+        {
+            Score-Name = "Signal-Rausch-Verhältnis",
+            Gewicht = "0,22290546128402258",
+            Prozentualer Beitrag = "0,053"
+        },
+        {
+            Score-Name = "Referenz-Skalarprodukt der Intensitäten",
+            Gewicht = "0,55286410992793522",
+            Prozentualer Beitrag = "0,023"
+        },
+        {
+            Score-Name = "Referenzform (gewichtet)",
+            Gewicht = "6,5432884658800239",
+            Prozentualer Beitrag = "0,406"
+        },
+        {
+            Score-Name = "Referenz-Koelution (gewichtet)",
+            Gewicht = "-0,035670132456496063",
+            Prozentualer Beitrag = "0,028"
+        },
+        {
+            Score-Name = "Anzahl Koelutionen der Referenz",
+            Gewicht = "0,52845914321359422",
+            Prozentualer Beitrag = "0,099"
+        },
+        {
+            Score-Name = "Intensität des Standards",
+            Gewicht = "0,65850313905602031",
+            Prozentualer Beitrag = "0,181"
+        }
+    ],
+    Decoys verwenden = True,
+    Verwendet zweitbeste Peaks = False
+},
+Alle Peaks integrieren = True,
+Manuelle Integration überschreiben = True
+
+Undo Redo : Peaks mit "test1" neu integriert
+Summary   : Peaks mit "test1" neu integriert
+All Info  :
+Peaks mit "test1" neu integriert
+Neu integrieren > Peak-Scoring-Modell ist "test1"
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Intensität", Gewicht = "-0,10947836875728521", Prozentualer Beitrag = "-0,03" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Retentionszeitdifferenz", Gewicht = "-0,76894443580353344", Prozentualer Beitrag = "0,067" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Bibliotheks-Skalarprodukt der Intensitäten", Gewicht = "1,91473907688983", Prozentualer Beitrag = "0,071" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Form (gewichtet)", Gewicht = "0,96466968520142871", Prozentualer Beitrag = "0,064" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Koelution (gewichtet)", Gewicht = "0,026509426067219982", Prozentualer Beitrag = "-0,023" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Anzahl Koelutionen", Gewicht = "0,18216008395060473", Prozentualer Beitrag = "0,062" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Signal-Rausch-Verhältnis", Gewicht = "0,22290546128402258", Prozentualer Beitrag = "0,053" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Referenz-Skalarprodukt der Intensitäten", Gewicht = "0,55286410992793522", Prozentualer Beitrag = "0,023" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Referenzform (gewichtet)", Gewicht = "6,5432884658800239", Prozentualer Beitrag = "0,406" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Referenz-Koelution (gewichtet)", Gewicht = "-0,035670132456496063", Prozentualer Beitrag = "0,028" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Anzahl Koelutionen der Referenz", Gewicht = "0,52845914321359422", Prozentualer Beitrag = "0,099" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Intensität des Standards", Gewicht = "0,65850313905602031", Prozentualer Beitrag = "0,181" }
+Neu integrieren > Peak-Scoring-Modell > Decoys verwenden ist True
+Neu integrieren > Peak-Scoring-Modell > Verwendet zweitbeste Peaks ist False
+Neu integrieren > Nur signifikante q-Werte integrieren ist True
+Neu integrieren > q-Wert-Schwellenwert ist "0,001"
+Neu integrieren > Manuelle Integration überschreiben ist True
+Extra Info: Peak-Scoring-Modell = "test1": 
+{
+    Feature-Scores = 
+    [
+        {
+            Score-Name = "Intensität",
+            Gewicht = "-0,10947836875728521",
+            Prozentualer Beitrag = "-0,03"
+        },
+        {
+            Score-Name = "Retentionszeitdifferenz",
+            Gewicht = "-0,76894443580353344",
+            Prozentualer Beitrag = "0,067"
+        },
+        {
+            Score-Name = "Bibliotheks-Skalarprodukt der Intensitäten",
+            Gewicht = "1,91473907688983",
+            Prozentualer Beitrag = "0,071"
+        },
+        {
+            Score-Name = "Form (gewichtet)",
+            Gewicht = "0,96466968520142871",
+            Prozentualer Beitrag = "0,064"
+        },
+        {
+            Score-Name = "Koelution (gewichtet)",
+            Gewicht = "0,026509426067219982",
+            Prozentualer Beitrag = "-0,023"
+        },
+        {
+            Score-Name = "Anzahl Koelutionen",
+            Gewicht = "0,18216008395060473",
+            Prozentualer Beitrag = "0,062"
+        },
+        {
+            Score-Name = "Signal-Rausch-Verhältnis",
+            Gewicht = "0,22290546128402258",
+            Prozentualer Beitrag = "0,053"
+        },
+        {
+            Score-Name = "Referenz-Skalarprodukt der Intensitäten",
+            Gewicht = "0,55286410992793522",
+            Prozentualer Beitrag = "0,023"
+        },
+        {
+            Score-Name = "Referenzform (gewichtet)",
+            Gewicht = "6,5432884658800239",
+            Prozentualer Beitrag = "0,406"
+        },
+        {
+            Score-Name = "Referenz-Koelution (gewichtet)",
+            Gewicht = "-0,035670132456496063",
+            Prozentualer Beitrag = "0,028"
+        },
+        {
+            Score-Name = "Anzahl Koelutionen der Referenz",
+            Gewicht = "0,52845914321359422",
+            Prozentualer Beitrag = "0,099"
+        },
+        {
+            Score-Name = "Intensität des Standards",
+            Gewicht = "0,65850313905602031",
+            Prozentualer Beitrag = "0,181"
+        }
+    ],
+    Decoys verwenden = True,
+    Verwendet zweitbeste Peaks = False
+},
+Nur signifikante q-Werte integrieren = True,
+q-Wert-Schwellenwert = "0,001",
+Manuelle Integration überschreiben = True
+
+Undo Redo : Peaks mit "testDIA" neu integriert
+Summary   : Peaks mit "testDIA" neu integriert
+All Info  :
+Peaks mit "testDIA" neu integriert
+Neu integrieren > Peak-Scoring-Modell ist "testDIA"
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Intensität", Gewicht = "0,29003346808583763", Prozentualer Beitrag = "0,067" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Form (gewichtet)", Gewicht = "5,9841147990602224", Prozentualer Beitrag = "0,519" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Koelution (gewichtet)", Gewicht = "-0,062380571329079877", Prozentualer Beitrag = "0,103" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Anzahl Koelutionen", Gewicht = "0,668140904775243", Prozentualer Beitrag = "0,15" }
+Neu integrieren > Peak-Scoring-Modell > Feature-Scores : enthält { Score-Name = "Signal-Rausch-Verhältnis", Gewicht = "0,796767785174247", Prozentualer Beitrag = "0,161" }
+Neu integrieren > Peak-Scoring-Modell > Decoys verwenden ist False
+Neu integrieren > Peak-Scoring-Modell > Verwendet zweitbeste Peaks ist True
+Neu integrieren > Alle Peaks integrieren ist True
+Neu integrieren > Manuelle Integration überschreiben ist True
+Extra Info: Peak-Scoring-Modell = "testDIA": 
+{
+    Feature-Scores = 
+    [
+        {
+            Score-Name = "Intensität",
+            Gewicht = "0,29003346808583763",
+            Prozentualer Beitrag = "0,067"
+        },
+        {
+            Score-Name = "Form (gewichtet)",
+            Gewicht = "5,9841147990602224",
+            Prozentualer Beitrag = "0,519"
+        },
+        {
+            Score-Name = "Koelution (gewichtet)",
+            Gewicht = "-0,062380571329079877",
+            Prozentualer Beitrag = "0,103"
+        },
+        {
+            Score-Name = "Anzahl Koelutionen",
+            Gewicht = "0,668140904775243",
+            Prozentualer Beitrag = "0,15"
+        },
+        {
+            Score-Name = "Signal-Rausch-Verhältnis",
+            Gewicht = "0,796767785174247",
+            Prozentualer Beitrag = "0,161"
+        }
+    ],
+    Decoys verwenden = False,
+    Verwendet zweitbeste Peaks = True
+},
+Alle Peaks integrieren = True,
+Manuelle Integration überschreiben = True
+

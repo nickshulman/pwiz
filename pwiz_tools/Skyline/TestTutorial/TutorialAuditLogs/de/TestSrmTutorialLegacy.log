@@ -1,0 +1,344 @@
+Undo Redo : Peptideinstellungen geändert
+Summary   : Einstellungen > Peptideinstellungen geändert
+All Info  :
+Peptideinstellungen geändert
+Einstellungen > Peptideinstellungen > Hintergrundproteom geändert von "None" in "TubercuList_v2-6"
+Einstellungen > Peptideinstellungen > Hintergrundproteom > Datenbankpfad des Hintergrundproteoms ist "TubercuList_v2_6.protdb"
+Einstellungen > Peptideinstellungen -- Filter > N-terminale AS ausschließen geändert von "25" in "0"
+Einstellungen > Peptideinstellungen -- Filter > Min. Länge geändert von "8" in "7"
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Mtb_proteome_library" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "Mtb_proteome_library" > Pfad ist "Mtb_DirtyPeptides_QT_filtered_cons.sptxt"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(2) (C-term K)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminosäure ist "K"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus ist "C"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopische Masse ist "8,014199"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Mittlere Masse ist "7,941847"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:13C(6)15N(4) (C-term R)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Aminosäure ist "R"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Terminus ist "C"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Monoisotopische Masse ist "10,008269"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Mittlere Masse ist "9,928665"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N ist True
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert von "Keine" in "SCIEX"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "2", Steigung = "0,049", Achsenabschnitt = "-1" }
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "3", Steigung = "0,048", Achsenabschnitt = "-2" }
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "4", Steigung = "0,05", Achsenabschnitt = "-2" }
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Schrittweite ist "3"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Schrittanzahl ist "3"
+Einstellungen > Übergangseinstellungen -- Filter > Peptid-Vorläuferladungen geändert von "2" in "2, 3"
+Einstellungen > Übergangseinstellungen -- Filter > Peptid-Ionenladungen geändert von "1" in "1, 2"
+Einstellungen > Übergangseinstellungen -- Filter > Beginn der Fragmentionenauswahl geändert von "m/z > Vorläufer" in "Ion 1"
+Einstellungen > Übergangseinstellungen -- Filter > Ende der Fragmentionenauswahl geändert von "3 Ionen" in "letztes Ion"
+Einstellungen > Übergangseinstellungen -- Filter > Spezielle Ionen: alle entfernt
+Einstellungen > Übergangseinstellungen -- Filter > Vorläufer-m/z-Ausschlussfenster geändert von "0" in "5"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Toleranz für Ionenzuordnung geändert von "0,5" m/z in "1" m/z
+Einstellungen > Übergangseinstellungen -- Bibliothek > Fragmentionen geändert von "3" in "5"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Auswählen geändert von "Aus gefilterten Ionenladungen und -typen" in "Aus gefilterten Fragmentionen"
+Einstellungen > Übergangseinstellungen -- Gerät > Min. m/z geändert von "50" in "300"
+Einstellungen > Übergangseinstellungen -- Gerät > Max. m/z geändert von "1500" in "1250"
+
+Undo Redo : 30 Peptide eingefügt
+Summary   : 30 Peptide eingefügt
+All Info  :
+30 Peptide eingefügt
+Extra Info: Peptidsequenz	Proteinname	Proteinbeschreibung
+VTTSTGASYSYDR	Rv1812c_Rv1812c	
+VIGVPAMFAAGDVAAAR	Rv1812c_Rv1812c	
+ADLLAAAAPR	Rv1812c_Rv1812c	
+AIVHTAAELVDAR	Rv2027c_dosT	
+GVLGALIEEPKPIR	Rv2027c_dosT	
+SAIFDLHAGPSR	Rv2027c_dosT	
+EFPDVAVFSGGR	Rv0079_Rv0079	
+AQAATAGIDDLRPALIR	Rv0079_Rv0079	
+LTTPAEALVTR	Rv0079_Rv0079	
+GQGAVAGALLGSVSSSLVR	Rv1996_Rv1996	
+LNWAPIEWR	Rv1996_Rv1996	
+AVVNSGQAPVIVAR	Rv1996_Rv1996	
+ELVGVGLAR	Rv1738_Rv1738	
+NVPEIGDELSVAR	Rv1738_Rv1738	
+VSTHDIEAVTHQPAR	Rv1738_Rv1738	
+HLIDDALK	Rv2623_TB31.7	
+LLGSVSSGLLR	Rv2623_TB31.7	
+GGYAGMLVGSVGETVAQLAR	Rv2623_TB31.7	
+SEFAYGSFVR	Rv2031c_hspX	
+TVSLPVGADEDDIK	Rv2031c_hspX	
+GILTVSVAVSEGKPTEK	Rv2031c_hspX	
+GLAAGLDPNTATAGELAR	Rv2626c_hrp1	
+LVGIVTEADIAR	Rv2626c_hrp1	
+HLPEHAIVQFVK	Rv2626c_hrp1	
+GLGVIGLLIEDPKPLR	Rv3132c_devS	
+LSDVVDDLQDVIQEIR	Rv3132c_devS	
+TTIYDLHGASQGITR	Rv3132c_devS	
+VPAARPDVAVLDVR	Rv3133c_devR	
+LPDGNGIELC[+57]R	Rv3133c_devR	
+TLLGLLSEGLTNK	Rv3133c_devR	
+		
+
+Undo Redo : Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "3"
+Summary   : Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "3"
+All Info  :
+Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "3"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert von "0" in "3"
+
+Undo Redo : Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "4"
+Summary   : Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "4"
+All Info  :
+Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "4"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert von "0" in "4"
+
+Undo Redo : Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "5"
+Summary   : Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "5"
+All Info  :
+Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert in "5"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert von "0" in "5"
+
+Undo Redo : Peptideinstellungen -- Bibliothek > Bibliotheken : "Mtb_hDP_20140210" wurde hinzugefügt
+Summary   : Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Mtb_hDP_20140210" wurde hinzugefügt
+All Info  :
+Peptideinstellungen -- Bibliothek > Bibliotheken : "Mtb_hDP_20140210" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Mtb_hDP_20140210" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "Mtb_hDP_20140210" > Pfad ist "Mtb_hDP_20140210.blib"
+
+Undo Redo : Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert
+Summary   : Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert
+All Info  :
+Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Schrittweite geändert von "3" in "2"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Schrittanzahl geändert von "3" in "5"
+
+Undo Redo : Übergangsliste aus der Zwischenablage importiert
+Summary   : Übergangsliste aus der Zwischenablage importiert
+All Info  :
+Übergangsliste aus der Zwischenablage importiert
+Extra Info: 143 Übergänge hinzugefügt
+Proteine zuordnen aktiviert
+Spalten erkannt als 'Proteinname';'Modifizierte Peptidsequenz';'Vorläufer-m/z';'Fragment-m/z'
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1217,530841
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1116,483162
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1029,451134
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	928,403455
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	800,344878
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	740,392497
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	669,355383
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	497,306976
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	629,317831
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	679,412504
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	566,32844
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	424,254212
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	353,217098
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	1092,567167
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	955,508255
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	854,460576
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	546,787221
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	427,733926
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	991,581026
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	878,496962
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	620,411776
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	673,407504
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	616,865472
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	862,44051
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	497,270591
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	561,800132
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	505,2581
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	374,210421
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	1014,524239
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	703,376118
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	632,339005
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	533,270591
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	507,765758
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	963,597345
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	848,570402
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	579,385226
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	482,30231
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	424,788839
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	866,496962
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	698,407084
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	569,364491
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	484,275958
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	433,752119
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	1127,665818
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	1014,581754
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	901,49769
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	658,375784
+Rv1996_Rv1996	LNWAPIEWR	597,818325	967,502382
+Rv1996_Rv1996	LNWAPIEWR	597,818325	781,423069
+Rv1996_Rv1996	LNWAPIEWR	597,818325	710,385955
+Rv1996_Rv1996	LNWAPIEWR	597,818325	371,206534
+Rv1996_Rv1996	LNWAPIEWR	597,818325	355,696615
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	1007,587174
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	920,555145
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	735,475104
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	664,43799
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	660,387103
+Rv1738_Rv1738	ELVGVGLAR	462,281044	681,428154
+Rv1738_Rv1738	ELVGVGLAR	462,281044	582,35974
+Rv1738_Rv1738	ELVGVGLAR	462,281044	525,338276
+Rv1738_Rv1738	ELVGVGLAR	462,281044	426,269862
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	1195,619262
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	969,523905
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	856,439841
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	684,391434
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	598,313269
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	719,382266
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	618,334588
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	481,275676
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	353,217098
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	623,824335
+Rv2623_TB31.7	HLIDDALK	466,768191	795,470195
+Rv2623_TB31.7	HLIDDALK	466,768191	682,386131
+Rv2623_TB31.7	HLIDDALK	466,768191	454,275124
+Rv2623_TB31.7	HLIDDALK	466,768191	339,248181
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	998,58684
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	885,502776
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	828,481312
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	741,449283
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	642,380869
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	1197,646145
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	954,524239
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	568,34409
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	497,306976
+Rv2031c_hspX	SEFAYGSFVR	586,784147	956,486397
+Rv2031c_hspX	SEFAYGSFVR	586,784147	809,417983
+Rv2031c_hspX	SEFAYGSFVR	586,784147	738,380869
+Rv2031c_hspX	SEFAYGSFVR	586,784147	575,317541
+Rv2031c_hspX	SEFAYGSFVR	586,784147	369,694073
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	1066,514244
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	870,393067
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	627,307546
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	533,76076
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	883,461087
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	776,937245
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	720,395213
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	669,871373
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	620,337166
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	1225,604674
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	1110,577731
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	727,397248
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	369,248399
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	555,792504
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	1054,576669
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	884,471141
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	785,402727
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	684,355049
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	555,312455
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	812,512
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	741,474886
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	628,390822
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	401,263831
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	588,336772
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	977,565376
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	620,411776
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	395,264049
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	687,423154
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	630,881122
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	1010,550454
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	882,491876
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	668,396519
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	555,312455
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	877,44574
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	799,429611
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	720,877099
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	664,335067
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	525,289931
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	468,747899
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	993,56029
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	781,480583
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	682,41217
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	399,222578
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	694,897834
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	928,454445
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	757,390054
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	587,284526
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	458,241933
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	570,770714
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	1152,671414
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	1039,58735
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	869,481822
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	756,397758
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	540,323136
+
+Undo Redo : Ergebnisse aus 4 Dateien importiert
+Summary   : Ergebnisse aus 4 Dateien importiert
+All Info  :
+Ergebnisse aus 4 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CEO_1.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CEO_2.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CEO_3.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CEO_4.wiff"
+Einstellungen für den Ergebnisimport > Ein neues Replikat hinzufügen ist True
+Einstellungen für den Ergebnisimport > Replikatname ist "CEO"
+Einstellungen für den Ergebnisimport > Optimierung ist "Kollisionsenergie"
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "CEO_1.wiff",
+    "CEO_2.wiff",
+    "CEO_3.wiff",
+    "CEO_4.wiff"
+],
+Ein neues Replikat hinzufügen = True,
+Replikatname = "CEO",
+Optimierung = "Kollisionsenergie",
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Ergebnisse aus 2 Dateien importiert
+Summary   : Ergebnisse aus 2 Dateien importiert
+All Info  :
+Ergebnisse aus 2 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_plus10.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "CE_minus10.wiff"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "CE_plus10.wiff",
+    "CE_minus10.wiff"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie geändert von "SCIEX" in "SRMcourse_20140211_Parameters_custom-CE-equation"
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "2", Steigung = "0,0239", Achsenabschnitt = "9,2348" }
+Einstellungen > Übergangseinstellungen -- Vorhersage > Kollisionsenergie > Regressionsparameter : enthält { Ladung = "3", Steigung = "0,057", Achsenabschnitt = "-8,077" }
+Einstellungen > Übergangseinstellungen -- Gerät > m/z-Toleranz für Methodenabgleich geändert von "0,055" in "0,01"
+
+Undo Redo : Ergebnisse verwaltet
+Summary   : Ergebnisse verwaltet
+All Info  :
+Ergebnisse verwaltet
+Alle Replikate entfernt
+
+Undo Redo : Ergebnisse aus 5 Dateien importiert
+Summary   : Ergebnisse aus 5 Dateien importiert
+All Info  :
+Ergebnisse aus 5 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "unscheduled_dwell10ms.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "unscheduled_dwell20ms.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "unscheduled_dwell40ms.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "unscheduled_dwell60ms.wiff"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "unscheduled_dwell100ms.wiff"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "unscheduled_dwell10ms.wiff",
+    "unscheduled_dwell20ms.wiff",
+    "unscheduled_dwell40ms.wiff",
+    "unscheduled_dwell60ms.wiff",
+    "unscheduled_dwell100ms.wiff"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+

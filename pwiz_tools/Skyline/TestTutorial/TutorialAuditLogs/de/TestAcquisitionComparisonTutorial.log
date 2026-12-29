@@ -1,0 +1,253 @@
+Undo Redo : Peptideinstellungen -- Bibliothek > Bibliotheken : "PROCAL" wurde hinzugefügt
+Summary   : Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "PROCAL" wurde hinzugefügt
+All Info  :
+Peptideinstellungen -- Bibliothek > Bibliotheken : "PROCAL" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "PROCAL" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "PROCAL" > Pfad ist "PROCAL.blib"
+
+Undo Redo : FASTA aus "PROCAL.FASTA" importiert
+Summary   : FASTA aus "PROCAL.FASTA" importiert
+All Info  :
+FASTA aus "PROCAL.FASTA" importiert
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y" in "y, b, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "f, p"
+Einstellungen > Übergangseinstellungen -- Filter > Beginn der Fragmentionenauswahl geändert von "m/z > Vorläufer" in "Ion 2"
+Einstellungen > Übergangseinstellungen -- Filter > Ende der Fragmentionenauswahl geändert von "3 Ionen" in "letztes Ion"
+Einstellungen > Übergangseinstellungen -- Filter > Spezielle Ionen: alle entfernt
+Einstellungen > Übergangseinstellungen -- Bibliothek > Mindestanzahl Fragmentionen geändert von "0" in "6"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Fragmentionen geändert von "3" in "6"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Auswählen geändert von "Aus gefilterten Ionenladungen und -typen" in "Aus gefilterten Fragmentionen"
+Einstellungen > Übergangseinstellungen -- Integration > Alle integrieren geändert von False in True
+Einstellungen > Übergangseinstellungen -- Gerät > Min. m/z geändert von "50" in "350"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "3"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "10"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Anreicherung der Isotopenmarkierung geändert von Fehlend in "Standard"
+
+Undo Redo : Übergangseinstellungen -- Full-Scan geändert
+Summary   : Einstellungen > Übergangseinstellungen -- Full-Scan geändert
+All Info  :
+Übergangseinstellungen -- Full-Scan geändert
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "PRM"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "10"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Typ des Retentionszeitfilters geändert von "Nur Scans im Zeitfenster der MS/MS-IDs verwenden" in "Alle passenden Scans einschließen"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "5" in "0"
+
+Undo Redo : Ergebnisse aus 4 Dateien importiert
+Summary   : Ergebnisse aus 4 Dateien importiert
+All Info  :
+Ergebnisse aus 4 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "PRM_01fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "PRM_1fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "PRM_10fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "PRM_100fmol.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "PRM_01fmol.mzML",
+    "PRM_1fmol.mzML",
+    "PRM_10fmol.mzML",
+    "PRM_100fmol.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Spektralbibliothek "Tutorial_DIA" hinzugefügt
+Summary   : Spektralbibliothek "Tutorial_DIA" hinzugefügt
+All Info  :
+Spektralbibliothek "Tutorial_DIA" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "DIA_PROCAL.tsv.speclib", Score-Typ = "q-Wert", Score-Schwellenwert = "0,01" }
+Spektralbibliothek erstellen > iRT-Standardpeptide ist Keine
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Spektralbibliothek erstellen > Workflow ist "DIA"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "DIA_PROCAL.tsv.speclib",
+        Score-Typ = "q-Wert",
+        Score-Schwellenwert = "0,01"
+    }
+],
+iRT-Standardpeptide = Keine,
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentpeptiden filtern = False,
+Workflow = "DIA",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DIA_01fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DIA_1fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DIA_10fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DIA_100fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Vorläuferladungen ist "2, 3"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Toleranz für Ionenzuordnung ist "0,05" m/z
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Min. Fragmentionen auswählen ist "3"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Max. Ionen-m/z ist "2000"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Aufnahmemethode ist "DIA"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema ist "DIA_40windows"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Isolationsbreite ist "Ergebnisse"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster ist Leer
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Standard"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Typ des Retentionszeitfilters ist "Nur Scans im Zeitfenster der MS/MS-IDs verwenden"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Länge des Retentionszeitfilters ist "5"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "PROCAL.fasta"
+Peptidsuche importieren > FASTA importieren > Decoy-Generierungsmethode ist "Sequenz mischen"
+Peptidsuche importieren > FASTA importieren > Decoys pro Target ist "1"
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Zwischen Proteinen dupliziert"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "40"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "1"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "40"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "DIA_01fmol.mzML",
+        "DIA_1fmol.mzML",
+        "DIA_10fmol.mzML",
+        "DIA_100fmol.mzML"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele"
+},
+Übergangseinstellungen konfigurieren = 
+{
+    Vorläuferladungen = "2, 3",
+    Toleranz für Ionenzuordnung = "0,05" m/z,
+    Min. Fragmentionen auswählen = "3",
+    Max. Ionen-m/z = "2000"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Aufnahmemethode = "DIA",
+    Isolationsschema = "DIA_40windows": 
+{
+        Isolationsbreite = "Ergebnisse",
+        Vordefinierte Isolationsfenster = Leer
+    },
+    Anreicherung der Isotopenmarkierung = "Standard",
+    Typ des Retentionszeitfilters = "Nur Scans im Zeitfenster der MS/MS-IDs verwenden",
+    Länge des Retentionszeitfilters = "5"
+},
+FASTA importieren = 
+{
+    FASTA-Datei = "PROCAL.fasta",
+    Decoy-Generierungsmethode = "Sequenz mischen",
+    Decoys pro Target = "1"
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Zwischen Proteinen dupliziert",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "1",
+    Zugeordnete Peptide = "40",
+    Protein-Targets = "1",
+    Peptid-Targets = "40"
+}
+
+Undo Redo : Spektralbibliothek "Tutorial_DDA" hinzugefügt
+Summary   : Spektralbibliothek "Tutorial_DDA" hinzugefügt
+All Info  :
+Spektralbibliothek "Tutorial_DDA" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "msms.txt", Score-Typ = "MaxQuant PEP", Score-Schwellenwert = "0,05" }
+Spektralbibliothek erstellen > iRT-Standardpeptide ist Keine
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Spektralbibliothek erstellen > Workflow ist "DDA mit MS1-Filterung"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "msms.txt",
+        Score-Typ = "MaxQuant PEP",
+        Score-Schwellenwert = "0,05"
+    }
+],
+iRT-Standardpeptide = Keine,
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentpeptiden filtern = False,
+Workflow = "DDA mit MS1-Filterung",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DDA_01fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DDA_1fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DDA_10fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "DDA_100fmol.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Aufnahmemethode ist "Keine"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Fragment-Massenanalysator ist "Keine"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Auflösung ist Fehlend
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Standard"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Typ des Retentionszeitfilters ist "Nur Scans im Zeitfenster der MS/MS-IDs verwenden"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Länge des Retentionszeitfilters ist "5"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "PROCAL.fasta"
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Zwischen Proteinen dupliziert"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "40"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "1"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "40"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "DDA_01fmol.mzML",
+        "DDA_1fmol.mzML",
+        "DDA_10fmol.mzML",
+        "DDA_100fmol.mzML"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Aufnahmemethode = "Keine",
+    Fragment-Massenanalysator = "Keine",
+    Auflösung = Fehlend,
+    Anreicherung der Isotopenmarkierung = "Standard",
+    Typ des Retentionszeitfilters = "Nur Scans im Zeitfenster der MS/MS-IDs verwenden",
+    Länge des Retentionszeitfilters = "5"
+},
+FASTA importieren = 
+{
+    FASTA-Datei = "PROCAL.fasta"
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Zwischen Proteinen dupliziert",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "1",
+    Zugeordnete Peptide = "40",
+    Protein-Targets = "1",
+    Peptid-Targets = "40"
+}
+

@@ -1,45 +1,45 @@
-Undo Redo : Added spectral library "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib"
-Summary   : Added spectral library "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib"
+Undo Redo : Bibliothèque spectrale "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib" ajoutée
+Summary   : Bibliothèque spectrale "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib" ajoutée
 All Info  :
-Added spectral library "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib"
-EncyclopeDIA Search > FASTA settings > Max missed cleavages is "2"
-EncyclopeDIA Search > FASTA settings > FASTA file is "20230123-abundant-proteins.fasta"
-EncyclopeDIA Search > Koina settings > Default NCE is "33"
-EncyclopeDIA Search > Koina settings > Default charge is "3"
-EncyclopeDIA Search > Koina settings > Min charge is "2"
-EncyclopeDIA Search > Koina settings > Max charge is "3"
-EncyclopeDIA Search > Koina settings > Max missed cleavages is "2"
-EncyclopeDIA Search > Narrow window results : contains "23aug2017_hela_serum_timecourse_4mz_narrow_1.mzML"
-EncyclopeDIA Search > Narrow window results : contains "23aug2017_hela_serum_timecourse_4mz_narrow_2.mzML"
-EncyclopeDIA Search > Wide window results : contains "23aug2017_hela_serum_timecourse_wide_1a.mzML"
-EncyclopeDIA Search > Wide window results : contains "23aug2017_hela_serum_timecourse_wide_1b.mzML"
-EncyclopeDIA Search > EncyclopeDIA settings is { Enzyme = "Trypsin", Frag = "CID", Ptol = "10", PtolUnits = "PPM", Ftol = "10", FtolUnits = "PPM", Lftol = "10", LftolUnits = "PPM", Poffset = "0", Foffset = "0", PercolatorThreshold = "0,01", PercolatorTrainingSetSize = "500000", PercolatorTrainingFDR = "0", Acquisition = "DIA", NumberOfThreadsUsed = "1", ExpectedPeakWidth = "25", PrecursorWindowSize = "-1", NumberOfQuantitativePeaks = "5", MinNumOfQuantitativePeaks = "3", TopNTargetsUsed = "-1", QuantifyAcrossSamples = "False", NumberOfExtraDecoyLibrariesSearched = "0", VerifyModificationIons = "True", MinIntensity = "-1", RtWindowInMin = "-1", FilterPeaklists = "False", V2scoring = "True" }
-EncyclopeDIA Search > Chromatogram library is "20230123-abundant-proteins-z3_nce33.elib"
-EncyclopeDIA Search > Quantification library is "20230123-abundant-proteins-z3_nce33-quant.elib"
-Extra Info: FASTA settings = 
+Bibliothèque spectrale "20230123-abundant-proteins-z3_nce33.elib, 20230123-abundant-proteins-z3_nce33-quant.elib" ajoutée
+Recherche EncyclopeDIA > Paramètres FASTA > Nb max. de clivages manqués : "2"
+Recherche EncyclopeDIA > Paramètres FASTA > Fichier FASTA : "20230123-abundant-proteins.fasta"
+Recherche EncyclopeDIA > Paramètres Koina > NCE par défaut : "33"
+Recherche EncyclopeDIA > Paramètres Koina > Charge par défaut : "3"
+Recherche EncyclopeDIA > Paramètres Koina > Charge min. : "2"
+Recherche EncyclopeDIA > Paramètres Koina > Charge max. : "3"
+Recherche EncyclopeDIA > Paramètres Koina > Nb max. de clivages manqués : "2"
+Recherche EncyclopeDIA > Résultats à fenêtres étroites : contient "23aug2017_hela_serum_timecourse_4mz_narrow_1.mzML"
+Recherche EncyclopeDIA > Résultats à fenêtres étroites : contient "23aug2017_hela_serum_timecourse_4mz_narrow_2.mzML"
+Recherche EncyclopeDIA > Résultats à fenêtres larges : contient "23aug2017_hela_serum_timecourse_wide_1a.mzML"
+Recherche EncyclopeDIA > Résultats à fenêtres larges : contient "23aug2017_hela_serum_timecourse_wide_1b.mzML"
+Recherche EncyclopeDIA > Paramètres EncyclopeDIA : { Enzyme = "Trypsin", Frag = "CID", Ptol = "10", PtolUnits = "PPM", Ftol = "10", FtolUnits = "PPM", Lftol = "10", LftolUnits = "PPM", Poffset = "0", Foffset = "0", PercolatorThreshold = "0,01", PercolatorTrainingSetSize = "500000", PercolatorTrainingFDR = "0", Acquisition = "DIA", NumberOfThreadsUsed = "1", ExpectedPeakWidth = "25", PrecursorWindowSize = "-1", NumberOfQuantitativePeaks = "5", MinNumOfQuantitativePeaks = "3", TopNTargetsUsed = "-1", QuantifyAcrossSamples = "False", NumberOfExtraDecoyLibrariesSearched = "0", VerifyModificationIons = "True", MinIntensity = "-1", RtWindowInMin = "-1", FilterPeaklists = "False", V2scoring = "True" }
+Recherche EncyclopeDIA > Bibliothèque de chromatogrammes : "20230123-abundant-proteins-z3_nce33.elib"
+Recherche EncyclopeDIA > Bibliothèque de quantification : "20230123-abundant-proteins-z3_nce33-quant.elib"
+Extra Info: Paramètres FASTA = 
 {
-    Max missed cleavages = "2",
-    FASTA file = "20230123-abundant-proteins.fasta"
+    Nb max. de clivages manqués = "2",
+    Fichier FASTA = "20230123-abundant-proteins.fasta"
 },
-Koina settings = 
+Paramètres Koina = 
 {
-    Default NCE = "33",
-    Default charge = "3",
-    Min charge = "2",
-    Max charge = "3",
-    Max missed cleavages = "2"
+    NCE par défaut = "33",
+    Charge par défaut = "3",
+    Charge min. = "2",
+    Charge max. = "3",
+    Nb max. de clivages manqués = "2"
 },
-Narrow window results = 
+Résultats à fenêtres étroites = 
 [
     "23aug2017_hela_serum_timecourse_4mz_narrow_1.mzML",
     "23aug2017_hela_serum_timecourse_4mz_narrow_2.mzML"
 ],
-Wide window results = 
+Résultats à fenêtres larges = 
 [
     "23aug2017_hela_serum_timecourse_wide_1a.mzML",
     "23aug2017_hela_serum_timecourse_wide_1b.mzML"
 ],
-EncyclopeDIA settings = {
+Paramètres EncyclopeDIA = {
 Enzyme = "Trypsin",
 Frag = "CID",
 Ptol = "10",
@@ -68,105 +68,105 @@ RtWindowInMin = "-1",
 FilterPeaklists = "False",
 V2scoring = "True"
 },
-Chromatogram library = "20230123-abundant-proteins-z3_nce33.elib",
-Quantification library = "20230123-abundant-proteins-z3_nce33-quant.elib"
+Bibliothèque de chromatogrammes = "20230123-abundant-proteins-z3_nce33.elib",
+Bibliothèque de quantification = "20230123-abundant-proteins-z3_nce33-quant.elib"
 
-Undo Redo : Imported a peptide search
-Summary   : Imported a peptide search
+Undo Redo : Recherche de peptides importée
+Summary   : Recherche de peptides importée
 All Info  :
-Imported a peptide search
-Import Peptide Search > Extract Chromatograms > Found results files : contains "23aug2017_hela_serum_timecourse_wide_1a.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "23aug2017_hela_serum_timecourse_wide_1b.mzML"
-Import Peptide Search > Extract Chromatograms > Files to import simultaneously is "Many"
-Import Peptide Search > Extract Chromatograms > Removed prefix is "23aug2017_hela_serum_timecourse_wide_1"
-Import Peptide Search > Configure Transition Settings > Precursor charges is "2, 3"
-Import Peptide Search > Configure Transition Settings > Ion charges is "1, 2"
-Import Peptide Search > Configure Transition Settings > Ion types is "y, b, p"
-Import Peptide Search > Configure Transition Settings > Ion match tolerance is "0,005" m/z
-Import Peptide Search > Configure Transition Settings > Pick min product ions is "3"
-Import Peptide Search > Configure Transition Settings > Pick product ions is "5"
-Import Peptide Search > Configure Transition Settings > Product ion selection start is "ion 3"
-Import Peptide Search > Configure Transition Settings > Product ion selection end is "last ion"
-Import Peptide Search > Configure Transition Settings > Max ion m/z is "2000"
-Import Peptide Search > Configure Full-Scan Settings > Acquisition method is "DIA"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme is "Results only"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Isolation width is "Results"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows is Empty
-Import Peptide Search > Configure Full-Scan Settings > Product mass analyzer is "Centroided"
-Import Peptide Search > Configure Full-Scan Settings > Mass accuracy is "10"
-Import Peptide Search > Configure Full-Scan Settings > Isotope peaks included is "Count"
-Import Peptide Search > Configure Full-Scan Settings > Peaks is "3"
-Import Peptide Search > Configure Full-Scan Settings > Precursor mass analyzer is "Centroided"
-Import Peptide Search > Configure Full-Scan Settings > Mass accuracy is "10"
-Import Peptide Search > Configure Full-Scan Settings > Isotope labeling enrichment is "Default"
-Import Peptide Search > Configure Full-Scan Settings > Retention time filter length is "2"
-Import Peptide Search > Import FASTA > Max missed cleavages is "2"
-Import Peptide Search > Import FASTA > FASTA file is "20230123-abundant-proteins.fasta"
-Import Peptide Search > Associate Proteins > Group proteins is False
-Import Peptide Search > Associate Proteins > Find minimal protein list is False
-Import Peptide Search > Associate Proteins > Remove subset proteins is False
-Import Peptide Search > Associate Proteins > Shared peptides option is "Duplicated between proteins"
-Import Peptide Search > Associate Proteins > Min peptides per protein is "1"
-Import Peptide Search > Associate Proteins > Proteins mapped is "366"
-Import Peptide Search > Associate Proteins > Peptides mapped is "662"
-Import Peptide Search > Associate Proteins > Proteins unmapped is "192"
-Import Peptide Search > Associate Proteins > Protein targets is "366"
-Import Peptide Search > Associate Proteins > Peptide targets is "698"
-Extra Info: Extract Chromatograms = 
+Recherche de peptides importée
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "23aug2017_hela_serum_timecourse_wide_1a.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "23aug2017_hela_serum_timecourse_wide_1b.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers à importer simultanément : "Beaucoup"
+Importer une recherche de peptides > Extraire les chromatogrammes > Préfixe supprimé : "23aug2017_hela_serum_timecourse_wide_1"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des précurseurs : "2, 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des ions : "1, 2"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Types d'ions : "y, b, p"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Tolérance de correspondance des ions : "0,005" m/z
+Importer une recherche de peptides > Configurer les paramètres des transitions > Nb min. d'ions produits à sélectionner : "3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Sélectionner les ions produits : "5"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Début de la sélection des ions produits : "ion 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Fin de la sélection des ions produits : "dernier ion"
+Importer une recherche de peptides > Configurer les paramètres des transitions > m/z max. des ions : "2000"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Méthode d'acquisition : "DIA"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement : "Résultats uniquement"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Largeur d'isolement : "Résultats"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : Vide
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Analyseur de masse du produit : "Centroïde"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Exactitude de masse : "10"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Pics isotopiques inclus : "Nombre"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Pics : "3"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Analyseur de masse du précurseur : "Centroïde"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Exactitude de masse : "10"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Enrichissement du marquage isotopique : "Par défaut"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Largeur du filtre de temps de rétention : "2"
+Importer une recherche de peptides > Importer un fichier FASTA > Nb max. de clivages manqués : "2"
+Importer une recherche de peptides > Importer un fichier FASTA > Fichier FASTA : "20230123-abundant-proteins.fasta"
+Importer une recherche de peptides > Associer les protéines > Grouper les protéines : False
+Importer une recherche de peptides > Associer les protéines > Trouver la liste minimale de protéines : False
+Importer une recherche de peptides > Associer les protéines > Supprimer les protéines sous-ensembles : False
+Importer une recherche de peptides > Associer les protéines > Option des peptides partagés : "Dupliqués entre les protéines"
+Importer une recherche de peptides > Associer les protéines > Nb min. de peptides par protéine : "1"
+Importer une recherche de peptides > Associer les protéines > Protéines associées : "366"
+Importer une recherche de peptides > Associer les protéines > Peptides associés : "662"
+Importer une recherche de peptides > Associer les protéines > Protéines non associées : "192"
+Importer une recherche de peptides > Associer les protéines > Protéines cibles : "366"
+Importer une recherche de peptides > Associer les protéines > Peptides cibles : "698"
+Extra Info: Extraire les chromatogrammes = 
 {
-    Found results files = 
+    Fichiers de résultats trouvés = 
     [
         "23aug2017_hela_serum_timecourse_wide_1a.mzML",
         "23aug2017_hela_serum_timecourse_wide_1b.mzML"
     ],
-    Files to import simultaneously = "Many",
-    Removed prefix = "23aug2017_hela_serum_timecourse_wide_1"
+    Fichiers à importer simultanément = "Beaucoup",
+    Préfixe supprimé = "23aug2017_hela_serum_timecourse_wide_1"
 },
-Configure Transition Settings = 
+Configurer les paramètres des transitions = 
 {
-    Precursor charges = "2, 3",
-    Ion charges = "1, 2",
-    Ion types = "y, b, p",
-    Ion match tolerance = "0,005" m/z,
-    Pick min product ions = "3",
-    Pick product ions = "5",
-    Product ion selection start = "ion 3",
-    Product ion selection end = "last ion",
-    Max ion m/z = "2000"
+    Charges des précurseurs = "2, 3",
+    Charges des ions = "1, 2",
+    Types d'ions = "y, b, p",
+    Tolérance de correspondance des ions = "0,005" m/z,
+    Nb min. d'ions produits à sélectionner = "3",
+    Sélectionner les ions produits = "5",
+    Début de la sélection des ions produits = "ion 3",
+    Fin de la sélection des ions produits = "dernier ion",
+    m/z max. des ions = "2000"
 },
-Configure Full-Scan Settings = 
+Configurer les paramètres de balayage complet = 
 {
-    Acquisition method = "DIA",
-    Isolation scheme = "Results only": 
+    Méthode d'acquisition = "DIA",
+    Schéma d'isolement = "Résultats uniquement": 
 {
-        Isolation width = "Results",
-        Prespecified isolation windows = Empty
+        Largeur d'isolement = "Résultats",
+        Fenêtres d'isolement prédéfinies = Vide
     },
-    Product mass analyzer = "Centroided",
-    Mass accuracy = "10",
-    Isotope peaks included = "Count",
-    Peaks = "3",
-    Precursor mass analyzer = "Centroided",
-    Mass accuracy = "10",
-    Isotope labeling enrichment = "Default",
-    Retention time filter length = "2"
+    Analyseur de masse du produit = "Centroïde",
+    Exactitude de masse = "10",
+    Pics isotopiques inclus = "Nombre",
+    Pics = "3",
+    Analyseur de masse du précurseur = "Centroïde",
+    Exactitude de masse = "10",
+    Enrichissement du marquage isotopique = "Par défaut",
+    Largeur du filtre de temps de rétention = "2"
 },
-Import FASTA = 
+Importer un fichier FASTA = 
 {
-    Max missed cleavages = "2",
-    FASTA file = "20230123-abundant-proteins.fasta"
+    Nb max. de clivages manqués = "2",
+    Fichier FASTA = "20230123-abundant-proteins.fasta"
 },
-Associate Proteins = 
+Associer les protéines = 
 {
-    Group proteins = False,
-    Find minimal protein list = False,
-    Remove subset proteins = False,
-    Shared peptides option = "Duplicated between proteins",
-    Min peptides per protein = "1",
-    Proteins mapped = "366",
-    Peptides mapped = "662",
-    Proteins unmapped = "192",
-    Protein targets = "366",
-    Peptide targets = "698"
+    Grouper les protéines = False,
+    Trouver la liste minimale de protéines = False,
+    Supprimer les protéines sous-ensembles = False,
+    Option des peptides partagés = "Dupliqués entre les protéines",
+    Nb min. de peptides par protéine = "1",
+    Protéines associées = "366",
+    Peptides associés = "662",
+    Protéines non associées = "192",
+    Protéines cibles = "366",
+    Peptides cibles = "698"
 }
 

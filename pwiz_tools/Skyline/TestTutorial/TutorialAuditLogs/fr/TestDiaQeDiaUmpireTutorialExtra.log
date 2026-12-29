@@ -1,271 +1,271 @@
-Undo Redo : Transition Settings -- Integration > Integrate All changed to True
-Summary   : Settings > Transition Settings -- Integration > Integrate All changed to True
+Undo Redo : Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Summary   : Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
 All Info  :
-Transition Settings -- Integration > Integrate All changed to True
-Settings > Transition Settings -- Integration > Integrate All changed from False to True
+Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée de False à True
 
-Undo Redo : Imported a peptide search
-Summary   : Imported a peptide search
+Undo Redo : Recherche de peptides importée
+Summary   : Recherche de peptides importée
 All Info  :
-Imported a peptide search
-Import Peptide Search > Build Spectral Library > Search files : contains { File = "collinsb_X1803_171-A-diaumpire-percolator.pepXML", Score type = "q-value", Score threshold = "0,05" }
-Import Peptide Search > Build Spectral Library > Search files : contains { File = "collinsb_X1803_172-B-diaumpire-percolator.pepXML", Score type = "q-value", Score threshold = "0,05" }
-Import Peptide Search > Build Spectral Library > iRT standard peptides is "Biognosys-11 (iRT-C18)"
-Import Peptide Search > Build Spectral Library > Include ambiguous matches is False
-Import Peptide Search > Build Spectral Library > Filter for document peptides is False
-Import Peptide Search > Build Spectral Library > Workflow is "DIA"
-Import Peptide Search > Build Spectral Library > Input File Type is "DIA raw (search and build library)"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_171-A.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "collinsb_X1803_172-B.mzML"
-Import Peptide Search > Extract Chromatograms > Files to import simultaneously is "Many"
-Import Peptide Search > Extract Chromatograms > Removed prefix is "collinsb_X1803_17"
-Import Peptide Search > Add Modifications > Added modifications : contains "Carbamidomethyl (C) = C[57] (fixed)"
-Import Peptide Search > Add Modifications > Added modifications : contains "Oxidation (M) = M[16] (variable)"
-Import Peptide Search > Configure Transition Settings > Precursor charges is "2, 3, 4"
-Import Peptide Search > Configure Transition Settings > Ion charges is "1, 2"
-Import Peptide Search > Configure Transition Settings > Ion types is "y, b"
-Import Peptide Search > Configure Transition Settings > Ion match tolerance is "0,05" m/z
-Import Peptide Search > Configure Transition Settings > Pick min product ions is "6"
-Import Peptide Search > Configure Transition Settings > Pick product ions is "6"
-Import Peptide Search > Configure Transition Settings > Product ion selection start is "ion 3"
-Import Peptide Search > Configure Transition Settings > Product ion selection end is "last ion"
-Import Peptide Search > Configure Transition Settings > Max ion m/z is "2000"
-Import Peptide Search > Configure Full-Scan Settings > Acquisition method is "DIA"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme is "ETH QE (18 variable)"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "401", End = "429", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "429", End = "458", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "458", End = "482", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "482", End = "505", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "505", End = "530", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "530", End = "553", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "553", End = "575", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "575", End = "599", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "599", End = "623", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "623", End = "649", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "649", End = "675", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "675", End = "703", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "703", End = "734", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "734", End = "770", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "770", End = "809", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "809", End = "855", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "855", End = "913", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "913", End = "999", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "999", End = "1219", Margin = "1" }
-Import Peptide Search > Configure Full-Scan Settings > Product mass analyzer is "Centroided"
-Import Peptide Search > Configure Full-Scan Settings > Mass accuracy is "20"
-Import Peptide Search > Import FASTA > FASTA file is "nodecoys_3mixed_human_yeast_ecoli_20140403_iRT.fasta"
-Import Peptide Search > Import FASTA > FASTA file for importing targets is "target_protein_sequences.fasta"
-Import Peptide Search > Associate Proteins > Group proteins is False
-Import Peptide Search > Associate Proteins > Find minimal protein list is False
-Import Peptide Search > Associate Proteins > Remove subset proteins is False
-Import Peptide Search > Associate Proteins > Shared peptides option is "Duplicated between proteins"
-Import Peptide Search > Associate Proteins > Min peptides per protein is "1"
-Import Peptide Search > Associate Proteins > Proteins mapped is "9"
-Import Peptide Search > Associate Proteins > Peptides mapped is "84"
-Import Peptide Search > Associate Proteins > Proteins unmapped is "24709"
-Import Peptide Search > Associate Proteins > Protein targets is "9"
-Import Peptide Search > Associate Proteins > Peptide targets is "86"
-Import Peptide Search > DDA search settings > Search Engine is "MSFragger"
-Import Peptide Search > DDA search settings > Precursor tolerance is "10" ppm
-Import Peptide Search > DDA search settings > Fragment tolerance is "20" ppm
-Import Peptide Search > DDA search settings > Max variable mods per peptide is "3"
-Import Peptide Search > DDA search settings > Fragment ion types is "b,y"
-Import Peptide Search > DDA search settings > Score type is "Max q-value"
-Import Peptide Search > DDA search settings > Score threshold is "0,05"
-Import Peptide Search > DDA converter settings > DDA conversion protocol is "DIA-Umpire"
-Import Peptide Search > DDA converter settings > Instrument preset is "Q Exactive"
-Import Peptide Search > DDA converter settings > DDA conversion non-default settings : contains EstimateBG = True
-Extra Info: Build Spectral Library = 
+Recherche de peptides importée
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "collinsb_X1803_171-A-diaumpire-percolator.pepXML", Type de score = "valeur q", Seuil de score = "0,05" }
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "collinsb_X1803_172-B-diaumpire-percolator.pepXML", Type de score = "valeur q", Seuil de score = "0,05" }
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Peptides standards iRT : "Biognosys-11 (iRT-C18)"
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Inclure les correspondances ambiguës : False
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Filtrer sur les peptides du document : False
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Flux de travail : "DIA"
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Type de fichier d'entrée : "Fichiers bruts DIA (recherche et création de la bibliothèque)"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_171-A.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "collinsb_X1803_172-B.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers à importer simultanément : "Beaucoup"
+Importer une recherche de peptides > Extraire les chromatogrammes > Préfixe supprimé : "collinsb_X1803_17"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Carbamidomethyl (C) = C[57] (fixe)"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Oxidation (M) = M[16] (variable)"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des précurseurs : "2, 3, 4"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des ions : "1, 2"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Types d'ions : "y, b"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Tolérance de correspondance des ions : "0,05" m/z
+Importer une recherche de peptides > Configurer les paramètres des transitions > Nb min. d'ions produits à sélectionner : "6"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Sélectionner les ions produits : "6"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Début de la sélection des ions produits : "ion 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Fin de la sélection des ions produits : "dernier ion"
+Importer une recherche de peptides > Configurer les paramètres des transitions > m/z max. des ions : "2000"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Méthode d'acquisition : "DIA"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement : "ETH QE (18 variable)"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "401", Fin = "429", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "429", Fin = "458", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "458", Fin = "482", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "482", Fin = "505", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "505", Fin = "530", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "530", Fin = "553", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "553", Fin = "575", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "575", Fin = "599", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "599", Fin = "623", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "623", Fin = "649", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "649", Fin = "675", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "675", Fin = "703", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "703", Fin = "734", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "734", Fin = "770", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "770", Fin = "809", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "809", Fin = "855", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "855", Fin = "913", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "913", Fin = "999", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "999", Fin = "1219", Marge = "1" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Analyseur de masse du produit : "Centroïde"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Exactitude de masse : "20"
+Importer une recherche de peptides > Importer un fichier FASTA > Fichier FASTA : "nodecoys_3mixed_human_yeast_ecoli_20140403_iRT.fasta"
+Importer une recherche de peptides > Importer un fichier FASTA > Fichier FASTA pour l'importation des cibles : "target_protein_sequences.fasta"
+Importer une recherche de peptides > Associer les protéines > Grouper les protéines : False
+Importer une recherche de peptides > Associer les protéines > Trouver la liste minimale de protéines : False
+Importer une recherche de peptides > Associer les protéines > Supprimer les protéines sous-ensembles : False
+Importer une recherche de peptides > Associer les protéines > Option des peptides partagés : "Dupliqués entre les protéines"
+Importer une recherche de peptides > Associer les protéines > Nb min. de peptides par protéine : "1"
+Importer une recherche de peptides > Associer les protéines > Protéines associées : "9"
+Importer une recherche de peptides > Associer les protéines > Peptides associés : "84"
+Importer une recherche de peptides > Associer les protéines > Protéines non associées : "24709"
+Importer une recherche de peptides > Associer les protéines > Protéines cibles : "9"
+Importer une recherche de peptides > Associer les protéines > Peptides cibles : "86"
+Importer une recherche de peptides > Paramètres de recherche DDA > Moteur de recherche : "MSFragger"
+Importer une recherche de peptides > Paramètres de recherche DDA > Tolérance du précurseur : "10" ppm
+Importer une recherche de peptides > Paramètres de recherche DDA > Tolérance des fragments : "20" ppm
+Importer une recherche de peptides > Paramètres de recherche DDA > Nb max. de modifications variables par peptide : "3"
+Importer une recherche de peptides > Paramètres de recherche DDA > Types d'ions fragments : "b,y"
+Importer une recherche de peptides > Paramètres de recherche DDA > Type de score : "Valeur q max."
+Importer une recherche de peptides > Paramètres de recherche DDA > Seuil de score : "0,05"
+Importer une recherche de peptides > Paramètres du convertisseur DDA > Protocole de conversion DDA : "DIA-Umpire"
+Importer une recherche de peptides > Paramètres du convertisseur DDA > Préréglage d'instrument : "Q Exactive"
+Importer une recherche de peptides > Paramètres du convertisseur DDA > Paramètres de conversion DDA non par défaut : contient EstimateBG = True
+Extra Info: Créer une bibliothèque spectrale = 
 {
-    Search files = 
+    Fichiers de recherche = 
     [
         {
-            File = "collinsb_X1803_171-A-diaumpire-percolator.pepXML",
-            Score type = "q-value",
-            Score threshold = "0,05"
+            Fichier = "collinsb_X1803_171-A-diaumpire-percolator.pepXML",
+            Type de score = "valeur q",
+            Seuil de score = "0,05"
         },
         {
-            File = "collinsb_X1803_172-B-diaumpire-percolator.pepXML",
-            Score type = "q-value",
-            Score threshold = "0,05"
+            Fichier = "collinsb_X1803_172-B-diaumpire-percolator.pepXML",
+            Type de score = "valeur q",
+            Seuil de score = "0,05"
         }
     ],
-    iRT standard peptides = "Biognosys-11 (iRT-C18)",
-    Include ambiguous matches = False,
-    Filter for document peptides = False,
-    Workflow = "DIA",
-    Input File Type = "DIA raw (search and build library)"
+    Peptides standards iRT = "Biognosys-11 (iRT-C18)",
+    Inclure les correspondances ambiguës = False,
+    Filtrer sur les peptides du document = False,
+    Flux de travail = "DIA",
+    Type de fichier d'entrée = "Fichiers bruts DIA (recherche et création de la bibliothèque)"
 },
-Extract Chromatograms = 
+Extraire les chromatogrammes = 
 {
-    Found results files = 
+    Fichiers de résultats trouvés = 
     [
         "collinsb_X1803_171-A.mzML",
         "collinsb_X1803_172-B.mzML"
     ],
-    Files to import simultaneously = "Many",
-    Removed prefix = "collinsb_X1803_17"
+    Fichiers à importer simultanément = "Beaucoup",
+    Préfixe supprimé = "collinsb_X1803_17"
 },
-Add Modifications = 
+Ajouter des modifications = 
 {
-    Added modifications = 
+    Modifications ajoutées = 
     [
-        "Carbamidomethyl (C) = C[57] (fixed)",
+        "Carbamidomethyl (C) = C[57] (fixe)",
         "Oxidation (M) = M[16] (variable)"
     ]
 },
-Configure Transition Settings = 
+Configurer les paramètres des transitions = 
 {
-    Precursor charges = "2, 3, 4",
-    Ion charges = "1, 2",
-    Ion types = "y, b",
-    Ion match tolerance = "0,05" m/z,
-    Pick min product ions = "6",
-    Pick product ions = "6",
-    Product ion selection start = "ion 3",
-    Product ion selection end = "last ion",
-    Max ion m/z = "2000"
+    Charges des précurseurs = "2, 3, 4",
+    Charges des ions = "1, 2",
+    Types d'ions = "y, b",
+    Tolérance de correspondance des ions = "0,05" m/z,
+    Nb min. d'ions produits à sélectionner = "6",
+    Sélectionner les ions produits = "6",
+    Début de la sélection des ions produits = "ion 3",
+    Fin de la sélection des ions produits = "dernier ion",
+    m/z max. des ions = "2000"
 },
-Configure Full-Scan Settings = 
+Configurer les paramètres de balayage complet = 
 {
-    Acquisition method = "DIA",
-    Isolation scheme = "ETH QE (18 variable)": 
+    Méthode d'acquisition = "DIA",
+    Schéma d'isolement = "ETH QE (18 variable)": 
 {
-        Prespecified isolation windows = 
+        Fenêtres d'isolement prédéfinies = 
         [
             {
-                Start = "401",
-                End = "429",
-                Margin = "1"
+                Accueil = "401",
+                Fin = "429",
+                Marge = "1"
             },
             {
-                Start = "429",
-                End = "458",
-                Margin = "1"
+                Accueil = "429",
+                Fin = "458",
+                Marge = "1"
             },
             {
-                Start = "458",
-                End = "482",
-                Margin = "1"
+                Accueil = "458",
+                Fin = "482",
+                Marge = "1"
             },
             {
-                Start = "482",
-                End = "505",
-                Margin = "1"
+                Accueil = "482",
+                Fin = "505",
+                Marge = "1"
             },
             {
-                Start = "505",
-                End = "530",
-                Margin = "1"
+                Accueil = "505",
+                Fin = "530",
+                Marge = "1"
             },
             {
-                Start = "530",
-                End = "553",
-                Margin = "1"
+                Accueil = "530",
+                Fin = "553",
+                Marge = "1"
             },
             {
-                Start = "553",
-                End = "575",
-                Margin = "1"
+                Accueil = "553",
+                Fin = "575",
+                Marge = "1"
             },
             {
-                Start = "575",
-                End = "599",
-                Margin = "1"
+                Accueil = "575",
+                Fin = "599",
+                Marge = "1"
             },
             {
-                Start = "599",
-                End = "623",
-                Margin = "1"
+                Accueil = "599",
+                Fin = "623",
+                Marge = "1"
             },
             {
-                Start = "623",
-                End = "649",
-                Margin = "1"
+                Accueil = "623",
+                Fin = "649",
+                Marge = "1"
             },
             {
-                Start = "649",
-                End = "675",
-                Margin = "1"
+                Accueil = "649",
+                Fin = "675",
+                Marge = "1"
             },
             {
-                Start = "675",
-                End = "703",
-                Margin = "1"
+                Accueil = "675",
+                Fin = "703",
+                Marge = "1"
             },
             {
-                Start = "703",
-                End = "734",
-                Margin = "1"
+                Accueil = "703",
+                Fin = "734",
+                Marge = "1"
             },
             {
-                Start = "734",
-                End = "770",
-                Margin = "1"
+                Accueil = "734",
+                Fin = "770",
+                Marge = "1"
             },
             {
-                Start = "770",
-                End = "809",
-                Margin = "1"
+                Accueil = "770",
+                Fin = "809",
+                Marge = "1"
             },
             {
-                Start = "809",
-                End = "855",
-                Margin = "1"
+                Accueil = "809",
+                Fin = "855",
+                Marge = "1"
             },
             {
-                Start = "855",
-                End = "913",
-                Margin = "1"
+                Accueil = "855",
+                Fin = "913",
+                Marge = "1"
             },
             {
-                Start = "913",
-                End = "999",
-                Margin = "1"
+                Accueil = "913",
+                Fin = "999",
+                Marge = "1"
             },
             {
-                Start = "999",
-                End = "1219",
-                Margin = "1"
+                Accueil = "999",
+                Fin = "1219",
+                Marge = "1"
             }
         ]
     },
-    Product mass analyzer = "Centroided",
-    Mass accuracy = "20"
+    Analyseur de masse du produit = "Centroïde",
+    Exactitude de masse = "20"
 },
-Import FASTA = 
+Importer un fichier FASTA = 
 {
-    FASTA file = "nodecoys_3mixed_human_yeast_ecoli_20140403_iRT.fasta",
-    FASTA file for importing targets = "target_protein_sequences.fasta"
+    Fichier FASTA = "nodecoys_3mixed_human_yeast_ecoli_20140403_iRT.fasta",
+    Fichier FASTA pour l'importation des cibles = "target_protein_sequences.fasta"
 },
-Associate Proteins = 
+Associer les protéines = 
 {
-    Group proteins = False,
-    Find minimal protein list = False,
-    Remove subset proteins = False,
-    Shared peptides option = "Duplicated between proteins",
-    Min peptides per protein = "1",
-    Proteins mapped = "9",
-    Peptides mapped = "84",
-    Proteins unmapped = "24709",
-    Protein targets = "9",
-    Peptide targets = "86"
+    Grouper les protéines = False,
+    Trouver la liste minimale de protéines = False,
+    Supprimer les protéines sous-ensembles = False,
+    Option des peptides partagés = "Dupliqués entre les protéines",
+    Nb min. de peptides par protéine = "1",
+    Protéines associées = "9",
+    Peptides associés = "84",
+    Protéines non associées = "24709",
+    Protéines cibles = "9",
+    Peptides cibles = "86"
 },
-DDA search settings = 
+Paramètres de recherche DDA = 
 {
-    Search Engine = "MSFragger",
-    Precursor tolerance = "10" ppm,
-    Fragment tolerance = "20" ppm,
-    Max variable mods per peptide = "3",
-    Fragment ion types = "b,y",
-    Score type = "Max q-value",
-    Score threshold = "0,05"
+    Moteur de recherche = "MSFragger",
+    Tolérance du précurseur = "10" ppm,
+    Tolérance des fragments = "20" ppm,
+    Nb max. de modifications variables par peptide = "3",
+    Types d'ions fragments = "b,y",
+    Type de score = "Valeur q max.",
+    Seuil de score = "0,05"
 },
-DDA converter settings = 
+Paramètres du convertisseur DDA = 
 {
-    DDA conversion protocol = "DIA-Umpire",
-    Instrument preset = "Q Exactive",
-    DDA conversion non-default settings = 
+    Protocole de conversion DDA = "DIA-Umpire",
+    Préréglage d'instrument = "Q Exactive",
+    Paramètres de conversion DDA non par défaut = 
     [
         EstimateBG = True
     ]

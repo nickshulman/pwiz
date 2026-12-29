@@ -1,0 +1,629 @@
+Undo Redo : Импортированы результаты из файлов (24)
+Summary   : Импортированы результаты из файлов (24)
+All Info  :
+Импортированы результаты из файлов (24)
+Настройки импорта результатов > Имена файлов : содержит "D_103_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_103_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_103_REP3.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_108_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_108_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_108_REP3.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_138_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_138_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_138_REP3.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_196_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_196_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "D_196_REP3.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_146_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_146_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_146_REP3.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_148_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_148_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_148_REP3.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_159_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_159_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_159_REP3.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_162_REP1.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_162_REP2.mzML"
+Настройки импорта результатов > Имена файлов : содержит "H_162_REP3.mzML"
+Настройки импорта результатов > Добавить повторы с одним вводом пробы из файлов: True
+Настройки импорта результатов > Число файлов для одновременного импорта: "Много"
+Extra Info: Имена файлов = 
+[
+    "D_103_REP1.mzML",
+    "D_103_REP2.mzML",
+    "D_103_REP3.mzML",
+    "D_108_REP1.mzML",
+    "D_108_REP2.mzML",
+    "D_108_REP3.mzML",
+    "D_138_REP1.mzML",
+    "D_138_REP2.mzML",
+    "D_138_REP3.mzML",
+    "D_196_REP1.mzML",
+    "D_196_REP2.mzML",
+    "D_196_REP3.mzML",
+    "H_146_REP1.mzML",
+    "H_146_REP2.mzML",
+    "H_146_REP3.mzML",
+    "H_148_REP1.mzML",
+    "H_148_REP2.mzML",
+    "H_148_REP3.mzML",
+    "H_159_REP1.mzML",
+    "H_159_REP2.mzML",
+    "H_159_REP3.mzML",
+    "H_162_REP1.mzML",
+    "H_162_REP2.mzML",
+    "H_162_REP3.mzML"
+],
+Добавить повторы с одним вводом пробы из файлов = True,
+Число файлов для одновременного импорта = "Много"
+
+Undo Redo : Пик NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ применен ко всем
+Summary   : Пик NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ применен ко всем
+All Info  :
+Пик NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ применен ко всем
+
+Undo Redo : Пик NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ применен ко всем
+Summary   : Пик NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ применен ко всем
+All Info  :
+Пик NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ применен ко всем
+
+Undo Redo : Пик NP_036620 > DLTGFPQGADQR > 652,8151++ применен к последующим
+Summary   : Пик NP_036620 > DLTGFPQGADQR > 652,8151++ применен к последующим
+All Info  :
+Пик NP_036620 > DLTGFPQGADQR > 652,8151++ применен к последующим
+
+Undo Redo : Пик NP_445770 > GATYAFSGSHYWR > 751,8442++ применен к последующим
+Summary   : Пик NP_445770 > GATYAFSGSHYWR > 751,8442++ применен к последующим
+All Info  :
+Пик NP_445770 > GATYAFSGSHYWR > 751,8442++ применен к последующим
+
+Undo Redo : Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+Summary   : Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+All Info  :
+Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+
+Undo Redo : Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+Summary   : Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+All Info  :
+Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+
+Undo Redo : Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+Summary   : Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+All Info  :
+Пик NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ применен ко всем
+
+Undo Redo : Удален целевой объект NP_036629 > K.GILAADESVGSMAK.R [29, 42]
+Summary   : Удален целевой объект NP_036629 > K.GILAADESVGSMAK.R [29, 42]
+All Info  :
+Удален целевой объект NP_036629 > K.GILAADESVGSMAK.R [29, 42]
+
+Undo Redo : Изменены границы пика NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Summary   : Изменены границы пика NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+All Info  :
+Изменены границы пика NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Время начала всех пиков NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ в "D_103_REP3" изменено с 30,50 на 30,11
+Время окончания всех пиков NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ в "D_103_REP3" изменено с 31,10 на 30,43
+
+Undo Redo : Изменены границы пика NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Summary   : Изменены границы пика NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+All Info  :
+Изменены границы пика NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Время начала всех пиков NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ в "D_108_REP2" изменено с 33,47 на 30,11
+Время окончания всех пиков NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ в "D_108_REP2" изменено с 33,87 на 30,50
+
+Undo Redo : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "D_103_REP3"
+Summary   : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "D_103_REP3"
+All Info  :
+Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "D_103_REP3"
+
+Undo Redo : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "D_108_REP2"
+Summary   : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "D_108_REP2"
+All Info  :
+Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "D_108_REP2"
+
+Undo Redo : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "H_159_REP2"
+Summary   : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "H_159_REP2"
+All Info  :
+Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "H_159_REP2"
+
+Undo Redo : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "H_162_REP3"
+Summary   : Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "H_162_REP3"
+All Info  :
+Удалены все пики из NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в повторе "H_162_REP3"
+
+Undo Redo : Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Summary   : Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+All Info  :
+Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Время начала всех пиков NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в "H_148_REP2" изменено с 33,48 на 31,93
+Время окончания всех пиков NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в "H_148_REP2" изменено с 34,29 на 32,20
+
+Undo Redo : Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Summary   : Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+All Info  :
+Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Время начала всех пиков NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в "H_159_REP3" изменено с 33,63 на 31,93
+Время окончания всех пиков NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в "H_159_REP3" изменено с 34,59 на 32,21
+
+Undo Redo : Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Summary   : Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+All Info  :
+Изменены границы пика NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Время начала всех пиков NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в "H_162_REP2" изменено с 33,72 на 31,90
+Время окончания всех пиков NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ в "H_162_REP2" изменено с 34,79 на 32,21
+
+Undo Redo : Удален целевой объект NP_001012027 > R.DIPVNPMCIYR.S [47, 57]
+Summary   : Удален целевой объект NP_001012027 > R.DIPVNPMCIYR.S [47, 57]
+All Info  :
+Удален целевой объект NP_001012027 > R.DIPVNPMCIYR.S [47, 57]
+
+Undo Redo : Изменены границы пика NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++
+Summary   : Изменены границы пика NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++
+All Info  :
+Изменены границы пика NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++
+Время начала всех пиков NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ в "D_108_REP2" изменено с 27,79 на 26,86
+Время окончания всех пиков NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ в "D_108_REP2" изменено с 28,72 на 27,40
+
+Undo Redo : Удален целевой объект NP_036870 > K.FGLYSDQMR.E [182, 190]
+Summary   : Удален целевой объект NP_036870 > K.FGLYSDQMR.E [182, 190]
+All Info  :
+Удален целевой объект NP_036870 > K.FGLYSDQMR.E [182, 190]
+
+Undo Redo : Настройки переходов -- Интегрирование > Интегрировать все: изменено на True
+Summary   : Настройки > Настройки переходов -- Интегрирование > Интегрировать все: изменено на True
+All Info  :
+Настройки переходов -- Интегрирование > Интегрировать все: изменено на True
+Настройки > Настройки переходов -- Интегрирование > Интегрировать все: изменено с False на True
+
+Undo Redo : Удален целевой объект NP_001033064 > GMYESLPVVAVK
+Summary   : Удален целевой объект NP_001033064 > GMYESLPVVAVK
+All Info  :
+Удален целевой объект NP_001033064 > GMYESLPVVAVK
+
+Undo Redo : Аннотация : добавлено "SubjectId"
+Summary   : Настройки > Настройки документа -- Аннотации : добавлено "SubjectId"
+All Info  :
+Аннотация : добавлено "SubjectId"
+Настройки > Настройки документа -- Аннотации : добавлено "SubjectId"
+Настройки > Настройки документа -- Аннотации > "SubjectId" > Применяется к: "replicate"
+Настройки > Настройки документа -- Аннотации > "SubjectId" > Тип: "Текст"
+
+Undo Redo : Изменено: Аннотации
+Summary   : Изменено: Настройки > Настройки документа -- Аннотации
+All Info  :
+Изменено: Аннотации
+Настройки > Настройки документа -- Аннотации : добавлено "BioReplicate"
+Настройки > Настройки документа -- Аннотации > "BioReplicate" > Применяется к: "replicate"
+Настройки > Настройки документа -- Аннотации > "BioReplicate" > Тип: "Текст"
+Настройки > Настройки документа -- Аннотации : добавлено "Condition"
+Настройки > Настройки документа -- Аннотации > "Condition" > Применяется к: "replicate"
+Настройки > Настройки документа -- Аннотации > "Condition" > Тип: "Список значений"
+Настройки > Настройки документа -- Аннотации > "Condition" > Значения : содержит "Healthy"
+Настройки > Настройки документа -- Аннотации > "Condition" > Значения : содержит "Diseased"
+
+Undo Redo : Вставлено значений в таблицу документа: 72
+Summary   : Вставлено значений в таблицу документа: 72
+All Info  :
+Вставлено значений в таблицу документа: 72
+Таблица документа > Имя отчета: "Повторы"
+Для D_103_REP1 в столбце SubjectId задано значение "D102"
+Для D_103_REP1 в столбце BioReplicate задано значение "102"
+Для D_103_REP1 в столбце Condition задано значение "Diseased"
+Для D_103_REP2 в столбце SubjectId задано значение "D102"
+Для D_103_REP2 в столбце BioReplicate задано значение "102"
+Для D_103_REP2 в столбце Condition задано значение "Diseased"
+Для D_103_REP3 в столбце SubjectId задано значение "D102"
+Для D_103_REP3 в столбце BioReplicate задано значение "102"
+Для D_103_REP3 в столбце Condition задано значение "Diseased"
+Для D_108_REP1 в столбце SubjectId задано значение "D103"
+Для D_108_REP1 в столбце BioReplicate задано значение "103"
+Для D_108_REP1 в столбце Condition задано значение "Diseased"
+Для D_108_REP2 в столбце SubjectId задано значение "D103"
+Для D_108_REP2 в столбце BioReplicate задано значение "103"
+Для D_108_REP2 в столбце Condition задано значение "Diseased"
+Для D_108_REP3 в столбце SubjectId задано значение "D103"
+Для D_108_REP3 в столбце BioReplicate задано значение "103"
+Для D_108_REP3 в столбце Condition задано значение "Diseased"
+Для D_138_REP1 в столбце SubjectId задано значение "D108"
+Для D_138_REP1 в столбце BioReplicate задано значение "108"
+Для D_138_REP1 в столбце Condition задано значение "Diseased"
+Для D_138_REP2 в столбце SubjectId задано значение "D108"
+Для D_138_REP2 в столбце BioReplicate задано значение "108"
+Для D_138_REP2 в столбце Condition задано значение "Diseased"
+Для D_138_REP3 в столбце SubjectId задано значение "D108"
+Для D_138_REP3 в столбце BioReplicate задано значение "108"
+Для D_138_REP3 в столбце Condition задано значение "Diseased"
+Для D_196_REP1 в столбце SubjectId задано значение "D138"
+Для D_196_REP1 в столбце BioReplicate задано значение "138"
+Для D_196_REP1 в столбце Condition задано значение "Diseased"
+Для D_196_REP2 в столбце SubjectId задано значение "D138"
+Для D_196_REP2 в столбце BioReplicate задано значение "138"
+Для D_196_REP2 в столбце Condition задано значение "Diseased"
+Для D_196_REP3 в столбце SubjectId задано значение "D138"
+Для D_196_REP3 в столбце BioReplicate задано значение "138"
+Для D_196_REP3 в столбце Condition задано значение "Diseased"
+Для H_146_REP1 в столбце SubjectId задано значение "D154"
+Для H_146_REP1 в столбце BioReplicate задано значение "154"
+Для H_146_REP1 в столбце Condition задано значение "Diseased"
+Для H_146_REP2 в столбце SubjectId задано значение "D154"
+Для H_146_REP2 в столбце BioReplicate задано значение "154"
+Для H_146_REP2 в столбце Condition задано значение "Diseased"
+Для H_146_REP3 в столбце SubjectId задано значение "D154"
+Для H_146_REP3 в столбце BioReplicate задано значение "154"
+Для H_146_REP3 в столбце Condition задано значение "Diseased"
+Для H_148_REP1 в столбце SubjectId задано значение "D172"
+Для H_148_REP1 в столбце BioReplicate задано значение "172"
+Для H_148_REP1 в столбце Condition задано значение "Diseased"
+Для H_148_REP2 в столбце SubjectId задано значение "D172"
+Для H_148_REP2 в столбце BioReplicate задано значение "172"
+Для H_148_REP2 в столбце Condition задано значение "Diseased"
+Для H_148_REP3 в столбце SubjectId задано значение "D172"
+Для H_148_REP3 в столбце BioReplicate задано значение "172"
+Для H_148_REP3 в столбце Condition задано значение "Diseased"
+Для H_159_REP1 в столбце SubjectId задано значение "D196"
+Для H_159_REP1 в столбце BioReplicate задано значение "196"
+Для H_159_REP1 в столбце Condition задано значение "Diseased"
+Для H_159_REP2 в столбце SubjectId задано значение "D196"
+Для H_159_REP2 в столбце BioReplicate задано значение "196"
+Для H_159_REP2 в столбце Condition задано значение "Diseased"
+Для H_159_REP3 в столбце SubjectId задано значение "D196"
+Для H_159_REP3 в столбце BioReplicate задано значение "196"
+Для H_159_REP3 в столбце Condition задано значение "Diseased"
+Для H_162_REP1 в столбце SubjectId задано значение "H146"
+Для H_162_REP1 в столбце BioReplicate задано значение "146"
+Для H_162_REP1 в столбце Condition задано значение "Healthy"
+Для H_162_REP2 в столбце SubjectId задано значение "H146"
+Для H_162_REP2 в столбце BioReplicate задано значение "146"
+Для H_162_REP2 в столбце Condition задано значение "Healthy"
+Для H_162_REP3 в столбце SubjectId задано значение "H146"
+Для H_162_REP3 в столбце BioReplicate задано значение "146"
+Для H_162_REP3 в столбце Condition задано значение "Healthy"
+Extra Info: D102	102	Diseased
+D102	102	Diseased
+D102	102	Diseased
+D103	103	Diseased
+D103	103	Diseased
+D103	103	Diseased
+D108	108	Diseased
+D108	108	Diseased
+D108	108	Diseased
+D138	138	Diseased
+D138	138	Diseased
+D138	138	Diseased
+D154	154	Diseased
+D154	154	Diseased
+D154	154	Diseased
+D172	172	Diseased
+D172	172	Diseased
+D172	172	Diseased
+D196	196	Diseased
+D196	196	Diseased
+D196	196	Diseased
+H146	146	Healthy
+H146	146	Healthy
+H146	146	Healthy
+
+Имя отчета = "Повторы"
+
+Undo Redo : Аннотация : добавлено "MissingData"
+Summary   : Настройки > Настройки документа -- Аннотации : добавлено "MissingData"
+All Info  :
+Аннотация : добавлено "MissingData"
+Настройки > Настройки документа -- Аннотации : добавлено "MissingData"
+Настройки > Настройки документа -- Аннотации > "MissingData" > Применяется к: "peptide"
+Настройки > Настройки документа -- Аннотации > "MissingData" > Тип: "True/False"
+
+Undo Redo : Для DFATVYVDAVK в столбце MissingData задано значение True
+Summary   : Для DFATVYVDAVK в столбце MissingData задано значение True
+All Info  :
+Для DFATVYVDAVK в столбце MissingData задано значение True
+
+Undo Redo : Вставлено значений в таблицу документа: 89
+Summary   : Вставлено значений в таблицу документа: 89
+All Info  :
+Вставлено значений в таблицу документа: 89
+Таблица документа > Имя отчета: "Truncated Precursors"
+Таблица документа > Настройки столбцов > Сортировки столбцов : содержит { Столбец = "Число усеченных", Направление = "По убыванию" }
+Для DFATVYVDAVK в столбце MissingData задано значение True
+Для DFATVYVDAVK в столбце MissingData задано значение True
+Для DFATVYVDAVK в столбце MissingData задано значение True
+Для DFATVYVDAVK в столбце MissingData задано значение True
+Для DFATVYVDAVK в столбце MissingData задано значение True
+Для DYVSQFESSTLGK в столбце MissingData задано значение True
+Для DYVSQFESSTLGK в столбце MissingData задано значение True
+Для DYVSQFESSTLGK в столбце MissingData задано значение True
+Для C[+57.021464]SLPRPWALTFSYGR в столбце MissingData задано значение True
+Для C[+57.021464]SLPRPWALTFSYGR в столбце MissingData задано значение True
+Для C[+57.021464]SLPRPWALTFSYGR в столбце MissingData задано значение True
+Для TGTNLMDFLSR в столбце MissingData задано значение True
+Для TGTNLMDFLSR в столбце MissingData задано значение True
+Для TGTNLMDFLSR в столбце MissingData задано значение True
+Для ASGIIDTLFQDR в столбце MissingData задано значение True
+Для ASGIIDTLFQDR в столбце MissingData задано значение True
+Для SDFQVPC[+57.021464]QYSQQLK в столбце MissingData задано значение True
+Для STAEPDDSHALYAK в столбце MissingData задано значение True
+Для STAEPDDSHALYAK в столбце MissingData задано значение True
+Для FAEDHFAHEATK в столбце MissingData задано значение True
+Для TLNSINIAVFSK в столбце MissingData задано значение True
+Для TLNSINIAVFSK в столбце MissingData задано значение True
+Для C[+57.021464]SLPRPWALTFSYGR в столбце MissingData задано значение True
+Для GSYNLQDLLAQAK в столбце MissingData задано значение True
+Для GSYNLQDLLAQAK в столбце MissingData задано значение True
+Для GSYNLQDLLAQAK в столбце MissingData задано значение True
+Для TGTNLMDFLSR в столбце MissingData задано значение True
+Для GTITSIAALDDPK в столбце MissingData задано значение True
+Для SLLNSLEEAK в столбце MissingData задано значение True
+Для VFWIEVALFWR в столбце MissingData задано значение True
+Для VFWIEVALFWR в столбце MissingData задано значение True
+Для SDFQVPC[+57.021464]QYSQQLK в столбце MissingData задано значение True
+Для STAEPDDSHALYAK в столбце MissingData задано значение True
+Для AGSWQITMK в столбце MissingData задано значение True
+Для DLTGFPQGADQR в столбце MissingData задано значение True
+Для DLTGFPQGADQR в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для GTITSIAALDDPK в столбце MissingData задано значение True
+Для IFPENNIK в столбце MissingData задано значение True
+Для C[+57.021464]IVDGDDR в столбце MissingData задано значение True
+Для STAEPDDSHALYAK в столбце MissingData задано значение True
+Для GSYNLQDLLAQAK в столбце MissingData задано значение True
+Для LNDGSQITFEK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для IFPENNIK в столбце MissingData задано значение True
+Для C[+57.021464]IVDGDDR в столбце MissingData задано значение True
+Для ALIHC[+57.021464]LHMS в столбце MissingData задано значение True
+Для C[+57.021464]SLPRPWALTFSYGR в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для GTITSIAALDDPK в столбце MissingData задано значение True
+Для HTNNGMIC[+57.021464]LTSLLR в столбце MissingData задано значение True
+Для ENSSNILDNLLSR в столбце MissingData задано значение True
+Для TAC[+57.021464]VLPAPAGPSQGK в столбце MissingData задано значение True
+Для AGDQILAINEINVK в столбце MissingData задано значение True
+Для AFMDC[+57.021464]C[+57.021464]NYITK в столбце MissingData задано значение True
+Для C[+57.021464]SLPRPWALTFSYGR в столбце MissingData задано значение True
+Для C[+57.021464]SLPRPWALTFSYGR в столбце MissingData задано значение True
+Для GSYNLQDLLAQAK в столбце MissingData задано значение True
+Для DFATVYVDAVK в столбце MissingData задано значение True
+Для TGTNLMDFLSR в столбце MissingData задано значение True
+Для LNDGSQITFEK в столбце MissingData задано значение True
+Для LNDGSQITFEK в столбце MissingData задано значение True
+Для LNDGSQITFEK в столбце MissingData задано значение True
+Для ATAQDNPK в столбце MissingData задано значение True
+Для GTITSIAALDDPK в столбце MissingData задано значение True
+Для GTITSIAALDDPK в столбце MissingData задано значение True
+Для HTNNGMIC[+57.021464]LTSLLR в столбце MissingData задано значение True
+Для VFWIEVALFWR в столбце MissingData задано значение True
+Для SDFQVPC[+57.021464]QYSQQLK в столбце MissingData задано значение True
+Для SDFQVPC[+57.021464]QYSQQLK в столбце MissingData задано значение True
+Для ALIHC[+57.021464]LHMS в столбце MissingData задано значение True
+Для ALIHC[+57.021464]LHMS в столбце MissingData задано значение True
+Для ALIHC[+57.021464]LHMS в столбце MissingData задано значение True
+Для VLMSLLNLAR в столбце MissingData задано значение True
+Для LTTDHTPER в столбце MissingData задано значение True
+Для AFGMQNLFGPHR в столбце MissingData задано значение True
+Для YGLDLGSLLVR в столбце MissingData задано значение True
+Для AGSWQITMK в столбце MissingData задано значение True
+Для HGLLESAVLAR в столбце MissingData задано значение True
+Для HGLLESAVLAR в столбце MissingData задано значение True
+Для HGLLESAVLAR в столбце MissingData задано значение True
+Для WTNPDGTTSK в столбце MissingData задано значение True
+Для TYIWQIPER в столбце MissingData задано значение True
+Extra Info: TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+
+Имя отчета = "Truncated Precursors",
+Настройки столбцов = 
+{
+    Сортировки столбцов = 
+    [
+        {
+            Столбец = "Число усеченных",
+            Направление = "По убыванию"
+        }
+    ]
+}
+
+Undo Redo : Для TLNSINIAVFSK в столбце MissingData задано значение False
+Summary   : Для TLNSINIAVFSK в столбце MissingData задано значение False
+All Info  :
+Для TLNSINIAVFSK в столбце MissingData задано значение False
+
+Undo Redo : Для IFSQQADLSR в столбце MissingData задано значение False
+Summary   : Для IFSQQADLSR в столбце MissingData задано значение False
+All Info  :
+Для IFSQQADLSR в столбце MissingData задано значение False
+
+Undo Redo : Для TLNSINIAVFSK в столбце MissingData задано значение True
+Summary   : Для TLNSINIAVFSK в столбце MissingData задано значение True
+All Info  :
+Для TLNSINIAVFSK в столбце MissingData задано значение True
+
+Undo Redo : Для IFSQQADLSR в столбце MissingData задано значение True
+Summary   : Для IFSQQADLSR в столбце MissingData задано значение True
+All Info  :
+Для IFSQQADLSR в столбце MissingData задано значение True
+
+Undo Redo : Сравнение групп : добавлено "Healthy v. Diseased"
+Summary   : Настройки > Настройки документа -- Сравнения групп : добавлено "Healthy v. Diseased"
+All Info  :
+Сравнение групп : добавлено "Healthy v. Diseased"
+Настройки > Настройки документа -- Сравнения групп : добавлено "Healthy v. Diseased"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Аннотация контрольной группы: "Condition"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Значение контрольной группы: "Healthy"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Значение для сравнения: "Diseased"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Аннотация идентичности: "SubjectId"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Метод нормализации: "Отношение к глобальным стандартам"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Метод сводки: "Сумма площадей переходов"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Уровень доверия: "99"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Охват белков: True
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Использовать ноль для отсутствующих пиков: False
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Порог q-значения: Отсутствует
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Строки форматирования: Пусто
+
+Undo Redo : Сравнение групп > "Healthy v. Diseased" > Аннотация идентичности: изменено на Отсутствует
+Summary   : Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Аннотация идентичности: изменено на Отсутствует
+All Info  :
+Сравнение групп > "Healthy v. Diseased" > Аннотация идентичности: изменено на Отсутствует
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Аннотация идентичности: изменено с "SubjectId" на Отсутствует
+
+Undo Redo : Сравнение групп > "Healthy v. Diseased" > Аннотация идентичности: изменено на "SubjectId"
+Summary   : Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Аннотация идентичности: изменено на "SubjectId"
+All Info  :
+Сравнение групп > "Healthy v. Diseased" > Аннотация идентичности: изменено на "SubjectId"
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Аннотация идентичности: изменено с Отсутствует на "SubjectId"
+
+Undo Redo : Сравнение групп > "Healthy v. Diseased" > Охват белков: изменено на False
+Summary   : Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Охват белков: изменено на False
+All Info  :
+Сравнение групп > "Healthy v. Diseased" > Охват белков: изменено на False
+Настройки > Настройки документа -- Сравнения групп > "Healthy v. Diseased" > Охват белков: изменено с True на False
+
+Undo Redo : Удалено целевых объектов: 51
+Summary   : Удалено целевых объектов: 51
+All Info  :
+Удалено целевых объектов: 51
+Целевые объекты : удалено NP_036629
+Целевые объекты : удалено NP_037030
+Целевые объекты : удалено NP_602308
+Целевые объекты : удалено NP_001012027
+Целевые объекты > NP_036870 : удалено K.DFATVYVDAVK.D [36, 46]
+Целевые объекты : удалено NP_037244
+Целевые объекты : удалено NP_001010968
+Целевые объекты > NP_444180 : удалено K.SLLNSLEEAK.K [68, 77]
+Целевые объекты : удалено NP_872279
+Целевые объекты > NP_001121161 : удалено R.HTNNGMICLTSLLR.I [280, 293]
+Целевые объекты > NP_001121161 : удалено K.YDCVAMNHHGVIR.H [306, 318]
+Целевые объекты > NP_058716 : удалено K.SFSCEVEILEGDK.V [170, 182]
+Целевые объекты > NP_036745 : удалено K.ENSSNILDNLLSR.M [803, 815]
+Целевые объекты : удалено NP_446290
+Целевые объекты : удалено NP_037001
+Целевые объекты > NP_150641 : удалено R.LTHGDFTWTTK.K [91, 101]
+Целевые объекты : удалено NP_001101333
+Целевые объекты > NP_062212 : удалено K.YGLDLGSLLVR.L [1067, 1077]
+Целевые объекты : удалено NP_036774
+Целевые объекты > NP_001011908 : удалено R.FAEDHFAHEATK.T [117, 128]
+Целевые объекты > NP_001011908 : удалено R.DVNEAIQWMEEK.E [270, 281]
+Целевые объекты > NP_001011908 : удалено K.HQLLEAEMLAR.E [1648, 1658]
+Целевые объекты : удалено NP_758823
+Целевые объекты > NP_036620 : удалено DLTGFPQGADQR
+Целевые объекты : удалено NP_036869
+Целевые объекты > NP_620183 : удалено ELEEQLGPVAEETR
+Целевые объекты > NP_620183 : удалено LQAEIFQAR
+Целевые объекты > XP_001066264 : удалено HFLIETGPK
+Целевые объекты > XP_001066264 : удалено WTNPDGTTSK
+Целевые объекты : удалено XP_001068814
+Целевые объекты > NP_036664 : удалено ENEGTYYGPDGR
+Целевые объекты > NP_075213 : удалено ENLSPPLGECLLER
+Целевые объекты > NP_058690 : удалено AFMDCCNYITK
+Целевые объекты : удалено NP_113692
+Целевые объекты : удалено NP_001008724
+Целевые объекты : удалено NP_036691
+Целевые объекты : удалено NP_062016
+Целевые объекты : удалено NP_445770
+Целевые объекты : удалено XP_001057320
+Целевые объекты : удалено NP_001013967
+Целевые объекты > NP_001007697 : удалено NLGVVVAPHALR
+Целевые объекты > NP_665722 : удалено AEQGAYLGPLPYK
+Целевые объекты > NP_665722 : удалено TVSWAVTPK
+Целевые объекты > NP_665722 : удалено AISYLISGYQR
+Целевые объекты : удалено XP_001067936
+Целевые объекты : удалено NP_001033064
+Целевые объекты : удалено NP_872280
+Целевые объекты : удалено NP_036789
+Целевые объекты : удалено XP_216782
+Целевые объекты > S : удалено HLNGFSVPR
+Целевые объекты > S : удалено AFGLSSPR
+

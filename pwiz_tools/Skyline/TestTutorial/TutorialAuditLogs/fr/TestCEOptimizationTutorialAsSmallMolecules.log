@@ -1,33 +1,33 @@
-Undo Redo : Imported results from "CE_Vantage_15mTorr_unscheduled.mzML"
-Summary   : Imported results from "CE_Vantage_15mTorr_unscheduled.mzML"
+Undo Redo : Résultats importés depuis "CE_Vantage_15mTorr_unscheduled.mzML"
+Summary   : Résultats importés depuis "CE_Vantage_15mTorr_unscheduled.mzML"
 All Info  :
-Imported results from "CE_Vantage_15mTorr_unscheduled.mzML"
-Import results settings > File names : contains "CE_Vantage_15mTorr_unscheduled.mzML"
-Import results settings > Add one new replicate is True
-Import results settings > Replicate name is "Unscheduled"
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis "CE_Vantage_15mTorr_unscheduled.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_Vantage_15mTorr_unscheduled.mzML"
+Paramètres d'importation des résultats > Ajouter un nouveau réplicat : True
+Paramètres d'importation des résultats > Nom du réplicat : "Unscheduled"
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "CE_Vantage_15mTorr_unscheduled.mzML"
 ],
-Add one new replicate = True,
-Replicate name = "Unscheduled",
-Files to import simultaneously = "Many"
+Ajouter un nouveau réplicat = True,
+Nom du réplicat = "Unscheduled",
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Imported results from 5 files
-Summary   : Imported results from 5 files
+Undo Redo : Résultats importés depuis 5 fichiers
+Summary   : Résultats importés depuis 5 fichiers
 All Info  :
-Imported results from 5 files
-Import results settings > File names : contains "CE_Vantage_15mTorr_0001.mzML"
-Import results settings > File names : contains "CE_Vantage_15mTorr_0002.mzML"
-Import results settings > File names : contains "CE_Vantage_15mTorr_0003.mzML"
-Import results settings > File names : contains "CE_Vantage_15mTorr_0004.mzML"
-Import results settings > File names : contains "CE_Vantage_15mTorr_0005.mzML"
-Import results settings > Add one new replicate is True
-Import results settings > Replicate name is "Optimize CE"
-Import results settings > Optimizing is "Collision Energy"
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis 5 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_Vantage_15mTorr_0001.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_Vantage_15mTorr_0002.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_Vantage_15mTorr_0003.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_Vantage_15mTorr_0004.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "CE_Vantage_15mTorr_0005.mzML"
+Paramètres d'importation des résultats > Ajouter un nouveau réplicat : True
+Paramètres d'importation des résultats > Nom du réplicat : "Optimize CE"
+Paramètres d'importation des résultats > Optimisation : "Énergie de collision"
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "CE_Vantage_15mTorr_0001.mzML",
     "CE_Vantage_15mTorr_0002.mzML",
@@ -35,30 +35,30 @@ Extra Info: File names =
     "CE_Vantage_15mTorr_0004.mzML",
     "CE_Vantage_15mTorr_0005.mzML"
 ],
-Add one new replicate = True,
-Replicate name = "Optimize CE",
-Optimizing = "Collision Energy",
-Files to import simultaneously = "Many"
+Ajouter un nouveau réplicat = True,
+Nom du réplicat = "Optimize CE",
+Optimisation = "Énergie de collision",
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Deleted target IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13)
-Summary   : Deleted target IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13)
+Undo Redo : Cible IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13) supprimée
+Summary   : Cible IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13) supprimée
 All Info  :
-Deleted target IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13)
+Cible IPI00706094_IPI00698843|Alpha_Casein > pep_EGIHAQQK (C38H63N13O13) supprimée
 
-Undo Redo : Deleted target gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15)
-Summary   : Deleted target gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15)
+Undo Redo : Cible gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15) supprimée
+Summary   : Cible gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15) supprimée
 All Info  :
-Deleted target gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15)
+Cible gi|2194089|Beta_Lactoglobulin > pep_IDALNENK (C38H65N11O15) supprimée
 
-Undo Redo : Deleted target gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S)
-Summary   : Deleted target gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S)
+Undo Redo : Cible gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S) supprimée
+Summary   : Cible gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S) supprimée
 All Info  :
-Deleted target gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S)
+Cible gi|129823|Lactoperoxidase > pep_LIC[+57.0]DNTHITK (C51H87N15O17S) supprimée
 
-Undo Redo : Transition Settings -- Prediction changed
-Summary   : Settings > Transition Settings -- Prediction changed
+Undo Redo : Paramètres des transitions -- Prédiction : modification
+Summary   : Paramètres > Paramètres des transitions -- Prédiction : modification
 All Info  :
-Transition Settings -- Prediction changed
-Settings > Transition Settings -- Prediction > Optimization method changed from "None" to "Transition"
-Settings > Transition Settings -- Prediction > Use optimization values when present changed from False to True
+Paramètres des transitions -- Prédiction : modification
+Paramètres > Paramètres des transitions -- Prédiction > Méthode d'optimisation : valeur changée de "Aucun" à "Transition"
+Paramètres > Paramètres des transitions -- Prédiction > Utiliser les valeurs d'optimisation si disponibles : valeur changée de False à True
 

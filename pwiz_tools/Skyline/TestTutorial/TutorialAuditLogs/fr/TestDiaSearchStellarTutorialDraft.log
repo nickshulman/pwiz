@@ -1,658 +1,658 @@
-Undo Redo : Peptide Settings -- Modifications > Internal standard types : "Heavy" was removed
-Summary   : Settings > Peptide Settings -- Modifications > Internal standard types : "Heavy" was removed
+Undo Redo : Paramètres des peptides -- Modifications > Types d'étalons internes : suppression de "Heavy"
+Summary   : Paramètres > Paramètres des peptides -- Modifications > Types d'étalons internes : suppression de "Heavy"
 All Info  :
-Peptide Settings -- Modifications > Internal standard types : "Heavy" was removed
-Settings > Peptide Settings -- Modifications > Internal standard types: removed all
+Paramètres des peptides -- Modifications > Types d'étalons internes : suppression de "Heavy"
+Paramètres > Paramètres des peptides -- Modifications > Types d'étalons internes : tout supprimé
 
-Undo Redo : Imported a peptide search
-Summary   : Imported a peptide search
+Undo Redo : Recherche de peptides importée
+Summary   : Recherche de peptides importée
 All Info  :
-Imported a peptide search
-Import Peptide Search > Build Spectral Library > Search files : contains { File = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_500-600_30m_14-percolator.pepXML", Score type = "q-value", Score threshold = "0,01" }
-Import Peptide Search > Build Spectral Library > Search files : contains { File = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_600-700_30m_15-percolator.pepXML", Score type = "q-value", Score threshold = "0,01" }
-Import Peptide Search > Build Spectral Library > iRT standard peptides is None
-Import Peptide Search > Build Spectral Library > Include ambiguous matches is False
-Import Peptide Search > Build Spectral Library > Filter for document peptides is False
-Import Peptide Search > Build Spectral Library > Workflow is "DIA"
-Import Peptide Search > Build Spectral Library > Input File Type is "DIA raw (search and build library)"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "P2_202405_neo_150uID_CSF_GPF_2ThDIA_500-600_30m_14.mzML"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "P2_202405_neo_150uID_CSF_GPF_2ThDIA_600-700_30m_15.mzML"
-Import Peptide Search > Extract Chromatograms > Gas phase fractionation is True
-Import Peptide Search > Extract Chromatograms > Files to import simultaneously is "Many"
-Import Peptide Search > Extract Chromatograms > Removed prefix is "P2_202405_neo_150uID_CSF_GPF_2ThDIA_"
-Import Peptide Search > Add Modifications > Added modifications : contains "Carbamidomethyl (C) = C[57] (fixed)"
-Import Peptide Search > Add Modifications > Added modifications : contains "Oxidation (M) = M[16] (variable)"
-Import Peptide Search > Configure Transition Settings > Precursor charges is "2, 3"
-Import Peptide Search > Configure Transition Settings > Ion charges is "1, 2"
-Import Peptide Search > Configure Transition Settings > Ion types is "y, b, p"
-Import Peptide Search > Configure Transition Settings > Ion match tolerance is "0,2" m/z
-Import Peptide Search > Configure Transition Settings > Pick min product ions is "3"
-Import Peptide Search > Configure Transition Settings > Pick product ions is "5"
-Import Peptide Search > Configure Transition Settings > Product ion selection start is "ion 3"
-Import Peptide Search > Configure Transition Settings > Product ion selection end is "last ion"
-Import Peptide Search > Configure Transition Settings > Max ion m/z is "2000"
-Import Peptide Search > Configure Transition Settings > Spectrum Filter is "MS1: All OR MS2+: Isolation Window Width<50"
-Import Peptide Search > Configure Full-Scan Settings > Acquisition method is "DIA"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme is "Stellar GPF"
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "500,477363705635", End = "502,478263735771" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "502,478340268135", End = "504,479240298271" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "504,479164242745", End = "506,480064272881" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "506,480140805245", End = "508,481040835381" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "508,480964779854", End = "510,48186480999" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "510,481941342354", End = "512,48284137249" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "512,482765316963", End = "514,483665347099" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "514,483691930771", End = "516,484691858291" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "516,48477947712", End = "518,485679507256" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "518,485572934151", End = "520,486472964287" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "520,486549496651", End = "522,487449526787" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "522,487342953682", End = "524,488242983818" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "524,488319516182", End = "526,489219546318" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "526,48917400837", End = "528,490074038506" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "528,49015057087", End = "530,491050601006" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "530,490944027901", End = "532,491844058037" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "532,491920590401", End = "534,492820620537" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "534,492775082588", End = "536,493675112724" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "536,493701696396", End = "538,494701623916" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "538,494728207588", End = "540,495628237724" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "540,49552166462", End = "542,496421694756" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "542,496559262276", End = "544,497459292412" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "544,497352719307", End = "546,498252749443" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "546,498329281807", End = "548,499229311943" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "548,499122738838", End = "550,500022768974" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "550,500160336495", End = "552,501060366631" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "552,500953793526", End = "554,501853823662" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "554,501930356026", End = "556,502830386162" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "556,502795934678", End = "558,503795862198" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "558,503761410713", End = "560,504661440849" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "560,504737973213", End = "562,505638003349" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "562,505531430245", End = "564,506431460381" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "564,506569027901", End = "566,507469058037" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "566,507362484932", End = "568,508262515068" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "568,508339047432", End = "570,509239077568" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "570,509132504463", End = "572,510032534599" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "572,51017010212", End = "574,511070132256" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "574,510963559151", End = "576,511863589287" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "576,511940121651", End = "578,512840151787" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "578,512805700303", End = "580,513805627823" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "580,513771176338", End = "582,514671206474" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "582,514625668526", End = "584,515525698662" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "584,51554119587", End = "586,516441226006" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "586,516456723213", End = "588,517356753349" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "588,517372250557", End = "590,518272280693" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "590,518348813057", End = "592,519248843193" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "592,519142270088", End = "594,520042300224" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "594,520179867745", End = "596,521079897881" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "596,520973324776", End = "598,521873354912" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "600,522926449776", End = "602,523826479912" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "602,52384197712", End = "604,524742007256" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "604,524757504463", End = "606,525657534599" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "606,525673031807", End = "608,526573061943" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "608,526466488838", End = "610,527366518974" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "610,527320981026", End = "612,528221011162" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "612,52823650837", End = "614,529136538506" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "614,529152035713", End = "616,530052065849" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "616,530067563057", End = "618,530967593193" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "618,530922055245", End = "620,531822085381" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "620,531909704209", End = "622,532909631729" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "622,532936215401", End = "624,533836245537" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "624,533729672432", End = "626,534629702568" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "626,534767270088", End = "628,535667300224" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "628,53556072712", End = "630,536460757256" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "630,53653728962", End = "632,537437319756" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "632,537452816963", End = "634,538352847099" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "634,538368344307", End = "636,539268374443" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "636,539222836495", End = "638,540122866631" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "638,540138363838", End = "640,541038393974" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "640,541053891182", End = "642,541953921318" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "642,541919469834", End = "644,542919397354" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "644,542945981026", End = "646,543846011162" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "646,543739438057", End = "648,544639468193" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "648,544777035713", End = "650,545677065849" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "650,545570492745", End = "652,546470522881" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "652,546547055245", End = "654,547447085381" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "654,547340512276", End = "656,548240542412" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "656,548378109932", End = "658,549278140068" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "658,549171566963", End = "660,550071597099" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "660,550148129463", End = "662,551048159599" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "662,551013708115", End = "664,552013635635" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "664,551979184151", End = "666,552879214287" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "666,552955746651", End = "668,553855776787" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "668,553749203682", End = "670,554649233818" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "670,554725766182", End = "672,555625796318" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "672,55558025837", End = "674,556480288506" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "674,55655682087", End = "676,557456851006" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "676,557350277901", End = "678,558250308037" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "678,558326840401", End = "680,559226870537" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "680,559120297432", End = "682,560020327568" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "682,560157895088", End = "684,561057925224" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "684,56102347374", End = "686,56202340126" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "686,56192791462", End = "688,562827944756" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "688,562965512276", End = "690,563865542412" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "690,563758969307", End = "692,564658999443" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "692,564735531807", End = "694,565635561943" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "694,565528988838", End = "696,566429018974" }
-Import Peptide Search > Configure Full-Scan Settings > Isolation scheme > Prespecified isolation windows : contains { Start = "696,566566586495", End = "698,567466616631" }
-Import Peptide Search > Configure Full-Scan Settings > Product mass analyzer is "QIT"
-Import Peptide Search > Configure Full-Scan Settings > Resolution is "0,7"
-Import Peptide Search > Configure Full-Scan Settings > Isotope peaks included is "Count"
-Import Peptide Search > Configure Full-Scan Settings > Peaks is "3"
-Import Peptide Search > Configure Full-Scan Settings > Precursor mass analyzer is "Centroided"
-Import Peptide Search > Configure Full-Scan Settings > Mass accuracy is "5"
-Import Peptide Search > Configure Full-Scan Settings > Isotope labeling enrichment is "Default"
-Import Peptide Search > Configure Full-Scan Settings > Spectrum Filter : contains 
-Import Peptide Search > Configure Full-Scan Settings > Spectrum Filter : contains 
-Import Peptide Search > Import FASTA > Max missed cleavages is "1"
-Import Peptide Search > Import FASTA > FASTA file is "20220721-uniprot-sprot-human.fasta"
-Import Peptide Search > Associate Proteins > Group proteins is False
-Import Peptide Search > Associate Proteins > Find minimal protein list is False
-Import Peptide Search > Associate Proteins > Remove subset proteins is False
-Import Peptide Search > Associate Proteins > Shared peptides option is "Assigned to first protein"
-Import Peptide Search > Associate Proteins > Min peptides per protein is "1"
-Import Peptide Search > Associate Proteins > Proteins mapped is "1055"
-Import Peptide Search > Associate Proteins > Peptides mapped is "3079"
-Import Peptide Search > Associate Proteins > Proteins unmapped is "19316"
-Import Peptide Search > Associate Proteins > Protein targets is "918"
-Import Peptide Search > Associate Proteins > Peptide targets is "3174"
-Import Peptide Search > DDA search settings > Search Engine is "MSFragger"
-Import Peptide Search > DDA search settings > Precursor tolerance is "3" m/z
-Import Peptide Search > DDA search settings > Fragment tolerance is "0,2" m/z
-Import Peptide Search > DDA search settings > Max variable mods per peptide is "3"
-Import Peptide Search > DDA search settings > Fragment ion types is "b,y"
-Import Peptide Search > DDA search settings > Score type is "Max q-value"
-Import Peptide Search > DDA search settings > Score threshold is "0,01"
-Extra Info: Build Spectral Library = 
+Recherche de peptides importée
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_500-600_30m_14-percolator.pepXML", Type de score = "valeur q", Seuil de score = "0,01" }
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_600-700_30m_15-percolator.pepXML", Type de score = "valeur q", Seuil de score = "0,01" }
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Peptides standards iRT : Aucun
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Inclure les correspondances ambiguës : False
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Filtrer sur les peptides du document : False
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Flux de travail : "DIA"
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Type de fichier d'entrée : "Fichiers bruts DIA (recherche et création de la bibliothèque)"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "P2_202405_neo_150uID_CSF_GPF_2ThDIA_500-600_30m_14.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "P2_202405_neo_150uID_CSF_GPF_2ThDIA_600-700_30m_15.mzML"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fractionnement en phase gazeuse : True
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers à importer simultanément : "Beaucoup"
+Importer une recherche de peptides > Extraire les chromatogrammes > Préfixe supprimé : "P2_202405_neo_150uID_CSF_GPF_2ThDIA_"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Carbamidomethyl (C) = C[57] (fixe)"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Oxidation (M) = M[16] (variable)"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des précurseurs : "2, 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Charges des ions : "1, 2"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Types d'ions : "y, b, p"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Tolérance de correspondance des ions : "0,2" m/z
+Importer une recherche de peptides > Configurer les paramètres des transitions > Nb min. d'ions produits à sélectionner : "3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Sélectionner les ions produits : "5"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Début de la sélection des ions produits : "ion 3"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Fin de la sélection des ions produits : "dernier ion"
+Importer une recherche de peptides > Configurer les paramètres des transitions > m/z max. des ions : "2000"
+Importer une recherche de peptides > Configurer les paramètres des transitions > Filtre de spectres : "MS1 : Tout OU MS2+ : Largeur de la fenêtre d'isolement<50"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Méthode d'acquisition : "DIA"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement : "Stellar GPF"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "500,477363705635", Fin = "502,478263735771" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "502,478340268135", Fin = "504,479240298271" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "504,479164242745", Fin = "506,480064272881" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "506,480140805245", Fin = "508,481040835381" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "508,480964779854", Fin = "510,48186480999" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "510,481941342354", Fin = "512,48284137249" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "512,482765316963", Fin = "514,483665347099" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "514,483691930771", Fin = "516,484691858291" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "516,48477947712", Fin = "518,485679507256" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "518,485572934151", Fin = "520,486472964287" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "520,486549496651", Fin = "522,487449526787" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "522,487342953682", Fin = "524,488242983818" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "524,488319516182", Fin = "526,489219546318" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "526,48917400837", Fin = "528,490074038506" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "528,49015057087", Fin = "530,491050601006" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "530,490944027901", Fin = "532,491844058037" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "532,491920590401", Fin = "534,492820620537" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "534,492775082588", Fin = "536,493675112724" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "536,493701696396", Fin = "538,494701623916" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "538,494728207588", Fin = "540,495628237724" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "540,49552166462", Fin = "542,496421694756" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "542,496559262276", Fin = "544,497459292412" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "544,497352719307", Fin = "546,498252749443" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "546,498329281807", Fin = "548,499229311943" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "548,499122738838", Fin = "550,500022768974" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "550,500160336495", Fin = "552,501060366631" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "552,500953793526", Fin = "554,501853823662" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "554,501930356026", Fin = "556,502830386162" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "556,502795934678", Fin = "558,503795862198" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "558,503761410713", Fin = "560,504661440849" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "560,504737973213", Fin = "562,505638003349" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "562,505531430245", Fin = "564,506431460381" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "564,506569027901", Fin = "566,507469058037" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "566,507362484932", Fin = "568,508262515068" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "568,508339047432", Fin = "570,509239077568" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "570,509132504463", Fin = "572,510032534599" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "572,51017010212", Fin = "574,511070132256" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "574,510963559151", Fin = "576,511863589287" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "576,511940121651", Fin = "578,512840151787" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "578,512805700303", Fin = "580,513805627823" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "580,513771176338", Fin = "582,514671206474" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "582,514625668526", Fin = "584,515525698662" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "584,51554119587", Fin = "586,516441226006" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "586,516456723213", Fin = "588,517356753349" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "588,517372250557", Fin = "590,518272280693" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "590,518348813057", Fin = "592,519248843193" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "592,519142270088", Fin = "594,520042300224" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "594,520179867745", Fin = "596,521079897881" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "596,520973324776", Fin = "598,521873354912" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "600,522926449776", Fin = "602,523826479912" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "602,52384197712", Fin = "604,524742007256" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "604,524757504463", Fin = "606,525657534599" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "606,525673031807", Fin = "608,526573061943" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "608,526466488838", Fin = "610,527366518974" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "610,527320981026", Fin = "612,528221011162" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "612,52823650837", Fin = "614,529136538506" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "614,529152035713", Fin = "616,530052065849" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "616,530067563057", Fin = "618,530967593193" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "618,530922055245", Fin = "620,531822085381" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "620,531909704209", Fin = "622,532909631729" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "622,532936215401", Fin = "624,533836245537" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "624,533729672432", Fin = "626,534629702568" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "626,534767270088", Fin = "628,535667300224" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "628,53556072712", Fin = "630,536460757256" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "630,53653728962", Fin = "632,537437319756" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "632,537452816963", Fin = "634,538352847099" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "634,538368344307", Fin = "636,539268374443" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "636,539222836495", Fin = "638,540122866631" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "638,540138363838", Fin = "640,541038393974" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "640,541053891182", Fin = "642,541953921318" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "642,541919469834", Fin = "644,542919397354" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "644,542945981026", Fin = "646,543846011162" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "646,543739438057", Fin = "648,544639468193" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "648,544777035713", Fin = "650,545677065849" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "650,545570492745", Fin = "652,546470522881" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "652,546547055245", Fin = "654,547447085381" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "654,547340512276", Fin = "656,548240542412" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "656,548378109932", Fin = "658,549278140068" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "658,549171566963", Fin = "660,550071597099" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "660,550148129463", Fin = "662,551048159599" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "662,551013708115", Fin = "664,552013635635" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "664,551979184151", Fin = "666,552879214287" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "666,552955746651", Fin = "668,553855776787" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "668,553749203682", Fin = "670,554649233818" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "670,554725766182", Fin = "672,555625796318" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "672,55558025837", Fin = "674,556480288506" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "674,55655682087", Fin = "676,557456851006" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "676,557350277901", Fin = "678,558250308037" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "678,558326840401", Fin = "680,559226870537" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "680,559120297432", Fin = "682,560020327568" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "682,560157895088", Fin = "684,561057925224" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "684,56102347374", Fin = "686,56202340126" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "686,56192791462", Fin = "688,562827944756" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "688,562965512276", Fin = "690,563865542412" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "690,563758969307", Fin = "692,564658999443" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "692,564735531807", Fin = "694,565635561943" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "694,565528988838", Fin = "696,566429018974" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Schéma d'isolement > Fenêtres d'isolement prédéfinies : contient { Accueil = "696,566566586495", Fin = "698,567466616631" }
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Analyseur de masse du produit : "QIT"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Résolution : "0,7"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Pics isotopiques inclus : "Nombre"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Pics : "3"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Analyseur de masse du précurseur : "Centroïde"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Exactitude de masse : "5"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Enrichissement du marquage isotopique : "Par défaut"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Filtre de spectres : contient 
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Filtre de spectres : contient 
+Importer une recherche de peptides > Importer un fichier FASTA > Nb max. de clivages manqués : "1"
+Importer une recherche de peptides > Importer un fichier FASTA > Fichier FASTA : "20220721-uniprot-sprot-human.fasta"
+Importer une recherche de peptides > Associer les protéines > Grouper les protéines : False
+Importer une recherche de peptides > Associer les protéines > Trouver la liste minimale de protéines : False
+Importer une recherche de peptides > Associer les protéines > Supprimer les protéines sous-ensembles : False
+Importer une recherche de peptides > Associer les protéines > Option des peptides partagés : "Attribués à la première protéine"
+Importer une recherche de peptides > Associer les protéines > Nb min. de peptides par protéine : "1"
+Importer une recherche de peptides > Associer les protéines > Protéines associées : "1055"
+Importer une recherche de peptides > Associer les protéines > Peptides associés : "3079"
+Importer une recherche de peptides > Associer les protéines > Protéines non associées : "19316"
+Importer une recherche de peptides > Associer les protéines > Protéines cibles : "918"
+Importer une recherche de peptides > Associer les protéines > Peptides cibles : "3174"
+Importer une recherche de peptides > Paramètres de recherche DDA > Moteur de recherche : "MSFragger"
+Importer une recherche de peptides > Paramètres de recherche DDA > Tolérance du précurseur : "3" m/z
+Importer une recherche de peptides > Paramètres de recherche DDA > Tolérance des fragments : "0,2" m/z
+Importer une recherche de peptides > Paramètres de recherche DDA > Nb max. de modifications variables par peptide : "3"
+Importer une recherche de peptides > Paramètres de recherche DDA > Types d'ions fragments : "b,y"
+Importer une recherche de peptides > Paramètres de recherche DDA > Type de score : "Valeur q max."
+Importer une recherche de peptides > Paramètres de recherche DDA > Seuil de score : "0,01"
+Extra Info: Créer une bibliothèque spectrale = 
 {
-    Search files = 
+    Fichiers de recherche = 
     [
         {
-            File = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_500-600_30m_14-percolator.pepXML",
-            Score type = "q-value",
-            Score threshold = "0,01"
+            Fichier = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_500-600_30m_14-percolator.pepXML",
+            Type de score = "valeur q",
+            Seuil de score = "0,01"
         },
         {
-            File = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_600-700_30m_15-percolator.pepXML",
-            Score type = "q-value",
-            Score threshold = "0,01"
+            Fichier = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_600-700_30m_15-percolator.pepXML",
+            Type de score = "valeur q",
+            Seuil de score = "0,01"
         }
     ],
-    iRT standard peptides = None,
-    Include ambiguous matches = False,
-    Filter for document peptides = False,
-    Workflow = "DIA",
-    Input File Type = "DIA raw (search and build library)"
+    Peptides standards iRT = Aucun,
+    Inclure les correspondances ambiguës = False,
+    Filtrer sur les peptides du document = False,
+    Flux de travail = "DIA",
+    Type de fichier d'entrée = "Fichiers bruts DIA (recherche et création de la bibliothèque)"
 },
-Extract Chromatograms = 
+Extraire les chromatogrammes = 
 {
-    Found results files = 
+    Fichiers de résultats trouvés = 
     [
         "P2_202405_neo_150uID_CSF_GPF_2ThDIA_500-600_30m_14.mzML",
         "P2_202405_neo_150uID_CSF_GPF_2ThDIA_600-700_30m_15.mzML"
     ],
-    Gas phase fractionation = True,
-    Files to import simultaneously = "Many",
-    Removed prefix = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_"
+    Fractionnement en phase gazeuse = True,
+    Fichiers à importer simultanément = "Beaucoup",
+    Préfixe supprimé = "P2_202405_neo_150uID_CSF_GPF_2ThDIA_"
 },
-Add Modifications = 
+Ajouter des modifications = 
 {
-    Added modifications = 
+    Modifications ajoutées = 
     [
-        "Carbamidomethyl (C) = C[57] (fixed)",
+        "Carbamidomethyl (C) = C[57] (fixe)",
         "Oxidation (M) = M[16] (variable)"
     ]
 },
-Configure Transition Settings = 
+Configurer les paramètres des transitions = 
 {
-    Precursor charges = "2, 3",
-    Ion charges = "1, 2",
-    Ion types = "y, b, p",
-    Ion match tolerance = "0,2" m/z,
-    Pick min product ions = "3",
-    Pick product ions = "5",
-    Product ion selection start = "ion 3",
-    Product ion selection end = "last ion",
-    Max ion m/z = "2000",
-    Spectrum Filter = "MS1: All OR MS2+: Isolation Window Width<50"
+    Charges des précurseurs = "2, 3",
+    Charges des ions = "1, 2",
+    Types d'ions = "y, b, p",
+    Tolérance de correspondance des ions = "0,2" m/z,
+    Nb min. d'ions produits à sélectionner = "3",
+    Sélectionner les ions produits = "5",
+    Début de la sélection des ions produits = "ion 3",
+    Fin de la sélection des ions produits = "dernier ion",
+    m/z max. des ions = "2000",
+    Filtre de spectres = "MS1 : Tout OU MS2+ : Largeur de la fenêtre d'isolement<50"
 },
-Configure Full-Scan Settings = 
+Configurer les paramètres de balayage complet = 
 {
-    Acquisition method = "DIA",
-    Isolation scheme = "Stellar GPF": 
+    Méthode d'acquisition = "DIA",
+    Schéma d'isolement = "Stellar GPF": 
 {
-        Prespecified isolation windows = 
+        Fenêtres d'isolement prédéfinies = 
         [
             {
-                Start = "500,477363705635",
-                End = "502,478263735771"
+                Accueil = "500,477363705635",
+                Fin = "502,478263735771"
             },
             {
-                Start = "502,478340268135",
-                End = "504,479240298271"
+                Accueil = "502,478340268135",
+                Fin = "504,479240298271"
             },
             {
-                Start = "504,479164242745",
-                End = "506,480064272881"
+                Accueil = "504,479164242745",
+                Fin = "506,480064272881"
             },
             {
-                Start = "506,480140805245",
-                End = "508,481040835381"
+                Accueil = "506,480140805245",
+                Fin = "508,481040835381"
             },
             {
-                Start = "508,480964779854",
-                End = "510,48186480999"
+                Accueil = "508,480964779854",
+                Fin = "510,48186480999"
             },
             {
-                Start = "510,481941342354",
-                End = "512,48284137249"
+                Accueil = "510,481941342354",
+                Fin = "512,48284137249"
             },
             {
-                Start = "512,482765316963",
-                End = "514,483665347099"
+                Accueil = "512,482765316963",
+                Fin = "514,483665347099"
             },
             {
-                Start = "514,483691930771",
-                End = "516,484691858291"
+                Accueil = "514,483691930771",
+                Fin = "516,484691858291"
             },
             {
-                Start = "516,48477947712",
-                End = "518,485679507256"
+                Accueil = "516,48477947712",
+                Fin = "518,485679507256"
             },
             {
-                Start = "518,485572934151",
-                End = "520,486472964287"
+                Accueil = "518,485572934151",
+                Fin = "520,486472964287"
             },
             {
-                Start = "520,486549496651",
-                End = "522,487449526787"
+                Accueil = "520,486549496651",
+                Fin = "522,487449526787"
             },
             {
-                Start = "522,487342953682",
-                End = "524,488242983818"
+                Accueil = "522,487342953682",
+                Fin = "524,488242983818"
             },
             {
-                Start = "524,488319516182",
-                End = "526,489219546318"
+                Accueil = "524,488319516182",
+                Fin = "526,489219546318"
             },
             {
-                Start = "526,48917400837",
-                End = "528,490074038506"
+                Accueil = "526,48917400837",
+                Fin = "528,490074038506"
             },
             {
-                Start = "528,49015057087",
-                End = "530,491050601006"
+                Accueil = "528,49015057087",
+                Fin = "530,491050601006"
             },
             {
-                Start = "530,490944027901",
-                End = "532,491844058037"
+                Accueil = "530,490944027901",
+                Fin = "532,491844058037"
             },
             {
-                Start = "532,491920590401",
-                End = "534,492820620537"
+                Accueil = "532,491920590401",
+                Fin = "534,492820620537"
             },
             {
-                Start = "534,492775082588",
-                End = "536,493675112724"
+                Accueil = "534,492775082588",
+                Fin = "536,493675112724"
             },
             {
-                Start = "536,493701696396",
-                End = "538,494701623916"
+                Accueil = "536,493701696396",
+                Fin = "538,494701623916"
             },
             {
-                Start = "538,494728207588",
-                End = "540,495628237724"
+                Accueil = "538,494728207588",
+                Fin = "540,495628237724"
             },
             {
-                Start = "540,49552166462",
-                End = "542,496421694756"
+                Accueil = "540,49552166462",
+                Fin = "542,496421694756"
             },
             {
-                Start = "542,496559262276",
-                End = "544,497459292412"
+                Accueil = "542,496559262276",
+                Fin = "544,497459292412"
             },
             {
-                Start = "544,497352719307",
-                End = "546,498252749443"
+                Accueil = "544,497352719307",
+                Fin = "546,498252749443"
             },
             {
-                Start = "546,498329281807",
-                End = "548,499229311943"
+                Accueil = "546,498329281807",
+                Fin = "548,499229311943"
             },
             {
-                Start = "548,499122738838",
-                End = "550,500022768974"
+                Accueil = "548,499122738838",
+                Fin = "550,500022768974"
             },
             {
-                Start = "550,500160336495",
-                End = "552,501060366631"
+                Accueil = "550,500160336495",
+                Fin = "552,501060366631"
             },
             {
-                Start = "552,500953793526",
-                End = "554,501853823662"
+                Accueil = "552,500953793526",
+                Fin = "554,501853823662"
             },
             {
-                Start = "554,501930356026",
-                End = "556,502830386162"
+                Accueil = "554,501930356026",
+                Fin = "556,502830386162"
             },
             {
-                Start = "556,502795934678",
-                End = "558,503795862198"
+                Accueil = "556,502795934678",
+                Fin = "558,503795862198"
             },
             {
-                Start = "558,503761410713",
-                End = "560,504661440849"
+                Accueil = "558,503761410713",
+                Fin = "560,504661440849"
             },
             {
-                Start = "560,504737973213",
-                End = "562,505638003349"
+                Accueil = "560,504737973213",
+                Fin = "562,505638003349"
             },
             {
-                Start = "562,505531430245",
-                End = "564,506431460381"
+                Accueil = "562,505531430245",
+                Fin = "564,506431460381"
             },
             {
-                Start = "564,506569027901",
-                End = "566,507469058037"
+                Accueil = "564,506569027901",
+                Fin = "566,507469058037"
             },
             {
-                Start = "566,507362484932",
-                End = "568,508262515068"
+                Accueil = "566,507362484932",
+                Fin = "568,508262515068"
             },
             {
-                Start = "568,508339047432",
-                End = "570,509239077568"
+                Accueil = "568,508339047432",
+                Fin = "570,509239077568"
             },
             {
-                Start = "570,509132504463",
-                End = "572,510032534599"
+                Accueil = "570,509132504463",
+                Fin = "572,510032534599"
             },
             {
-                Start = "572,51017010212",
-                End = "574,511070132256"
+                Accueil = "572,51017010212",
+                Fin = "574,511070132256"
             },
             {
-                Start = "574,510963559151",
-                End = "576,511863589287"
+                Accueil = "574,510963559151",
+                Fin = "576,511863589287"
             },
             {
-                Start = "576,511940121651",
-                End = "578,512840151787"
+                Accueil = "576,511940121651",
+                Fin = "578,512840151787"
             },
             {
-                Start = "578,512805700303",
-                End = "580,513805627823"
+                Accueil = "578,512805700303",
+                Fin = "580,513805627823"
             },
             {
-                Start = "580,513771176338",
-                End = "582,514671206474"
+                Accueil = "580,513771176338",
+                Fin = "582,514671206474"
             },
             {
-                Start = "582,514625668526",
-                End = "584,515525698662"
+                Accueil = "582,514625668526",
+                Fin = "584,515525698662"
             },
             {
-                Start = "584,51554119587",
-                End = "586,516441226006"
+                Accueil = "584,51554119587",
+                Fin = "586,516441226006"
             },
             {
-                Start = "586,516456723213",
-                End = "588,517356753349"
+                Accueil = "586,516456723213",
+                Fin = "588,517356753349"
             },
             {
-                Start = "588,517372250557",
-                End = "590,518272280693"
+                Accueil = "588,517372250557",
+                Fin = "590,518272280693"
             },
             {
-                Start = "590,518348813057",
-                End = "592,519248843193"
+                Accueil = "590,518348813057",
+                Fin = "592,519248843193"
             },
             {
-                Start = "592,519142270088",
-                End = "594,520042300224"
+                Accueil = "592,519142270088",
+                Fin = "594,520042300224"
             },
             {
-                Start = "594,520179867745",
-                End = "596,521079897881"
+                Accueil = "594,520179867745",
+                Fin = "596,521079897881"
             },
             {
-                Start = "596,520973324776",
-                End = "598,521873354912"
+                Accueil = "596,520973324776",
+                Fin = "598,521873354912"
             },
             {
-                Start = "600,522926449776",
-                End = "602,523826479912"
+                Accueil = "600,522926449776",
+                Fin = "602,523826479912"
             },
             {
-                Start = "602,52384197712",
-                End = "604,524742007256"
+                Accueil = "602,52384197712",
+                Fin = "604,524742007256"
             },
             {
-                Start = "604,524757504463",
-                End = "606,525657534599"
+                Accueil = "604,524757504463",
+                Fin = "606,525657534599"
             },
             {
-                Start = "606,525673031807",
-                End = "608,526573061943"
+                Accueil = "606,525673031807",
+                Fin = "608,526573061943"
             },
             {
-                Start = "608,526466488838",
-                End = "610,527366518974"
+                Accueil = "608,526466488838",
+                Fin = "610,527366518974"
             },
             {
-                Start = "610,527320981026",
-                End = "612,528221011162"
+                Accueil = "610,527320981026",
+                Fin = "612,528221011162"
             },
             {
-                Start = "612,52823650837",
-                End = "614,529136538506"
+                Accueil = "612,52823650837",
+                Fin = "614,529136538506"
             },
             {
-                Start = "614,529152035713",
-                End = "616,530052065849"
+                Accueil = "614,529152035713",
+                Fin = "616,530052065849"
             },
             {
-                Start = "616,530067563057",
-                End = "618,530967593193"
+                Accueil = "616,530067563057",
+                Fin = "618,530967593193"
             },
             {
-                Start = "618,530922055245",
-                End = "620,531822085381"
+                Accueil = "618,530922055245",
+                Fin = "620,531822085381"
             },
             {
-                Start = "620,531909704209",
-                End = "622,532909631729"
+                Accueil = "620,531909704209",
+                Fin = "622,532909631729"
             },
             {
-                Start = "622,532936215401",
-                End = "624,533836245537"
+                Accueil = "622,532936215401",
+                Fin = "624,533836245537"
             },
             {
-                Start = "624,533729672432",
-                End = "626,534629702568"
+                Accueil = "624,533729672432",
+                Fin = "626,534629702568"
             },
             {
-                Start = "626,534767270088",
-                End = "628,535667300224"
+                Accueil = "626,534767270088",
+                Fin = "628,535667300224"
             },
             {
-                Start = "628,53556072712",
-                End = "630,536460757256"
+                Accueil = "628,53556072712",
+                Fin = "630,536460757256"
             },
             {
-                Start = "630,53653728962",
-                End = "632,537437319756"
+                Accueil = "630,53653728962",
+                Fin = "632,537437319756"
             },
             {
-                Start = "632,537452816963",
-                End = "634,538352847099"
+                Accueil = "632,537452816963",
+                Fin = "634,538352847099"
             },
             {
-                Start = "634,538368344307",
-                End = "636,539268374443"
+                Accueil = "634,538368344307",
+                Fin = "636,539268374443"
             },
             {
-                Start = "636,539222836495",
-                End = "638,540122866631"
+                Accueil = "636,539222836495",
+                Fin = "638,540122866631"
             },
             {
-                Start = "638,540138363838",
-                End = "640,541038393974"
+                Accueil = "638,540138363838",
+                Fin = "640,541038393974"
             },
             {
-                Start = "640,541053891182",
-                End = "642,541953921318"
+                Accueil = "640,541053891182",
+                Fin = "642,541953921318"
             },
             {
-                Start = "642,541919469834",
-                End = "644,542919397354"
+                Accueil = "642,541919469834",
+                Fin = "644,542919397354"
             },
             {
-                Start = "644,542945981026",
-                End = "646,543846011162"
+                Accueil = "644,542945981026",
+                Fin = "646,543846011162"
             },
             {
-                Start = "646,543739438057",
-                End = "648,544639468193"
+                Accueil = "646,543739438057",
+                Fin = "648,544639468193"
             },
             {
-                Start = "648,544777035713",
-                End = "650,545677065849"
+                Accueil = "648,544777035713",
+                Fin = "650,545677065849"
             },
             {
-                Start = "650,545570492745",
-                End = "652,546470522881"
+                Accueil = "650,545570492745",
+                Fin = "652,546470522881"
             },
             {
-                Start = "652,546547055245",
-                End = "654,547447085381"
+                Accueil = "652,546547055245",
+                Fin = "654,547447085381"
             },
             {
-                Start = "654,547340512276",
-                End = "656,548240542412"
+                Accueil = "654,547340512276",
+                Fin = "656,548240542412"
             },
             {
-                Start = "656,548378109932",
-                End = "658,549278140068"
+                Accueil = "656,548378109932",
+                Fin = "658,549278140068"
             },
             {
-                Start = "658,549171566963",
-                End = "660,550071597099"
+                Accueil = "658,549171566963",
+                Fin = "660,550071597099"
             },
             {
-                Start = "660,550148129463",
-                End = "662,551048159599"
+                Accueil = "660,550148129463",
+                Fin = "662,551048159599"
             },
             {
-                Start = "662,551013708115",
-                End = "664,552013635635"
+                Accueil = "662,551013708115",
+                Fin = "664,552013635635"
             },
             {
-                Start = "664,551979184151",
-                End = "666,552879214287"
+                Accueil = "664,551979184151",
+                Fin = "666,552879214287"
             },
             {
-                Start = "666,552955746651",
-                End = "668,553855776787"
+                Accueil = "666,552955746651",
+                Fin = "668,553855776787"
             },
             {
-                Start = "668,553749203682",
-                End = "670,554649233818"
+                Accueil = "668,553749203682",
+                Fin = "670,554649233818"
             },
             {
-                Start = "670,554725766182",
-                End = "672,555625796318"
+                Accueil = "670,554725766182",
+                Fin = "672,555625796318"
             },
             {
-                Start = "672,55558025837",
-                End = "674,556480288506"
+                Accueil = "672,55558025837",
+                Fin = "674,556480288506"
             },
             {
-                Start = "674,55655682087",
-                End = "676,557456851006"
+                Accueil = "674,55655682087",
+                Fin = "676,557456851006"
             },
             {
-                Start = "676,557350277901",
-                End = "678,558250308037"
+                Accueil = "676,557350277901",
+                Fin = "678,558250308037"
             },
             {
-                Start = "678,558326840401",
-                End = "680,559226870537"
+                Accueil = "678,558326840401",
+                Fin = "680,559226870537"
             },
             {
-                Start = "680,559120297432",
-                End = "682,560020327568"
+                Accueil = "680,559120297432",
+                Fin = "682,560020327568"
             },
             {
-                Start = "682,560157895088",
-                End = "684,561057925224"
+                Accueil = "682,560157895088",
+                Fin = "684,561057925224"
             },
             {
-                Start = "684,56102347374",
-                End = "686,56202340126"
+                Accueil = "684,56102347374",
+                Fin = "686,56202340126"
             },
             {
-                Start = "686,56192791462",
-                End = "688,562827944756"
+                Accueil = "686,56192791462",
+                Fin = "688,562827944756"
             },
             {
-                Start = "688,562965512276",
-                End = "690,563865542412"
+                Accueil = "688,562965512276",
+                Fin = "690,563865542412"
             },
             {
-                Start = "690,563758969307",
-                End = "692,564658999443"
+                Accueil = "690,563758969307",
+                Fin = "692,564658999443"
             },
             {
-                Start = "692,564735531807",
-                End = "694,565635561943"
+                Accueil = "692,564735531807",
+                Fin = "694,565635561943"
             },
             {
-                Start = "694,565528988838",
-                End = "696,566429018974"
+                Accueil = "694,565528988838",
+                Fin = "696,566429018974"
             },
             {
-                Start = "696,566566586495",
-                End = "698,567466616631"
+                Accueil = "696,566566586495",
+                Fin = "698,567466616631"
             }
         ]
     },
-    Product mass analyzer = "QIT",
-    Resolution = "0,7",
-    Isotope peaks included = "Count",
-    Peaks = "3",
-    Precursor mass analyzer = "Centroided",
-    Mass accuracy = "5",
-    Isotope labeling enrichment = "Default",
-    Spectrum Filter = 
+    Analyseur de masse du produit = "QIT",
+    Résolution = "0,7",
+    Pics isotopiques inclus = "Nombre",
+    Pics = "3",
+    Analyseur de masse du précurseur = "Centroïde",
+    Exactitude de masse = "5",
+    Enrichissement du marquage isotopique = "Par défaut",
+    Filtre de spectres = 
     [
         ,
         
     ]
 },
-Import FASTA = 
+Importer un fichier FASTA = 
 {
-    Max missed cleavages = "1",
-    FASTA file = "20220721-uniprot-sprot-human.fasta"
+    Nb max. de clivages manqués = "1",
+    Fichier FASTA = "20220721-uniprot-sprot-human.fasta"
 },
-Associate Proteins = 
+Associer les protéines = 
 {
-    Group proteins = False,
-    Find minimal protein list = False,
-    Remove subset proteins = False,
-    Shared peptides option = "Assigned to first protein",
-    Min peptides per protein = "1",
-    Proteins mapped = "1055",
-    Peptides mapped = "3079",
-    Proteins unmapped = "19316",
-    Protein targets = "918",
-    Peptide targets = "3174"
+    Grouper les protéines = False,
+    Trouver la liste minimale de protéines = False,
+    Supprimer les protéines sous-ensembles = False,
+    Option des peptides partagés = "Attribués à la première protéine",
+    Nb min. de peptides par protéine = "1",
+    Protéines associées = "1055",
+    Peptides associés = "3079",
+    Protéines non associées = "19316",
+    Protéines cibles = "918",
+    Peptides cibles = "3174"
 },
-DDA search settings = 
+Paramètres de recherche DDA = 
 {
-    Search Engine = "MSFragger",
-    Precursor tolerance = "3" m/z,
-    Fragment tolerance = "0,2" m/z,
-    Max variable mods per peptide = "3",
-    Fragment ion types = "b,y",
-    Score type = "Max q-value",
-    Score threshold = "0,01"
+    Moteur de recherche = "MSFragger",
+    Tolérance du précurseur = "3" m/z,
+    Tolérance des fragments = "0,2" m/z,
+    Nb max. de modifications variables par peptide = "3",
+    Types d'ions fragments = "b,y",
+    Type de score = "Valeur q max.",
+    Seuil de score = "0,01"
 }
 

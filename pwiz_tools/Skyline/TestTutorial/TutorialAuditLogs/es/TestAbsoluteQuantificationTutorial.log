@@ -1,0 +1,167 @@
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión se cambió de "Ninguno" a "Thermo TSQ Vantage"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "2", Pendiente = "0,03", Ordenada en el origen = "2,905" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "3", Pendiente = "0,038", Ordenada en el origen = "2,281" }
+Configuración > Configuración de transiciones -- Filtro > Inicio de selección de iones producto se cambió de "m/z > precursor" a "ion 3"
+Configuración > Configuración de transiciones -- Filtro > Fin de selección de iones producto se cambió de "3 iones" a "último ion - 1"
+Configuración > Configuración de transiciones -- Filtro > Iones especiales: se quitó todo
+
+Undo Redo : Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Summary   : Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+All Info  :
+Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminoácido es "K"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extremo es "C"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa monoisotópica es "8,014199"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa promedio es "7,941847"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N es True
+
+Undo Redo : Se insertó el péptido IEAIPQIDK
+Summary   : Se insertó el péptido IEAIPQIDK
+All Info  :
+Se insertó el péptido IEAIPQIDK
+Extra Info: Secuencia del péptido	Nombre de la proteína	Descripción de la proteína
+IEAIPQIDK	GST-tag	
+		
+
+Undo Redo : Se importaron resultados de 8 archivos
+Summary   : Se importaron resultados de 8 archivos
+All Info  :
+Se importaron resultados de 8 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_4.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_5.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_6.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_7.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_8.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "Standard_1.mzML",
+    "Standard_2.mzML",
+    "Standard_3.mzML",
+    "Standard_4.mzML",
+    "Standard_5.mzML",
+    "Standard_6.mzML",
+    "Standard_7.mzML",
+    "Standard_8.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se importaron resultados de "FOXN1-GST.mzML"
+Summary   : Se importaron resultados de "FOXN1-GST.mzML"
+All Info  :
+Se importaron resultados de "FOXN1-GST.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "FOXN1-GST.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "FOXN1-GST.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Summary   : Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió a True
+All Info  :
+Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+
+Undo Redo : Se cambió Configuración de péptidos -- Cuantificación
+Summary   : Se cambió Configuración > Configuración de péptidos -- Cuantificación
+All Info  :
+Se cambió Configuración de péptidos -- Cuantificación
+Configuración > Configuración de péptidos -- Cuantificación > Ajuste de regresión se cambió de "Ninguno" a "Lineal"
+Configuración > Configuración de péptidos -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con pesado"
+Configuración > Configuración de péptidos -- Cuantificación > Unidades se cambió de Faltante a "fmol/ul"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_1 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_1 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_1 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_1 en "40"
+Summary   : Se estableció Concentración del analito de Standard_1 en "40"
+All Info  :
+Se estableció Concentración del analito de Standard_1 en "40"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_2 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_2 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_2 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_2 en "12,5"
+Summary   : Se estableció Concentración del analito de Standard_2 en "12,5"
+All Info  :
+Se estableció Concentración del analito de Standard_2 en "12,5"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_3 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_3 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_3 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_3 en "5"
+Summary   : Se estableció Concentración del analito de Standard_3 en "5"
+All Info  :
+Se estableció Concentración del analito de Standard_3 en "5"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_4 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_4 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_4 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_4 en "2,5"
+Summary   : Se estableció Concentración del analito de Standard_4 en "2,5"
+All Info  :
+Se estableció Concentración del analito de Standard_4 en "2,5"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_5 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_5 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_5 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_5 en "1"
+Summary   : Se estableció Concentración del analito de Standard_5 en "1"
+All Info  :
+Se estableció Concentración del analito de Standard_5 en "1"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_6 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_6 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_6 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_6 en "0,5"
+Summary   : Se estableció Concentración del analito de Standard_6 en "0,5"
+All Info  :
+Se estableció Concentración del analito de Standard_6 en "0,5"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_7 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_7 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_7 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_7 en "0,25"
+Summary   : Se estableció Concentración del analito de Standard_7 en "0,25"
+All Info  :
+Se estableció Concentración del analito de Standard_7 en "0,25"
+
+Undo Redo : Se estableció Tipo de muestra de Standard_8 en "Estándar"
+Summary   : Se estableció Tipo de muestra de Standard_8 en "Estándar"
+All Info  :
+Se estableció Tipo de muestra de Standard_8 en "Estándar"
+
+Undo Redo : Se estableció Concentración del analito de Standard_8 en "0,1"
+Summary   : Se estableció Concentración del analito de Standard_8 en "0,1"
+All Info  :
+Se estableció Concentración del analito de Standard_8 en "0,1"
+

@@ -1,0 +1,273 @@
+Undo Redo : Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Summary   : Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió a True
+All Info  :
+Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+
+Undo Redo : Se importó una búsqueda de péptidos
+Summary   : Se importó una búsqueda de péptidos
+All Info  :
+Se importó una búsqueda de péptidos
+Importar búsqueda de péptidos > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "collinsb_X1803_171-A-diaumpire-percolator.pepXML", Tipo de puntuación = "Valor q", Umbral de puntuación = "0,05" }
+Importar búsqueda de péptidos > Crear biblioteca espectral > Archivos de búsqueda : contiene { Archivo = "collinsb_X1803_172-B-diaumpire-percolator.pepXML", Tipo de puntuación = "Valor q", Umbral de puntuación = "0,05" }
+Importar búsqueda de péptidos > Crear biblioteca espectral > Péptidos estándar de iRT es "Biognosys-11 (iRT-C18)"
+Importar búsqueda de péptidos > Crear biblioteca espectral > Incluir coincidencias ambiguas es False
+Importar búsqueda de péptidos > Crear biblioteca espectral > Filtrar por péptidos del documento es False
+Importar búsqueda de péptidos > Crear biblioteca espectral > Flujo de trabajo es "DIA"
+Importar búsqueda de péptidos > Crear biblioteca espectral > Tipo de archivo de entrada es "Datos DIA sin procesar (buscar y crear biblioteca)"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_171-A.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos de resultados encontrados : contiene "collinsb_X1803_172-B.mzML"
+Importar búsqueda de péptidos > Extraer cromatogramas > Archivos para importar simultáneamente es "Muchos"
+Importar búsqueda de péptidos > Extraer cromatogramas > Prefijo quitado es "collinsb_X1803_17"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Carbamidomethyl (C) = C[57] (fija)"
+Importar búsqueda de péptidos > Agregar modificaciones > Modificaciones agregadas : contiene "Oxidation (M) = M[16] (variable)"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas del precursor es "2, 3, 4"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Cargas de iones es "1, 2"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tipos de ion es "y, b"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Tolerancia de coincidencia de iones es "0,05" m/z
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar mín. de iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Seleccionar iones producto es "6"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Inicio de selección de iones producto es "ion 3"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > Fin de selección de iones producto es "último ion"
+Importar búsqueda de péptidos > Establecer configuración de transiciones > m/z máx. de iones es "2000"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Método de adquisición es "DIA"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento es "ETH QE (18 variable)"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "401", Fin = "429", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "429", Fin = "458", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "458", Fin = "482", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "482", Fin = "505", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "505", Fin = "530", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "530", Fin = "553", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "553", Fin = "575", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "575", Fin = "599", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "599", Fin = "623", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "623", Fin = "649", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "649", Fin = "675", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "675", Fin = "703", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "703", Fin = "734", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "734", Fin = "770", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "770", Fin = "809", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "809", Fin = "855", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "855", Fin = "913", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "913", Fin = "999", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Esquema de aislamiento > Ventanas de aislamiento predefinidas : contiene { Inicio = "999", Fin = "1219", Margen = "1" }
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Analizador de masas de productos es "Centroide"
+Importar búsqueda de péptidos > Establecer configuración de barrido completo > Exactitud de masa es "20"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA es "nodecoys_3mixed_human_yeast_ecoli_20140403_iRT.fasta"
+Importar búsqueda de péptidos > Importar FASTA > Archivo FASTA para importar dianas es "target_protein_sequences.fasta"
+Importar búsqueda de péptidos > Asociar proteínas > Agrupar proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Buscar lista mínima de proteínas es False
+Importar búsqueda de péptidos > Asociar proteínas > Quitar proteínas subconjunto es False
+Importar búsqueda de péptidos > Asociar proteínas > Opción de péptidos compartidos es "Duplicados entre proteínas"
+Importar búsqueda de péptidos > Asociar proteínas > Mín. de péptidos por proteína es "1"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas asignadas es "9"
+Importar búsqueda de péptidos > Asociar proteínas > Péptidos asignados es "84"
+Importar búsqueda de péptidos > Asociar proteínas > Proteínas sin asignar es "24709"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas proteicas es "9"
+Importar búsqueda de péptidos > Asociar proteínas > Dianas peptídicas es "86"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Motor de búsqueda es "MSFragger"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tolerancia de precursor es "10" ppm
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tolerancia de fragmentos es "20" ppm
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Máx. de modificaciones variables por péptido es "3"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tipos de ion fragmento es "b,y"
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Tipo de puntuación es "Valor q máx."
+Importar búsqueda de péptidos > Configuración de búsqueda DDA > Umbral de puntuación es "0,05"
+Importar búsqueda de péptidos > Configuración del convertidor DDA > Protocolo de conversión DDA es "DIA-Umpire"
+Importar búsqueda de péptidos > Configuración del convertidor DDA > Preajuste del instrumento es "Q Exactive"
+Importar búsqueda de péptidos > Configuración del convertidor DDA > Configuración no predeterminada de conversión DDA : contiene EstimateBG = True
+Extra Info: Crear biblioteca espectral = 
+{
+    Archivos de búsqueda = 
+    [
+        {
+            Archivo = "collinsb_X1803_171-A-diaumpire-percolator.pepXML",
+            Tipo de puntuación = "Valor q",
+            Umbral de puntuación = "0,05"
+        },
+        {
+            Archivo = "collinsb_X1803_172-B-diaumpire-percolator.pepXML",
+            Tipo de puntuación = "Valor q",
+            Umbral de puntuación = "0,05"
+        }
+    ],
+    Péptidos estándar de iRT = "Biognosys-11 (iRT-C18)",
+    Incluir coincidencias ambiguas = False,
+    Filtrar por péptidos del documento = False,
+    Flujo de trabajo = "DIA",
+    Tipo de archivo de entrada = "Datos DIA sin procesar (buscar y crear biblioteca)"
+},
+Extraer cromatogramas = 
+{
+    Archivos de resultados encontrados = 
+    [
+        "collinsb_X1803_171-A.mzML",
+        "collinsb_X1803_172-B.mzML"
+    ],
+    Archivos para importar simultáneamente = "Muchos",
+    Prefijo quitado = "collinsb_X1803_17"
+},
+Agregar modificaciones = 
+{
+    Modificaciones agregadas = 
+    [
+        "Carbamidomethyl (C) = C[57] (fija)",
+        "Oxidation (M) = M[16] (variable)"
+    ]
+},
+Establecer configuración de transiciones = 
+{
+    Cargas del precursor = "2, 3, 4",
+    Cargas de iones = "1, 2",
+    Tipos de ion = "y, b",
+    Tolerancia de coincidencia de iones = "0,05" m/z,
+    Seleccionar mín. de iones producto = "6",
+    Seleccionar iones producto = "6",
+    Inicio de selección de iones producto = "ion 3",
+    Fin de selección de iones producto = "último ion",
+    m/z máx. de iones = "2000"
+},
+Establecer configuración de barrido completo = 
+{
+    Método de adquisición = "DIA",
+    Esquema de aislamiento = "ETH QE (18 variable)": 
+{
+        Ventanas de aislamiento predefinidas = 
+        [
+            {
+                Inicio = "401",
+                Fin = "429",
+                Margen = "1"
+            },
+            {
+                Inicio = "429",
+                Fin = "458",
+                Margen = "1"
+            },
+            {
+                Inicio = "458",
+                Fin = "482",
+                Margen = "1"
+            },
+            {
+                Inicio = "482",
+                Fin = "505",
+                Margen = "1"
+            },
+            {
+                Inicio = "505",
+                Fin = "530",
+                Margen = "1"
+            },
+            {
+                Inicio = "530",
+                Fin = "553",
+                Margen = "1"
+            },
+            {
+                Inicio = "553",
+                Fin = "575",
+                Margen = "1"
+            },
+            {
+                Inicio = "575",
+                Fin = "599",
+                Margen = "1"
+            },
+            {
+                Inicio = "599",
+                Fin = "623",
+                Margen = "1"
+            },
+            {
+                Inicio = "623",
+                Fin = "649",
+                Margen = "1"
+            },
+            {
+                Inicio = "649",
+                Fin = "675",
+                Margen = "1"
+            },
+            {
+                Inicio = "675",
+                Fin = "703",
+                Margen = "1"
+            },
+            {
+                Inicio = "703",
+                Fin = "734",
+                Margen = "1"
+            },
+            {
+                Inicio = "734",
+                Fin = "770",
+                Margen = "1"
+            },
+            {
+                Inicio = "770",
+                Fin = "809",
+                Margen = "1"
+            },
+            {
+                Inicio = "809",
+                Fin = "855",
+                Margen = "1"
+            },
+            {
+                Inicio = "855",
+                Fin = "913",
+                Margen = "1"
+            },
+            {
+                Inicio = "913",
+                Fin = "999",
+                Margen = "1"
+            },
+            {
+                Inicio = "999",
+                Fin = "1219",
+                Margen = "1"
+            }
+        ]
+    },
+    Analizador de masas de productos = "Centroide",
+    Exactitud de masa = "20"
+},
+Importar FASTA = 
+{
+    Archivo FASTA = "nodecoys_3mixed_human_yeast_ecoli_20140403_iRT.fasta",
+    Archivo FASTA para importar dianas = "target_protein_sequences.fasta"
+},
+Asociar proteínas = 
+{
+    Agrupar proteínas = False,
+    Buscar lista mínima de proteínas = False,
+    Quitar proteínas subconjunto = False,
+    Opción de péptidos compartidos = "Duplicados entre proteínas",
+    Mín. de péptidos por proteína = "1",
+    Proteínas asignadas = "9",
+    Péptidos asignados = "84",
+    Proteínas sin asignar = "24709",
+    Dianas proteicas = "9",
+    Dianas peptídicas = "86"
+},
+Configuración de búsqueda DDA = 
+{
+    Motor de búsqueda = "MSFragger",
+    Tolerancia de precursor = "10" ppm,
+    Tolerancia de fragmentos = "20" ppm,
+    Máx. de modificaciones variables por péptido = "3",
+    Tipos de ion fragmento = "b,y",
+    Tipo de puntuación = "Valor q máx.",
+    Umbral de puntuación = "0,05"
+},
+Configuración del convertidor DDA = 
+{
+    Protocolo de conversión DDA = "DIA-Umpire",
+    Preajuste del instrumento = "Q Exactive",
+    Configuración no predeterminada de conversión DDA = 
+    [
+        EstimateBG = True
+    ]
+}
+

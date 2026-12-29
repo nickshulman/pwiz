@@ -1,0 +1,103 @@
+Undo Redo : Peptideinstellungen -- Bibliothek > Bibliotheken : "Experiment 15N" wurde hinzugefügt
+Summary   : Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Experiment 15N" wurde hinzugefügt
+All Info  :
+Peptideinstellungen -- Bibliothek > Bibliotheken : "Experiment 15N" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Experiment 15N" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "Experiment 15N" > Pfad ist "labeled_15N.blib"
+
+Undo Redo : Peptideinstellungen -- Modifikationen geändert
+Summary   : Einstellungen > Peptideinstellungen -- Modifikationen geändert
+All Info  :
+Peptideinstellungen -- Modifikationen geändert
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Gln->pyro-Glu (N-term Q)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Gln->pyro-Glu (N-term Q)" > Aminosäure ist "Q"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Gln->pyro-Glu (N-term Q)" > Terminus ist "N"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Gln->pyro-Glu (N-term Q)" > Variabel ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Gln->pyro-Glu (N-term Q)" > Chemische Formel ist "-H3N"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Gln->pyro-Glu (N-term Q)" > Monoisotopische Masse ist "-17,026549"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Gln->pyro-Glu (N-term Q)" > Mittlere Masse ist "-17,03052"
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" : "Label:15N" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy" > "Label:15N" > 15N ist True
+
+Undo Redo : Peptid AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+Summary   : Peptid AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+All Info  :
+Peptid AEVNGLAAQGKYEGSGEDGGAAAQSLYIANHAY (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+Peptide filtern > Allen passenden Proteinen hinzufügen ist True
+Peptide filtern > Einer Peptidliste hinzufügen ist True
+Peptide filtern > Alle Peptide einschließen ist True
+Extra Info: Allen passenden Proteinen hinzufügen = True,
+Einer Peptidliste hinzufügen = True,
+Alle Peptide einschließen = True
+
+Undo Redo : Peptid DNAGAATEEFIK aus der Bibliothek "Experiment 15N" hinzugefügt
+Summary   : Peptid DNAGAATEEFIK aus der Bibliothek "Experiment 15N" hinzugefügt
+All Info  :
+Peptid DNAGAATEEFIK aus der Bibliothek "Experiment 15N" hinzugefügt
+
+Undo Redo : Peptid DNAGAATEEFIKR (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+Summary   : Peptid DNAGAATEEFIKR (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+All Info  :
+Peptid DNAGAATEEFIKR (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+Peptide filtern > Allen passenden Proteinen hinzufügen ist True
+Peptide filtern > Einer Peptidliste hinzufügen ist True
+Peptide filtern > Alle Peptide einschließen ist True
+Extra Info: Allen passenden Proteinen hinzufügen = True,
+Einer Peptidliste hinzufügen = True,
+Alle Peptide einschließen = True
+
+Undo Redo : Peptid DNAGAATEEFIKR (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+Summary   : Peptid DNAGAATEEFIKR (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+All Info  :
+Peptid DNAGAATEEFIKR (überlesene Schnittstellen: 1) aus der Bibliothek "Experiment 15N" hinzugefügt
+Peptide filtern > Allen passenden Proteinen hinzufügen ist True
+Peptide filtern > Einer Peptidliste hinzufügen ist True
+Peptide filtern > Alle Peptide einschließen ist True
+Extra Info: Allen passenden Proteinen hinzufügen = True,
+Einer Peptidliste hinzufügen = True,
+Alle Peptide einschließen = True
+
+Undo Redo : Peptideinstellungen geändert
+Summary   : Einstellungen > Peptideinstellungen geändert
+All Info  :
+Peptideinstellungen geändert
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Experiment 15N" wurde entfernt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken : "Human Phospho" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Bibliothek > Bibliotheken > "Human Phospho" > Pfad ist "phospho.blib"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Gln->pyro-Glu (N-term Q)" wurde entfernt
+Einstellungen > Peptideinstellungen -- Modifikationen > Isotopenmodifikationen > "heavy": alle entfernt
+
+Undo Redo : Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Phospho (ST)" wurde hinzugefügt
+Summary   : Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Phospho (ST)" wurde hinzugefügt
+All Info  :
+Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Phospho (ST)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen : "Phospho (ST)" wurde hinzugefügt
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Phospho (ST)" > Aminosäure ist "S, T"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Phospho (ST)" > Variabel ist True
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Phospho (ST)" > Chemische Formel ist "HO3P"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Phospho (ST)" > Monoisotopische Masse ist "79,966331"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Phospho (ST)" > Mittlere Masse ist "79,979901"
+Einstellungen > Peptideinstellungen -- Modifikationen > Strukturelle Modifikationen > "Phospho (ST)" > Neutralverluste : enthält { Chemische Formel des Neutralverlusts = "H3O4P", Monoisotopischer Verlust = "97,976896", Mittlerer Verlust = "97,995181", Verlust standardmäßig einschließen = "Passende Bibliothek" }
+
+Undo Redo : Peptideinstellungen geändert
+Summary   : Einstellungen > Peptideinstellungen geändert
+All Info  :
+Peptideinstellungen geändert
+Einstellungen > Peptideinstellungen -- Verdau > Max. überlesene Schnittstellen geändert von "0" in "2"
+Einstellungen > Peptideinstellungen > Hintergrundproteom geändert von "None" in "Human (mini)"
+Einstellungen > Peptideinstellungen > Hintergrundproteom > Datenbankpfad des Hintergrundproteoms ist "human.protdb"
+
+Undo Redo : Alle (347) Peptide aus der Bibliothek "Human Phospho" hinzugefügt
+Summary   : Alle (347) Peptide aus der Bibliothek "Human Phospho" hinzugefügt
+All Info  :
+Alle (347) Peptide aus der Bibliothek "Human Phospho" hinzugefügt
+Spektralbibliothek-Explorer > Proteine zuordnen ist True
+Hintergrundproteom "Human (mini)" aktualisiert
+Peptide filtern > Nur dem ersten passenden Protein hinzufügen ist True
+Peptide filtern > Einer Peptidliste hinzufügen ist True
+Peptide filtern > Alle Peptide einschließen ist True
+Extra Info: Proteine zuordnen = True
+Nur dem ersten passenden Protein hinzufügen = True,
+Einer Peptidliste hinzufügen = True,
+Alle Peptide einschließen = True
+

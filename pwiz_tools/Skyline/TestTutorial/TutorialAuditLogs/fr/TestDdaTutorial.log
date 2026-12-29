@@ -1,115 +1,115 @@
-Undo Redo : Peptide Settings -- Modifications > Internal standard types : "Heavy" was removed
-Summary   : Settings > Peptide Settings -- Modifications > Internal standard types : "Heavy" was removed
+Undo Redo : Paramètres des peptides -- Modifications > Types d'étalons internes : suppression de "Heavy"
+Summary   : Paramètres > Paramètres des peptides -- Modifications > Types d'étalons internes : suppression de "Heavy"
 All Info  :
-Peptide Settings -- Modifications > Internal standard types : "Heavy" was removed
-Settings > Peptide Settings -- Modifications > Internal standard types: removed all
+Paramètres des peptides -- Modifications > Types d'étalons internes : suppression de "Heavy"
+Paramètres > Paramètres des peptides -- Modifications > Types d'étalons internes : tout supprimé
 
-Undo Redo : Imported a peptide search
-Summary   : Imported a peptide search
+Undo Redo : Recherche de peptides importée
+Summary   : Recherche de peptides importée
 All Info  :
-Imported a peptide search
-Import Peptide Search > Build Spectral Library > Search files : contains { File = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML", Score type = "q-value", Score threshold = "0,01" }
-Import Peptide Search > Build Spectral Library > iRT standard peptides is None
-Import Peptide Search > Build Spectral Library > Include ambiguous matches is False
-Import Peptide Search > Build Spectral Library > Filter for document peptides is False
-Import Peptide Search > Build Spectral Library > Workflow is "DDA with MS1 filtering"
-Import Peptide Search > Build Spectral Library > Input File Type is "DDA raw (search and build library)"
-Import Peptide Search > Extract Chromatograms > Found results files : contains "QE_140221_01_UPS1_100fmolspiked.mz5"
-Import Peptide Search > Extract Chromatograms > Files to import simultaneously is "Many"
-Import Peptide Search > Add Modifications > Added modifications : contains "Carbamidomethyl (C) = C[57] (fixed)"
-Import Peptide Search > Add Modifications > Added modifications : contains "Label:13C(6)15N(2) (C-term K) = K[8] (isotopic label)"
-Import Peptide Search > Add Modifications > Added modifications : contains "Label:13C(6)15N(4) (C-term R) = R[10] (isotopic label)"
-Import Peptide Search > Add Modifications > Added modifications : contains "Oxidation (M) = M[16] (variable)"
-Import Peptide Search > Configure Full-Scan Settings > Isotope peaks included is "Count"
-Import Peptide Search > Configure Full-Scan Settings > Peaks is "3"
-Import Peptide Search > Configure Full-Scan Settings > Precursor mass analyzer is "Centroided"
-Import Peptide Search > Configure Full-Scan Settings > Mass accuracy is "20"
-Import Peptide Search > Configure Full-Scan Settings > Isotope labeling enrichment is "Default"
-Import Peptide Search > Import FASTA > FASTA file is "2014_01_HUMAN_UPS.fasta"
-Import Peptide Search > Associate Proteins > Group proteins is False
-Import Peptide Search > Associate Proteins > Find minimal protein list is False
-Import Peptide Search > Associate Proteins > Remove subset proteins is False
-Import Peptide Search > Associate Proteins > Shared peptides option is "Assigned to first protein"
-Import Peptide Search > Associate Proteins > Min peptides per protein is "1"
-Import Peptide Search > Associate Proteins > Proteins mapped is "8721"
-Import Peptide Search > Associate Proteins > Peptides mapped is "5216"
-Import Peptide Search > Associate Proteins > Proteins unmapped is "79806"
-Import Peptide Search > Associate Proteins > Protein targets is "2624"
-Import Peptide Search > Associate Proteins > Peptide targets is "5273"
-Import Peptide Search > DDA search settings > Search Engine is "MSFragger"
-Import Peptide Search > DDA search settings > Precursor tolerance is "5" ppm
-Import Peptide Search > DDA search settings > Fragment tolerance is "10" ppm
-Import Peptide Search > DDA search settings > Max variable mods per peptide is "3"
-Import Peptide Search > DDA search settings > Fragment ion types is "b,y"
-Import Peptide Search > DDA search settings > Score type is "Max q-value"
-Import Peptide Search > DDA search settings > Score threshold is "0,01"
-Extra Info: Build Spectral Library = 
+Recherche de peptides importée
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Fichiers de recherche : contient { Fichier = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML", Type de score = "valeur q", Seuil de score = "0,01" }
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Peptides standards iRT : Aucun
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Inclure les correspondances ambiguës : False
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Filtrer sur les peptides du document : False
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Flux de travail : "DDA avec filtrage MS1"
+Importer une recherche de peptides > Créer une bibliothèque spectrale > Type de fichier d'entrée : "Fichiers bruts DDA (recherche et création de la bibliothèque)"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers de résultats trouvés : contient "QE_140221_01_UPS1_100fmolspiked.mz5"
+Importer une recherche de peptides > Extraire les chromatogrammes > Fichiers à importer simultanément : "Beaucoup"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Carbamidomethyl (C) = C[57] (fixe)"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Label:13C(6)15N(2) (C-term K) = K[8] (marquage isotopique)"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Label:13C(6)15N(4) (C-term R) = R[10] (marquage isotopique)"
+Importer une recherche de peptides > Ajouter des modifications > Modifications ajoutées : contient "Oxidation (M) = M[16] (variable)"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Pics isotopiques inclus : "Nombre"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Pics : "3"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Analyseur de masse du précurseur : "Centroïde"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Exactitude de masse : "20"
+Importer une recherche de peptides > Configurer les paramètres de balayage complet > Enrichissement du marquage isotopique : "Par défaut"
+Importer une recherche de peptides > Importer un fichier FASTA > Fichier FASTA : "2014_01_HUMAN_UPS.fasta"
+Importer une recherche de peptides > Associer les protéines > Grouper les protéines : False
+Importer une recherche de peptides > Associer les protéines > Trouver la liste minimale de protéines : False
+Importer une recherche de peptides > Associer les protéines > Supprimer les protéines sous-ensembles : False
+Importer une recherche de peptides > Associer les protéines > Option des peptides partagés : "Attribués à la première protéine"
+Importer une recherche de peptides > Associer les protéines > Nb min. de peptides par protéine : "1"
+Importer une recherche de peptides > Associer les protéines > Protéines associées : "8721"
+Importer une recherche de peptides > Associer les protéines > Peptides associés : "5216"
+Importer une recherche de peptides > Associer les protéines > Protéines non associées : "79806"
+Importer une recherche de peptides > Associer les protéines > Protéines cibles : "2624"
+Importer une recherche de peptides > Associer les protéines > Peptides cibles : "5273"
+Importer une recherche de peptides > Paramètres de recherche DDA > Moteur de recherche : "MSFragger"
+Importer une recherche de peptides > Paramètres de recherche DDA > Tolérance du précurseur : "5" ppm
+Importer une recherche de peptides > Paramètres de recherche DDA > Tolérance des fragments : "10" ppm
+Importer une recherche de peptides > Paramètres de recherche DDA > Nb max. de modifications variables par peptide : "3"
+Importer une recherche de peptides > Paramètres de recherche DDA > Types d'ions fragments : "b,y"
+Importer une recherche de peptides > Paramètres de recherche DDA > Type de score : "Valeur q max."
+Importer une recherche de peptides > Paramètres de recherche DDA > Seuil de score : "0,01"
+Extra Info: Créer une bibliothèque spectrale = 
 {
-    Search files = 
+    Fichiers de recherche = 
     [
         {
-            File = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML",
-            Score type = "q-value",
-            Score threshold = "0,01"
+            Fichier = "QE_140221_01_UPS1_100fmolspiked-percolator.pepXML",
+            Type de score = "valeur q",
+            Seuil de score = "0,01"
         }
     ],
-    iRT standard peptides = None,
-    Include ambiguous matches = False,
-    Filter for document peptides = False,
-    Workflow = "DDA with MS1 filtering",
-    Input File Type = "DDA raw (search and build library)"
+    Peptides standards iRT = Aucun,
+    Inclure les correspondances ambiguës = False,
+    Filtrer sur les peptides du document = False,
+    Flux de travail = "DDA avec filtrage MS1",
+    Type de fichier d'entrée = "Fichiers bruts DDA (recherche et création de la bibliothèque)"
 },
-Extract Chromatograms = 
+Extraire les chromatogrammes = 
 {
-    Found results files = 
+    Fichiers de résultats trouvés = 
     [
         "QE_140221_01_UPS1_100fmolspiked.mz5"
     ],
-    Files to import simultaneously = "Many"
+    Fichiers à importer simultanément = "Beaucoup"
 },
-Add Modifications = 
+Ajouter des modifications = 
 {
-    Added modifications = 
+    Modifications ajoutées = 
     [
-        "Carbamidomethyl (C) = C[57] (fixed)",
-        "Label:13C(6)15N(2) (C-term K) = K[8] (isotopic label)",
-        "Label:13C(6)15N(4) (C-term R) = R[10] (isotopic label)",
+        "Carbamidomethyl (C) = C[57] (fixe)",
+        "Label:13C(6)15N(2) (C-term K) = K[8] (marquage isotopique)",
+        "Label:13C(6)15N(4) (C-term R) = R[10] (marquage isotopique)",
         "Oxidation (M) = M[16] (variable)"
     ]
 },
-Configure Full-Scan Settings = 
+Configurer les paramètres de balayage complet = 
 {
-    Isotope peaks included = "Count",
-    Peaks = "3",
-    Precursor mass analyzer = "Centroided",
-    Mass accuracy = "20",
-    Isotope labeling enrichment = "Default"
+    Pics isotopiques inclus = "Nombre",
+    Pics = "3",
+    Analyseur de masse du précurseur = "Centroïde",
+    Exactitude de masse = "20",
+    Enrichissement du marquage isotopique = "Par défaut"
 },
-Import FASTA = 
+Importer un fichier FASTA = 
 {
-    FASTA file = "2014_01_HUMAN_UPS.fasta"
+    Fichier FASTA = "2014_01_HUMAN_UPS.fasta"
 },
-Associate Proteins = 
+Associer les protéines = 
 {
-    Group proteins = False,
-    Find minimal protein list = False,
-    Remove subset proteins = False,
-    Shared peptides option = "Assigned to first protein",
-    Min peptides per protein = "1",
-    Proteins mapped = "8721",
-    Peptides mapped = "5216",
-    Proteins unmapped = "79806",
-    Protein targets = "2624",
-    Peptide targets = "5273"
+    Grouper les protéines = False,
+    Trouver la liste minimale de protéines = False,
+    Supprimer les protéines sous-ensembles = False,
+    Option des peptides partagés = "Attribués à la première protéine",
+    Nb min. de peptides par protéine = "1",
+    Protéines associées = "8721",
+    Peptides associés = "5216",
+    Protéines non associées = "79806",
+    Protéines cibles = "2624",
+    Peptides cibles = "5273"
 },
-DDA search settings = 
+Paramètres de recherche DDA = 
 {
-    Search Engine = "MSFragger",
-    Precursor tolerance = "5" ppm,
-    Fragment tolerance = "10" ppm,
-    Max variable mods per peptide = "3",
-    Fragment ion types = "b,y",
-    Score type = "Max q-value",
-    Score threshold = "0,01"
+    Moteur de recherche = "MSFragger",
+    Tolérance du précurseur = "5" ppm,
+    Tolérance des fragments = "10" ppm,
+    Nb max. de modifications variables par peptide = "3",
+    Types d'ions fragments = "b,y",
+    Type de score = "Valeur q max.",
+    Seuil de score = "0,01"
 }
 

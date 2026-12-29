@@ -1,0 +1,155 @@
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y" in "y, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "f, p"
+Einstellungen > Übergangseinstellungen -- Filter > DIA-Vorläuferfenster für Ausschluss verwenden geändert von False in True
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "DIA"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema geändert von Fehlend in "500 to 900 by 20"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "500,477375", Ende = "520,48647" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "520,48647", Ende = "540,495565" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "540,495565", Ende = "560,50466" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "560,50466", Ende = "580,513755" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "580,513755", Ende = "600,52285" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "600,52285", Ende = "620,531945" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "620,531945", Ende = "640,54104" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "640,54104", Ende = "660,550135" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "660,550135", Ende = "680,55923" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "680,55923", Ende = "700,568325" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "700,568325", Ende = "720,57742" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "720,57742", Ende = "740,586515" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "740,586515", Ende = "760,59561" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "760,59561", Ende = "780,604705" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "780,604705", Ende = "800,6138" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "800,6138", Ende = "820,622895" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "820,622895", Ende = "840,63199" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "840,63199", Ende = "860,641085" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "860,641085", Ende = "880,65018" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Isolationsschema > Vordefinierte Isolationsfenster : enthält { Start = "880,65018", Ende = "900,659275" }
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "20"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "3"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "20"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Anreicherung der Isotopenmarkierung geändert von Fehlend in "Standard"
+
+Undo Redo : Spektralbibliothek "DIA-tutorial" hinzugefügt
+Summary   : Spektralbibliothek "DIA-tutorial" hinzugefügt
+All Info  :
+Spektralbibliothek "DIA-tutorial" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "interact-20130311_DDA_Pit01.pep.xml", Score-Typ = "PeptideProphet-Konfidenz", Score-Schwellenwert = "0,95" }
+Spektralbibliothek erstellen > iRT-Standardpeptide ist Keine
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Spektralbibliothek erstellen > Workflow ist "DIA"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "interact-20130311_DDA_Pit01.pep.xml",
+        Score-Typ = "PeptideProphet-Konfidenz",
+        Score-Schwellenwert = "0,95"
+    }
+],
+iRT-Standardpeptide = Keine,
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentpeptiden filtern = False,
+Workflow = "DIA",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien ist Leer
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Vorläuferladungen ist "2, 3"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ionenladungen ist "1, 2"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ionentypen ist "y, b, p"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Toleranz für Ionenzuordnung ist "0,05" m/z
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Min. Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Beginn der Fragmentionenauswahl ist "Ion 3"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ende der Fragmentionenauswahl ist "letztes Ion"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Max. Ionen-m/z ist "2000"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema ist "500 to 900 by 20"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Standard"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "pituitary_database.fasta"
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Zwischen Proteinen dupliziert"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "6"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "21"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "6"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "21"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = Leer,
+    Gleichzeitig zu importierende Dateien = "Viele"
+},
+Übergangseinstellungen konfigurieren = 
+{
+    Vorläuferladungen = "2, 3",
+    Ionenladungen = "1, 2",
+    Ionentypen = "y, b, p",
+    Toleranz für Ionenzuordnung = "0,05" m/z,
+    Min. Fragmentionen auswählen = "6",
+    Fragmentionen auswählen = "6",
+    Beginn der Fragmentionenauswahl = "Ion 3",
+    Ende der Fragmentionenauswahl = "letztes Ion",
+    Max. Ionen-m/z = "2000"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Isolationsschema = "500 to 900 by 20",
+    Anreicherung der Isotopenmarkierung = "Standard"
+},
+FASTA importieren = 
+{
+    FASTA-Datei = "pituitary_database.fasta"
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Zwischen Proteinen dupliziert",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "6",
+    Zugeordnete Peptide = "21",
+    Protein-Targets = "6",
+    Peptid-Targets = "21"
+}
+
+Undo Redo : Peakgrenzen von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ geändert
+Summary   : Peakgrenzen von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ geändert
+All Info  :
+Peakgrenzen von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ geändert
+Startzeit aller Peaks von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit01" von 45,96 in 45,30 geändert
+Endzeit aller Peaks von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit01" von 46,39 in 46,30 geändert
+
+Undo Redo : Peakgrenzen von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ geändert
+Summary   : Peakgrenzen von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ geändert
+All Info  :
+Peakgrenzen von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ geändert
+Startzeit aller Peaks von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit02" von 45,85 in 45,41 geändert
+Endzeit aller Peaks von sp|P01222|TSHB_HUMAN > K.YALSQDVCTYR.D [65, 75] > 688,3192++ in "Pit02" von 46,29 in 46,41 geändert
+
+Undo Redo : Peakgrenzen von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ geändert
+Summary   : Peakgrenzen von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ geändert
+All Info  :
+Peakgrenzen von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ geändert
+Startzeit aller Peaks von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit01" von 65,36 in 65,36 geändert
+Endzeit aller Peaks von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit01" von 66,05 in 66,70 geändert
+
+Undo Redo : Peakgrenzen von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ geändert
+Summary   : Peakgrenzen von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ geändert
+All Info  :
+Peakgrenzen von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ geändert
+Startzeit aller Peaks von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit02" von 64,89 in 64,89 geändert
+Endzeit aller Peaks von sp|P01242|SOM2_HUMAN > K.NYGLLYCFR.K [185, 193] > 603,2922++ in "Pit02" von 65,69 in 66,19 geändert
+

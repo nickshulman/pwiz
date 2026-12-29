@@ -1,49 +1,49 @@
-Undo Redo : Transition Settings changed
-Summary   : Settings > Transition Settings changed
+Undo Redo : Paramètres des transitions : modification
+Summary   : Paramètres > Paramètres des transitions : modification
 All Info  :
-Transition Settings changed
-Settings > Transition Settings -- Prediction > Collision energy changed from "None" to "Thermo TSQ Vantage"
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "2", Slope = "0,03", Intercept = "2,905" }
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "3", Slope = "0,038", Intercept = "2,281" }
-Settings > Transition Settings -- Filter > Product ion selection start changed from "m/z > precursor" to "ion 3"
-Settings > Transition Settings -- Filter > Product ion selection end changed from "3 ions" to "last ion - 1"
-Settings > Transition Settings -- Filter > Special ions: removed all
+Paramètres des transitions : modification
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision : valeur changée de "Aucun" à "Thermo TSQ Vantage"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "2", Pente = "0,03", Ordonnée à l'origine = "2,905" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "3", Pente = "0,038", Ordonnée à l'origine = "2,281" }
+Paramètres > Paramètres des transitions -- Filtre > Début de la sélection des ions produits : valeur changée de "m/z > précurseur" à "ion 3"
+Paramètres > Paramètres des transitions -- Filtre > Fin de la sélection des ions produits : valeur changée de "3 ions" à "dernier ion - 1"
+Paramètres > Paramètres des transitions -- Filtre > Ions spéciaux : tout supprimé
 
-Undo Redo : Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(2) (C-term K)" was added
-Summary   : Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(2) (C-term K)" was added
+Undo Redo : Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(2) (C-term K)"
+Summary   : Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(2) (C-term K)"
 All Info  :
-Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(2) (C-term K)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" : "Label:13C(6)15N(2) (C-term K)" was added
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Amino acid is "K"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Terminus is "C"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Monoisotopic mass is "8,014199"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Average mass is "7,941847"
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C is True
-Settings > Peptide Settings -- Modifications > Isotope modifications > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N is True
+Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(2) (C-term K)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" : ajout de "Label:13C(6)15N(2) (C-term K)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Acide aminé : "K"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extrémité : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse monoisotopique : "8,014199"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masse moyenne : "7,941847"
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C : True
+Paramètres > Paramètres des peptides -- Modifications > Modifications isotopiques > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N : True
 
-Undo Redo : Inserted peptide IEAIPQIDK
-Summary   : Inserted peptide IEAIPQIDK
+Undo Redo : Peptide IEAIPQIDK inséré
+Summary   : Peptide IEAIPQIDK inséré
 All Info  :
-Inserted peptide IEAIPQIDK
-Extra Info: Peptide Sequence	Protein Name	Protein Description
+Peptide IEAIPQIDK inséré
+Extra Info: Séquence peptidique	Nom de la protéine	Description de la protéine
 IEAIPQIDK	GST-tag	
 		
 
-Undo Redo : Imported results from 8 files
-Summary   : Imported results from 8 files
+Undo Redo : Résultats importés depuis 8 fichiers
+Summary   : Résultats importés depuis 8 fichiers
 All Info  :
-Imported results from 8 files
-Import results settings > File names : contains "Standard_1.mzML"
-Import results settings > File names : contains "Standard_2.mzML"
-Import results settings > File names : contains "Standard_3.mzML"
-Import results settings > File names : contains "Standard_4.mzML"
-Import results settings > File names : contains "Standard_5.mzML"
-Import results settings > File names : contains "Standard_6.mzML"
-Import results settings > File names : contains "Standard_7.mzML"
-Import results settings > File names : contains "Standard_8.mzML"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis 8 fichiers
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_1.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_2.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_3.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_4.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_5.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_6.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_7.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "Standard_8.mzML"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "Standard_1.mzML",
     "Standard_2.mzML",
@@ -54,114 +54,114 @@ Extra Info: File names =
     "Standard_7.mzML",
     "Standard_8.mzML"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Imported results from "FOXN1-GST.mzML"
-Summary   : Imported results from "FOXN1-GST.mzML"
+Undo Redo : Résultats importés depuis "FOXN1-GST.mzML"
+Summary   : Résultats importés depuis "FOXN1-GST.mzML"
 All Info  :
-Imported results from "FOXN1-GST.mzML"
-Import results settings > File names : contains "FOXN1-GST.mzML"
-Import results settings > Add single-injection replicates in files is True
-Import results settings > Files to import simultaneously is "Many"
-Extra Info: File names = 
+Résultats importés depuis "FOXN1-GST.mzML"
+Paramètres d'importation des résultats > Noms des fichiers : contient "FOXN1-GST.mzML"
+Paramètres d'importation des résultats > Ajouter des réplicats à injection unique dans des fichiers : True
+Paramètres d'importation des résultats > Fichiers à importer simultanément : "Beaucoup"
+Extra Info: Noms des fichiers = 
 [
     "FOXN1-GST.mzML"
 ],
-Add single-injection replicates in files = True,
-Files to import simultaneously = "Many"
+Ajouter des réplicats à injection unique dans des fichiers = True,
+Fichiers à importer simultanément = "Beaucoup"
 
-Undo Redo : Transition Settings -- Integration > Integrate All changed to True
-Summary   : Settings > Transition Settings -- Integration > Integrate All changed to True
+Undo Redo : Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Summary   : Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
 All Info  :
-Transition Settings -- Integration > Integrate All changed to True
-Settings > Transition Settings -- Integration > Integrate All changed from False to True
+Paramètres des transitions -- Intégration > Intégrer tout : valeur changée en True
+Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée de False à True
 
-Undo Redo : Peptide Settings -- Quantification changed
-Summary   : Settings > Peptide Settings -- Quantification changed
+Undo Redo : Paramètres des peptides -- Quantification : modification
+Summary   : Paramètres > Paramètres des peptides -- Quantification : modification
 All Info  :
-Peptide Settings -- Quantification changed
-Settings > Peptide Settings -- Quantification > Regression fit changed from "None" to "Linear"
-Settings > Peptide Settings -- Quantification > Normalization method changed from "None" to "Ratio to Heavy"
-Settings > Peptide Settings -- Quantification > Units changed from Missing to "fmol/ul"
+Paramètres des peptides -- Quantification : modification
+Paramètres > Paramètres des peptides -- Quantification > Modèle de régression : valeur changée de "Aucun" à "Linéaire"
+Paramètres > Paramètres des peptides -- Quantification > Méthode de normalisation : valeur changée de "Aucun" à "Rapport au lourd"
+Paramètres > Paramètres des peptides -- Quantification > Unités : valeur changée de Manquants à "fmol/ul"
 
-Undo Redo : Set Sample Type of Standard_1 to "Standard"
-Summary   : Set Sample Type of Standard_1 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_1 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_1 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_1 to "Standard"
+Valeur Type d'échantillon de Standard_1 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_1 to "40"
-Summary   : Set Analyte Concentration of Standard_1 to "40"
+Undo Redo : Valeur Concentration de l'analyte de Standard_1 définie sur "40"
+Summary   : Valeur Concentration de l'analyte de Standard_1 définie sur "40"
 All Info  :
-Set Analyte Concentration of Standard_1 to "40"
+Valeur Concentration de l'analyte de Standard_1 définie sur "40"
 
-Undo Redo : Set Sample Type of Standard_2 to "Standard"
-Summary   : Set Sample Type of Standard_2 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_2 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_2 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_2 to "Standard"
+Valeur Type d'échantillon de Standard_2 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_2 to "12,5"
-Summary   : Set Analyte Concentration of Standard_2 to "12,5"
+Undo Redo : Valeur Concentration de l'analyte de Standard_2 définie sur "12,5"
+Summary   : Valeur Concentration de l'analyte de Standard_2 définie sur "12,5"
 All Info  :
-Set Analyte Concentration of Standard_2 to "12,5"
+Valeur Concentration de l'analyte de Standard_2 définie sur "12,5"
 
-Undo Redo : Set Sample Type of Standard_3 to "Standard"
-Summary   : Set Sample Type of Standard_3 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_3 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_3 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_3 to "Standard"
+Valeur Type d'échantillon de Standard_3 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_3 to "5"
-Summary   : Set Analyte Concentration of Standard_3 to "5"
+Undo Redo : Valeur Concentration de l'analyte de Standard_3 définie sur "5"
+Summary   : Valeur Concentration de l'analyte de Standard_3 définie sur "5"
 All Info  :
-Set Analyte Concentration of Standard_3 to "5"
+Valeur Concentration de l'analyte de Standard_3 définie sur "5"
 
-Undo Redo : Set Sample Type of Standard_4 to "Standard"
-Summary   : Set Sample Type of Standard_4 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_4 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_4 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_4 to "Standard"
+Valeur Type d'échantillon de Standard_4 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_4 to "2,5"
-Summary   : Set Analyte Concentration of Standard_4 to "2,5"
+Undo Redo : Valeur Concentration de l'analyte de Standard_4 définie sur "2,5"
+Summary   : Valeur Concentration de l'analyte de Standard_4 définie sur "2,5"
 All Info  :
-Set Analyte Concentration of Standard_4 to "2,5"
+Valeur Concentration de l'analyte de Standard_4 définie sur "2,5"
 
-Undo Redo : Set Sample Type of Standard_5 to "Standard"
-Summary   : Set Sample Type of Standard_5 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_5 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_5 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_5 to "Standard"
+Valeur Type d'échantillon de Standard_5 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_5 to "1"
-Summary   : Set Analyte Concentration of Standard_5 to "1"
+Undo Redo : Valeur Concentration de l'analyte de Standard_5 définie sur "1"
+Summary   : Valeur Concentration de l'analyte de Standard_5 définie sur "1"
 All Info  :
-Set Analyte Concentration of Standard_5 to "1"
+Valeur Concentration de l'analyte de Standard_5 définie sur "1"
 
-Undo Redo : Set Sample Type of Standard_6 to "Standard"
-Summary   : Set Sample Type of Standard_6 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_6 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_6 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_6 to "Standard"
+Valeur Type d'échantillon de Standard_6 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_6 to "0,5"
-Summary   : Set Analyte Concentration of Standard_6 to "0,5"
+Undo Redo : Valeur Concentration de l'analyte de Standard_6 définie sur "0,5"
+Summary   : Valeur Concentration de l'analyte de Standard_6 définie sur "0,5"
 All Info  :
-Set Analyte Concentration of Standard_6 to "0,5"
+Valeur Concentration de l'analyte de Standard_6 définie sur "0,5"
 
-Undo Redo : Set Sample Type of Standard_7 to "Standard"
-Summary   : Set Sample Type of Standard_7 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_7 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_7 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_7 to "Standard"
+Valeur Type d'échantillon de Standard_7 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_7 to "0,25"
-Summary   : Set Analyte Concentration of Standard_7 to "0,25"
+Undo Redo : Valeur Concentration de l'analyte de Standard_7 définie sur "0,25"
+Summary   : Valeur Concentration de l'analyte de Standard_7 définie sur "0,25"
 All Info  :
-Set Analyte Concentration of Standard_7 to "0,25"
+Valeur Concentration de l'analyte de Standard_7 définie sur "0,25"
 
-Undo Redo : Set Sample Type of Standard_8 to "Standard"
-Summary   : Set Sample Type of Standard_8 to "Standard"
+Undo Redo : Valeur Type d'échantillon de Standard_8 définie sur "Standard"
+Summary   : Valeur Type d'échantillon de Standard_8 définie sur "Standard"
 All Info  :
-Set Sample Type of Standard_8 to "Standard"
+Valeur Type d'échantillon de Standard_8 définie sur "Standard"
 
-Undo Redo : Set Analyte Concentration of Standard_8 to "0,1"
-Summary   : Set Analyte Concentration of Standard_8 to "0,1"
+Undo Redo : Valeur Concentration de l'analyte de Standard_8 définie sur "0,1"
+Summary   : Valeur Concentration de l'analyte de Standard_8 définie sur "0,1"
 All Info  :
-Set Analyte Concentration of Standard_8 to "0,1"
+Valeur Concentration de l'analyte de Standard_8 définie sur "0,1"
 

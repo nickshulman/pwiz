@@ -1,0 +1,269 @@
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y, b" in "y, b, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "f, p"
+Einstellungen > Übergangseinstellungen -- Bibliothek > Toleranz für Ionenzuordnung geändert von "0,5" m/z in "0,7" m/z
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "PRM"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "QIT"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösung geändert von Fehlend in "0,7"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "1"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "QIT"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Auflösung geändert von Fehlend in "0,7"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "5" in "2"
+
+Undo Redo : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Summary   : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+All Info  :
+7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Untergeordnetes Element Vorläufer - 582,3190++ für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Untergeordnetes Element V [y9] - 1050,5466+ (Rang 15) für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Untergeordnetes Element N [y8] - 951,4782+ (Rang 1) für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Untergeordnetes Element E [y7] - 837,4353+ (Rang 4) für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Untergeordnetes Element L [y6] - 708,3927+ (Rang 2) für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Untergeordnetes Element T [y5] - 595,3086+ (Rang 3) für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+Untergeordnetes Element A [b9] - 1017,5251+ (Rang 11) für sp|P02769|ALBU_BOVIN > K.LVNELTEFAK.T [66, 75] > 582,3190++ ausgewählt
+
+Undo Redo : 14 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Summary   : 14 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+All Info  :
+14 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element Vorläufer - 473,9027+++ für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element F [y7] - 868,3869+ (Rang 21) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element G [y6] - 721,3185+ (Rang 1) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element D [y5] - 664,2971+ (Rang 10) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element E [y4] - 549,2701+ (Rang 5) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element L [y3] - 420,2275+ (Rang 3) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element L [y11] - 444,8921+++ für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element L [b5] - 552,3140+ (Rang 8) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element F [b6] - 699,3824+ (Rang 6) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element G [b7] - 756,4039+ (Rang 15) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element E [b9] - 1000,4734+ für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element E [b9] - 500,7404++ (Rang 12) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element L [b10] - 557,2824++ (Rang 22) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+Untergeordnetes Element C [b11] - 637,2977++ (Rang 16) für sp|P02769|ALBU_BOVIN > K.SLHTLFGDELCK.V [89, 100] > 473,9027+++ ausgewählt
+
+Undo Redo : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Summary   : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+All Info  :
+9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element Vorläufer - 722,3247++ für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element C [y10] - 1167,4946+ (Rang 2) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element D [y9] - 1007,4640+ (Rang 3) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element N [y8] - 892,4371+ (Rang 5) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element Q [y7] - 778,3941+ (Rang 9) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element I [y11] - 640,7930++ (Rang 13) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element C [y10] - 584,2510++ (Rang 1) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element I [b9] - 1123,4725+ (Rang 7) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+Untergeordnetes Element S [b11] - 649,2719++ (Rang 21) für sp|P02769|ALBU_BOVIN > K.YICDNQDTISSK.L [286, 297] > 722,3247++ ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element Vorläufer - 653,3617++ für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element L [y10] - 1168,6572+ (Rang 9) für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element V [y9] - 1055,5732+ (Rang 1) für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element D [y8] - 956,5047+ (Rang 3) für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element E [y7] - 841,4778+ (Rang 5) für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element P [y6] - 712,4352+ (Rang 4) für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element D [b4] - 465,2456+ (Rang 7) für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+Untergeordnetes Element E [b5] - 594,2882+ (Rang 6) für sp|P02769|ALBU_BOVIN > K.HLVDEPQNLIK.Q [402, 412] > 653,3617++ ausgewählt
+
+Undo Redo : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Summary   : 7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+All Info  :
+7 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Untergeordnetes Element Vorläufer - 820,4725++ für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Untergeordnetes Element P [y13] - 1412,7744+ (Rang 7) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Untergeordnetes Element V [y11] - 1187,6630+ (Rang 4) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Untergeordnetes Element S [y10] - 1088,5946+ (Rang 3) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Untergeordnetes Element P [y8] - 900,5149+ (Rang 2) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Untergeordnetes Element V [y14] - 756,4250++ (Rang 5) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+Untergeordnetes Element P [y13] - 706,8908++ (Rang 1) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 820,4725++ ausgewählt
+
+Undo Redo : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Summary   : 9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+All Info  :
+9 untergeordnete Elemente für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element Vorläufer - 547,3174+++ für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element V [y5] - 589,3304+ (Rang 3) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element E [y4] - 490,2620+ (Rang 1) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element P [y8] - 450,7611++ (Rang 4) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element S [b6] - 639,3824+ (Rang 18) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element T [b7] - 740,4301+ (Rang 7) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element L [b10] - 526,3109++ (Rang 2) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element V [b11] - 575,8452++ (Rang 5) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+Untergeordnetes Element E [b12] - 640,3665++ (Rang 8) für sp|P02769|ALBU_BOVIN > R.KVPQVSTPTLVEVSR.S [437, 451] (1 überlesen) > 547,3174+++ ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element Vorläufer - 523,7745++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element V [y6] - 775,4137+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element P [y2] - 263,1390+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element R [y7] - 466,2611++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element I [b5] - 647,3511+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element H [b6] - 784,4100+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element H [b6] - 392,7087++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+Untergeordnetes Element P [b7] - 441,2350++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 523,7745++ ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element Vorläufer - 563,7577++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element V [y6] - 855,3801+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element P [y2] - 263,1390+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element R [y7] - 506,2442++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element I [b5] - 727,3175+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element H [b6] - 864,3764+ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element H [b6] - 432,6918++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+Untergeordnetes Element P [b7] - 481,2182++ für sp|P01019|ANGT_HUMAN > R.DRVYIHPF.- [35, 42] (1 überlesen) > 563,7577++ ausgewählt
+
+Undo Redo : 8 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Summary   : 8 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+All Info  :
+8 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element Vorläufer - 417,8946+++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element D [y4] - 455,1885+ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element P [y3] - 340,1615+ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element K [y10] - 569,7962++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element N [y9] - 505,7487++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element L [y8] - 448,7272++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element Q [b5] - 597,3719+ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+Untergeordnetes Element P [b9] - 505,2875++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 417,8946+++ ausgewählt
+
+Undo Redo : 10 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Summary   : 10 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+All Info  :
+10 untergeordnete Elemente für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element Vorläufer - 444,5500+++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element D [y4] - 455,1885+ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element P [y3] - 340,1615+ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element K [y10] - 609,7794++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element N [y9] - 545,7319++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element L [y8] - 488,7104++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element K [y10] - 406,8553+++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element Q [b5] - 597,3719+ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element D [b8] - 496,7443++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+Untergeordnetes Element P [b9] - 545,2706++ für sp|P41520|CCKN_BOVIN > R.IKNLQSLDPSH.- [81, 91] (1 überlesen) > 444,5500+++ ausgewählt
+
+Undo Redo : Spektralbibliothek "BSA_Protea_label_free_meth3" hinzugefügt
+Summary   : Spektralbibliothek "BSA_Protea_label_free_meth3" hinzugefügt
+All Info  :
+Spektralbibliothek "BSA_Protea_label_free_meth3" hinzugefügt
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml", Score-Typ = "Percolator-q-Wert", Score-Schwellenwert = "0,01" }
+Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml", Score-Typ = "Percolator-q-Wert", Score-Schwellenwert = "0,01" }
+Spektralbibliothek erstellen > iRT-Standardpeptide ist Keine
+Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist True
+Spektralbibliothek erstellen > Workflow ist "PRM"
+Spektralbibliothek erstellen > Eingabedateityp ist "Suchergebnisse (Bibliothek direkt erstellen)"
+Extra Info: Suchdateien = 
+[
+    {
+        Datei = "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.perc.xml",
+        Score-Typ = "Percolator-q-Wert",
+        Score-Schwellenwert = "0,01"
+    },
+    {
+        Datei = "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.perc.xml",
+        Score-Typ = "Percolator-q-Wert",
+        Score-Schwellenwert = "0,01"
+    }
+],
+iRT-Standardpeptide = Keine,
+Mehrdeutige Übereinstimmungen einschließen = False,
+Nach Dokumentpeptiden filtern = True,
+Workflow = "PRM",
+Eingabedateityp = "Suchergebnisse (Bibliothek direkt erstellen)"
+
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "klc_20100329v_Protea_Peptide_Curve_"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Suffix ist "_uL_tech1"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Min. Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Beginn der Fragmentionenauswahl ist "Ion 1"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ende der Fragmentionenauswahl ist "letztes Ion"
+Extra Info: Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "klc_20100329v_Protea_Peptide_Curve_20fmol_uL_tech1.mzML",
+        "klc_20100329v_Protea_Peptide_Curve_80fmol_uL_tech1.mzML"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "klc_20100329v_Protea_Peptide_Curve_",
+    Entferntes Suffix = "_uL_tech1"
+},
+Übergangseinstellungen konfigurieren = 
+{
+    Min. Fragmentionen auswählen = "6",
+    Beginn der Fragmentionenauswahl = "Ion 1",
+    Ende der Fragmentionenauswahl = "letztes Ion"
+}
+
+Undo Redo : Ergebnisse aus "6-BSA-500fmol.mzML" importiert
+Summary   : Ergebnisse aus "6-BSA-500fmol.mzML" importiert
+All Info  :
+Ergebnisse aus "6-BSA-500fmol.mzML" importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "6-BSA-500fmol.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "6-BSA-500fmol.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+
+Undo Redo : Übergangseinstellungen geändert
+Summary   : Einstellungen > Übergangseinstellungen geändert
+All Info  :
+Übergangseinstellungen geändert
+Einstellungen > Übergangseinstellungen -- Filter > Ionentypen geändert von "y, b" in "y, b, p"
+Einstellungen > Übergangseinstellungen -- Filter > Molekül-Ionentypen geändert von "f" in "f, p"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Aufnahmemethode geändert von "Keine" in "PRM"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Fragment-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "20"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Einbezogene Isotopenpeaks geändert von "Keine" in "Anzahl"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Peaks geändert von Fehlend in "3"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Vorläufer-Massenanalysator geändert von "Keine" in "Centroidiert"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Massengenauigkeit geändert von Fehlend in "20"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Anreicherung der Isotopenmarkierung geändert von Fehlend in "Standard"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Typ des Retentionszeitfilters geändert von "Nur Scans im Zeitfenster der MS/MS-IDs verwenden" in "Alle passenden Scans einschließen"
+Einstellungen > Übergangseinstellungen -- Full-Scan > Länge des Retentionszeitfilters geändert von "5" in "0"
+
+Undo Redo : Ergebnisse aus 6 Dateien importiert
+Summary   : Ergebnisse aus 6 Dateien importiert
+All Info  :
+Ergebnisse aus 6 Dateien importiert
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "1-BSA-50amol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "2-BSA-100amol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "3-BSA-1fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "4-BSA-10fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "5-BSA-100fmol.mzML"
+Einstellungen für den Ergebnisimport > Dateinamen : enthält "6-BSA-500fmol.mzML"
+Einstellungen für den Ergebnisimport > Replikate mit einzelner Injektion aus Dateien hinzufügen ist True
+Einstellungen für den Ergebnisimport > Gleichzeitig zu importierende Dateien ist "Viele"
+Extra Info: Dateinamen = 
+[
+    "1-BSA-50amol.mzML",
+    "2-BSA-100amol.mzML",
+    "3-BSA-1fmol.mzML",
+    "4-BSA-10fmol.mzML",
+    "5-BSA-100fmol.mzML",
+    "6-BSA-500fmol.mzML"
+],
+Replikate mit einzelner Injektion aus Dateien hinzufügen = True,
+Gleichzeitig zu importierende Dateien = "Viele"
+

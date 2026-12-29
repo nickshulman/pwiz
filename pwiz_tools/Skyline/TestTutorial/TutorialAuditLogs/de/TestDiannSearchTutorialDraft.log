@@ -1,0 +1,146 @@
+Undo Redo : Peptidsuche importiert
+Summary   : Peptidsuche importiert
+All Info  :
+Peptidsuche importiert
+Peptidsuche importieren > Spektralbibliothek erstellen > Suchdateien : enthält { Datei = "diann-output-lib.parquet", Score-Typ = "q-Wert", Score-Schwellenwert = "0,01" }
+Peptidsuche importieren > Spektralbibliothek erstellen > iRT-Standardpeptide ist Keine
+Peptidsuche importieren > Spektralbibliothek erstellen > Mehrdeutige Übereinstimmungen einschließen ist False
+Peptidsuche importieren > Spektralbibliothek erstellen > Nach Dokumentpeptiden filtern ist False
+Peptidsuche importieren > Spektralbibliothek erstellen > Workflow ist "DIA"
+Peptidsuche importieren > Spektralbibliothek erstellen > Eingabedateityp ist "DIA-Rohdaten (suchen und Bibliothek erstellen)"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_01.half.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_02.half.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_01.half.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gefundene Ergebnisdateien : enthält "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_02.half.mzML"
+Peptidsuche importieren > Chromatogramme extrahieren > Gleichzeitig zu importierende Dateien ist "Viele"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Präfix ist "LFQ_Orbitrap_AIF_Condition_"
+Peptidsuche importieren > Chromatogramme extrahieren > Entferntes Suffix ist ".half"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Carbamidomethyl (C) = C[57] (fest)"
+Peptidsuche importieren > Modifikationen hinzufügen > Hinzugefügte Modifikationen : enthält "Oxidation (M) = M[16] (variabel)"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ionentypen ist "y, p"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Toleranz für Ionenzuordnung ist "0,05" m/z
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Min. Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Fragmentionen auswählen ist "6"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Beginn der Fragmentionenauswahl ist "Ion 1"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Ende der Fragmentionenauswahl ist "letztes Ion"
+Peptidsuche importieren > Übergangseinstellungen konfigurieren > Max. Ionen-m/z ist "2000"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Aufnahmemethode ist "DIA"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema ist "Nur Ergebnisse"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Isolationsbreite ist "Ergebnisse"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Isolationsschema > Vordefinierte Isolationsfenster ist Leer
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Fragment-Massenanalysator ist "Centroidiert"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Massengenauigkeit ist "10"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Einbezogene Isotopenpeaks ist "Anzahl"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Peaks ist "3"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Vorläufer-Massenanalysator ist "Centroidiert"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Massengenauigkeit ist "10"
+Peptidsuche importieren > Full-Scan-Einstellungen konfigurieren > Anreicherung der Isotopenmarkierung ist "Standard"
+Peptidsuche importieren > FASTA importieren > Enzym ist "Trypsin/P [KR | -]"
+Peptidsuche importieren > FASTA importieren > FASTA-Datei ist "ProteoBenchFASTA_MixedSpecies_HYE_identified.fasta"
+Peptidsuche importieren > Proteine zuordnen > Proteine gruppieren ist False
+Peptidsuche importieren > Proteine zuordnen > Minimale Proteinliste ermitteln ist False
+Peptidsuche importieren > Proteine zuordnen > Teilmengenproteine entfernen ist False
+Peptidsuche importieren > Proteine zuordnen > Option für gemeinsame Peptide ist "Zwischen Proteinen dupliziert"
+Peptidsuche importieren > Proteine zuordnen > Min. Peptide pro Protein ist "1"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Proteine ist "8550"
+Peptidsuche importieren > Proteine zuordnen > Zugeordnete Peptide ist "28483"
+Peptidsuche importieren > Proteine zuordnen > Nicht zugeordnete Proteine ist "3009"
+Peptidsuche importieren > Proteine zuordnen > Protein-Targets ist "8550"
+Peptidsuche importieren > Proteine zuordnen > Peptid-Targets ist "33119"
+Peptidsuche importieren > DDA-Sucheinstellungen > Suchmaschine ist "DIA-NN"
+Peptidsuche importieren > DDA-Sucheinstellungen > Vorläufertoleranz ist "0" ppm
+Peptidsuche importieren > DDA-Sucheinstellungen > Fragmenttoleranz ist "0" ppm
+Peptidsuche importieren > DDA-Sucheinstellungen > Max. variable Modifikationen pro Peptid ist "2"
+Peptidsuche importieren > DDA-Sucheinstellungen > Score-Typ ist "Max. q-Wert"
+Peptidsuche importieren > DDA-Sucheinstellungen > Score-Schwellenwert ist "0,01"
+Extra Info: Spektralbibliothek erstellen = 
+{
+    Suchdateien = 
+    [
+        {
+            Datei = "diann-output-lib.parquet",
+            Score-Typ = "q-Wert",
+            Score-Schwellenwert = "0,01"
+        }
+    ],
+    iRT-Standardpeptide = Keine,
+    Mehrdeutige Übereinstimmungen einschließen = False,
+    Nach Dokumentpeptiden filtern = False,
+    Workflow = "DIA",
+    Eingabedateityp = "DIA-Rohdaten (suchen und Bibliothek erstellen)"
+},
+Chromatogramme extrahieren = 
+{
+    Gefundene Ergebnisdateien = 
+    [
+        "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_01.half.mzML",
+        "LFQ_Orbitrap_AIF_Condition_A_Sample_Alpha_02.half.mzML",
+        "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_01.half.mzML",
+        "LFQ_Orbitrap_AIF_Condition_B_Sample_Alpha_02.half.mzML"
+    ],
+    Gleichzeitig zu importierende Dateien = "Viele",
+    Entferntes Präfix = "LFQ_Orbitrap_AIF_Condition_",
+    Entferntes Suffix = ".half"
+},
+Modifikationen hinzufügen = 
+{
+    Hinzugefügte Modifikationen = 
+    [
+        "Carbamidomethyl (C) = C[57] (fest)",
+        "Oxidation (M) = M[16] (variabel)"
+    ]
+},
+Übergangseinstellungen konfigurieren = 
+{
+    Ionentypen = "y, p",
+    Toleranz für Ionenzuordnung = "0,05" m/z,
+    Min. Fragmentionen auswählen = "6",
+    Fragmentionen auswählen = "6",
+    Beginn der Fragmentionenauswahl = "Ion 1",
+    Ende der Fragmentionenauswahl = "letztes Ion",
+    Max. Ionen-m/z = "2000"
+},
+Full-Scan-Einstellungen konfigurieren = 
+{
+    Aufnahmemethode = "DIA",
+    Isolationsschema = "Nur Ergebnisse": 
+{
+        Isolationsbreite = "Ergebnisse",
+        Vordefinierte Isolationsfenster = Leer
+    },
+    Fragment-Massenanalysator = "Centroidiert",
+    Massengenauigkeit = "10",
+    Einbezogene Isotopenpeaks = "Anzahl",
+    Peaks = "3",
+    Vorläufer-Massenanalysator = "Centroidiert",
+    Massengenauigkeit = "10",
+    Anreicherung der Isotopenmarkierung = "Standard"
+},
+FASTA importieren = 
+{
+    Enzym = "Trypsin/P [KR | -]",
+    FASTA-Datei = "ProteoBenchFASTA_MixedSpecies_HYE_identified.fasta"
+},
+Proteine zuordnen = 
+{
+    Proteine gruppieren = False,
+    Minimale Proteinliste ermitteln = False,
+    Teilmengenproteine entfernen = False,
+    Option für gemeinsame Peptide = "Zwischen Proteinen dupliziert",
+    Min. Peptide pro Protein = "1",
+    Zugeordnete Proteine = "8550",
+    Zugeordnete Peptide = "28483",
+    Nicht zugeordnete Proteine = "3009",
+    Protein-Targets = "8550",
+    Peptid-Targets = "33119"
+},
+DDA-Sucheinstellungen = 
+{
+    Suchmaschine = "DIA-NN",
+    Vorläufertoleranz = "0" ppm,
+    Fragmenttoleranz = "0" ppm,
+    Max. variable Modifikationen pro Peptid = "2",
+    Score-Typ = "Max. q-Wert",
+    Score-Schwellenwert = "0,01"
+}
+

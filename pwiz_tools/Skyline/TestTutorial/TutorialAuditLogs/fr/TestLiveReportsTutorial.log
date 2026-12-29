@@ -1,99 +1,99 @@
-Undo Redo : Start of audit log for already existing document
-Summary   : Start of audit log for already existing document
+Undo Redo : Début du journal d'audit pour un document existant
+Summary   : Début du journal d'audit pour un document existant
 All Info  :
-Start of audit log for already existing document
-Document > Protein count is "48"
-Document > Peptide count is "125"
-Document > Precursor count is "125"
-Document > Transition count is "721"
-Settings > Peptide Settings -- Prediction > Time window changed from "2" to "5"
-Settings > Peptide Settings -- Filter > Exclude N-terminal AAs changed from "25" to "2"
-Settings > Peptide Settings -- Filter > Min length changed from "8" to "6"
-Settings > Peptide Settings -- Filter > Max length changed from "25" to "30"
-Settings > Peptide Settings -- Filter > Auto-select all matching peptides changed from True to False
-Settings > Peptide Settings -- Library > Pick from changed from "Library" to "Filter"
-Settings > Peptide Settings -- Library > Libraries : "Rat (NIST) (Rat_plasma2) (Rat_plasma)" was added
-Settings > Peptide Settings -- Library > Libraries > "Rat (NIST) (Rat_plasma2) (Rat_plasma)" > Path is "rat_consensus_final_true_lib.blib"
-Settings > Peptide Settings -- Library > Libraries : "Rat (GPM) (Rat_plasma2) (Rat_plasma)" was added
-Settings > Peptide Settings -- Library > Libraries > "Rat (GPM) (Rat_plasma2) (Rat_plasma)" > Path is "rat_cmp_20.blib"
-Settings > Peptide Settings -- Modifications > Structural modifications : "Carbamidomethyl (C)" was removed
-Settings > Peptide Settings -- Modifications > Structural modifications : "Carbamidomethyl Cysteine" was added
-Settings > Peptide Settings -- Modifications > Structural modifications > "Carbamidomethyl Cysteine" > Amino acid is "C"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Carbamidomethyl Cysteine" > Chemical formula is "C2H3ON"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Carbamidomethyl Cysteine" > Monoisotopic mass is "57,021464"
-Settings > Peptide Settings -- Modifications > Structural modifications > "Carbamidomethyl Cysteine" > Average mass is "57,05162"
-Settings > Transition Settings -- Prediction > Collision energy changed from "None" to "Thermo"
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "2", Slope = "0,034", Intercept = "3,314" }
-Settings > Transition Settings -- Prediction > Collision energy > Regression parameters : contains { Charge = "3", Slope = "0,044", Intercept = "3,314" }
-Settings > Transition Settings -- Filter > Molecule Precursor adducts changed from "[M+H]" to "[M-H], [M-], [M-2H], [M-3H], [M+], [M+H], [M+2H], [M+3H]"
-Settings > Transition Settings -- Filter > Molecule Fragment adducts changed from "[M+]" to "[M-], [M-2], [M-3], [M+], [M+2], [M+3]"
-Settings > Transition Settings -- Filter > Product ion selection start changed from "m/z > precursor" to "ion 3"
-Settings > Transition Settings -- Filter > Product ion selection end changed from "3 ions" to "last ion - 1"
-Settings > Transition Settings -- Filter > Special ions: removed all
-Settings > Transition Settings -- Filter > Auto-select all matching transitions changed from True to False
-Settings > Transition Settings -- Library > Product ions changed from "3" to "4"
-Settings > Transition Settings -- Library > Pick changed from "From filtered ion charges and types" to "None"
-Settings > Transition Settings -- Library > If a library spectrum is available, pick its most intense ions changed from True to False
-Settings > Transition Settings -- Integration > Integrate All changed from False to True
-Extra Info: Protein count = "48",
-Peptide count = "125",
-Precursor count = "125",
-Transition count = "721"
+Début du journal d'audit pour un document existant
+Document > Nombre de protéines : "48"
+Document > Nombre de peptides : "125"
+Document > Nombre de précurseurs : "125"
+Document > Nombre de transitions : "721"
+Paramètres > Paramètres des peptides -- Prédiction > Fenêtre de temps : valeur changée de "2" à "5"
+Paramètres > Paramètres des peptides -- Filtre > Exclure les AA N-terminaux : valeur changée de "25" à "2"
+Paramètres > Paramètres des peptides -- Filtre > Longueur min. : valeur changée de "8" à "6"
+Paramètres > Paramètres des peptides -- Filtre > Longueur max. : valeur changée de "25" à "30"
+Paramètres > Paramètres des peptides -- Filtre > Sélectionner automatiquement tous les peptides correspondants : valeur changée de True à False
+Paramètres > Paramètres des peptides -- Bibliothèque > Sélectionner parmi : valeur changée de "Bibliothèque" à "Filtre"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Rat (NIST) (Rat_plasma2) (Rat_plasma)"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Rat (NIST) (Rat_plasma2) (Rat_plasma)" > Chemin : "rat_consensus_final_true_lib.blib"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques : ajout de "Rat (GPM) (Rat_plasma2) (Rat_plasma)"
+Paramètres > Paramètres des peptides -- Bibliothèque > Bibliothèques > "Rat (GPM) (Rat_plasma2) (Rat_plasma)" > Chemin : "rat_cmp_20.blib"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales : suppression de "Carbamidomethyl (C)"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales : ajout de "Carbamidomethyl Cysteine"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Carbamidomethyl Cysteine" > Acide aminé : "C"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Carbamidomethyl Cysteine" > Formule chimique : "C2H3ON"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Carbamidomethyl Cysteine" > Masse monoisotopique : "57,021464"
+Paramètres > Paramètres des peptides -- Modifications > Modifications structurales > "Carbamidomethyl Cysteine" > Masse moyenne : "57,05162"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision : valeur changée de "Aucun" à "Thermo"
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "2", Pente = "0,034", Ordonnée à l'origine = "3,314" }
+Paramètres > Paramètres des transitions -- Prédiction > Énergie de collision > Paramètres de régression : contient { Charge = "3", Pente = "0,044", Ordonnée à l'origine = "3,314" }
+Paramètres > Paramètres des transitions -- Filtre > Adduits des précurseurs de molécules : valeur changée de "[M+H]" à "[M-H], [M-], [M-2H], [M-3H], [M+], [M+H], [M+2H], [M+3H]"
+Paramètres > Paramètres des transitions -- Filtre > Adduits des fragments de molécules : valeur changée de "[M+]" à "[M-], [M-2], [M-3], [M+], [M+2], [M+3]"
+Paramètres > Paramètres des transitions -- Filtre > Début de la sélection des ions produits : valeur changée de "m/z > précurseur" à "ion 3"
+Paramètres > Paramètres des transitions -- Filtre > Fin de la sélection des ions produits : valeur changée de "3 ions" à "dernier ion - 1"
+Paramètres > Paramètres des transitions -- Filtre > Ions spéciaux : tout supprimé
+Paramètres > Paramètres des transitions -- Filtre > Sélectionner automatiquement toutes les transitions correspondantes : valeur changée de True à False
+Paramètres > Paramètres des transitions -- Bibliothèque > Ions produits : valeur changée de "3" à "4"
+Paramètres > Paramètres des transitions -- Bibliothèque > Sélection : valeur changée de "À partir des charges et types d'ions filtrés" à "Aucun"
+Paramètres > Paramètres des transitions -- Bibliothèque > Si un spectre de la bibliothèque est disponible, sélectionner ses ions les plus intenses : valeur changée de True à False
+Paramètres > Paramètres des transitions -- Intégration > Intégrer tout : valeur changée de False à True
+Extra Info: Nombre de protéines = "48",
+Nombre de peptides = "125",
+Nombre de précurseurs = "125",
+Nombre de transitions = "721"
 
-Undo Redo : Annotations changed
-Summary   : Settings > Document Settings -- Annotations changed
+Undo Redo : Annotations : modification
+Summary   : Paramètres > Paramètres du document -- Annotations : modification
 All Info  :
-Annotations changed
-Settings > Document Settings -- Annotations : "Cohort" was added
-Settings > Document Settings -- Annotations > "Cohort" > Applies to is "replicate"
-Settings > Document Settings -- Annotations > "Cohort" > Type is "Value List"
-Settings > Document Settings -- Annotations > "Cohort" > Values : contains "Healthy"
-Settings > Document Settings -- Annotations > "Cohort" > Values : contains "Diseased"
-Settings > Document Settings -- Annotations : "SubjectID" was added
-Settings > Document Settings -- Annotations > "SubjectID" > Applies to is "replicate"
-Settings > Document Settings -- Annotations > "SubjectID" > Type is "Text"
+Annotations : modification
+Paramètres > Paramètres du document -- Annotations : ajout de "Cohort"
+Paramètres > Paramètres du document -- Annotations > "Cohort" > S'applique à : "replicate"
+Paramètres > Paramètres du document -- Annotations > "Cohort" > Type : "Liste de valeurs"
+Paramètres > Paramètres du document -- Annotations > "Cohort" > Valeurs : contient "Healthy"
+Paramètres > Paramètres du document -- Annotations > "Cohort" > Valeurs : contient "Diseased"
+Paramètres > Paramètres du document -- Annotations : ajout de "SubjectID"
+Paramètres > Paramètres du document -- Annotations > "SubjectID" > S'applique à : "replicate"
+Paramètres > Paramètres du document -- Annotations > "SubjectID" > Type : "Texte"
 
-Undo Redo : Document Settings > Rule sets changed
-Summary   : Settings > Document Settings > Rule sets changed
+Undo Redo : Paramètres du document > Jeux de règles : modification
+Summary   : Paramètres > Paramètres du document > Jeux de règles : modification
 All Info  :
-Document Settings > Rule sets changed
-Settings > Document Settings > Rule sets : { Name = "Cohort and SubjectID", Row source = "pwiz.Skyline.Model.Databinding.Entities.ResultFile", Rules = [ { Pattern = "D", Replacement = "Diseased" }, { Pattern = "H", Replacement = "Healthy" }, { Pattern = "(.)_(...)", Replacement = "$1$2" } ] } was added
+Paramètres du document > Jeux de règles : modification
+Paramètres > Paramètres du document > Jeux de règles : ajout de { Nom = "Cohort and SubjectID", Source des lignes = "pwiz.Skyline.Model.Databinding.Entities.ResultFile", Règles = [ { Motif = "D", Remplacement = "Diseased" }, { Motif = "H", Remplacement = "Healthy" }, { Motif = "(.)_(...)", Remplacement = "$1$2" } ] }
 
-Undo Redo : Document Settings -- Lists : "Samples" was added
-Summary   : Settings > Document Settings -- Lists : "Samples" was added
+Undo Redo : Paramètres du document -- Listes : ajout de "Samples"
+Summary   : Paramètres > Paramètres du document -- Listes : ajout de "Samples"
 All Info  :
-Document Settings -- Lists : "Samples" was added
-Settings > Document Settings -- Lists : "Samples" was added
-Settings > Document Settings -- Lists > "Samples" > Properties : contains "SubjectID"
-Settings > Document Settings -- Lists > "Samples" > Properties > "SubjectID" > Type is "Text"
-Settings > Document Settings -- Lists > "Samples" > Properties : contains "Sex"
-Settings > Document Settings -- Lists > "Samples" > Properties > "Sex" > Type is "Text"
-Settings > Document Settings -- Lists > "Samples" > Properties : contains "Weight"
-Settings > Document Settings -- Lists > "Samples" > Properties > "Weight" > Type is "Number"
-Settings > Document Settings -- Lists > "Samples" > Properties : contains "Name"
-Settings > Document Settings -- Lists > "Samples" > Properties > "Name" > Type is "Text"
-Settings > Document Settings -- Lists > "Samples" > ID property is "SubjectID"
-Settings > Document Settings -- Lists > "Samples" > Display property is "Name"
-Settings > Document Settings -- Lists > "Samples" > Rows is Empty
+Paramètres du document -- Listes : ajout de "Samples"
+Paramètres > Paramètres du document -- Listes : ajout de "Samples"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés : contient "SubjectID"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés > "SubjectID" > Type : "Texte"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés : contient "Sex"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés > "Sex" > Type : "Texte"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés : contient "Weight"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés > "Weight" > Type : "Nombre"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés : contient "Name"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriétés > "Name" > Type : "Texte"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriété d'ID : "SubjectID"
+Paramètres > Paramètres du document -- Listes > "Samples" > Propriété d'affichage : "Name"
+Paramètres > Paramètres du document -- Listes > "Samples" > Lignes : Vide
 
-Undo Redo : Pasted 13 values into the document grid
-Summary   : Pasted 13 values into the document grid
+Undo Redo : 13 valeurs collées dans la grille du document
+Summary   : 13 valeurs collées dans la grille du document
 All Info  :
-Pasted 13 values into the document grid
-Document grid > Report name is "default"
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
-Set Add new item to list 'Samples' of Samples to 
+13 valeurs collées dans la grille du document
+Grille du document > Nom du rapport : "default"
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
+Valeur Ajouter un nouvel élément à la liste 'Samples' de Samples définie sur 
 Extra Info: D102	M	190	Drizzle
 D103	F	245	Sniffles
 D108	F	182	Mumbles
@@ -109,61 +109,61 @@ H160	M	215	Skipper
 H161	F	255	Pippin
 H162	M	235	Scamper
 
-Report name = "default"
+Nom du rapport = "default"
 
-Undo Redo : Annotation > "SubjectID" > Lookup changed to "Samples"
-Summary   : Settings > Document Settings -- Annotations > "SubjectID" > Lookup changed to "Samples"
+Undo Redo : Annotation > "SubjectID" > Recherche : valeur changée en "Samples"
+Summary   : Paramètres > Paramètres du document -- Annotations > "SubjectID" > Recherche : valeur changée en "Samples"
 All Info  :
-Annotation > "SubjectID" > Lookup changed to "Samples"
-Settings > Document Settings -- Annotations > "SubjectID" > Lookup changed from Missing to "Samples"
+Annotation > "SubjectID" > Recherche : valeur changée en "Samples"
+Paramètres > Paramètres du document -- Annotations > "SubjectID" > Recherche : valeur changée de Manquants à "Samples"
 
-Undo Redo : Peptide Settings -- Quantification > Normalization method changed from "None" to "Ratio to Global Standards"
-Summary   : Settings > Peptide Settings -- Quantification > Normalization method changed from "None" to "Ratio to Global Standards"
+Undo Redo : Paramètres des peptides -- Quantification > Méthode de normalisation : valeur changée de "Aucun" à "Rapport aux étalons globaux"
+Summary   : Paramètres > Paramètres des peptides -- Quantification > Méthode de normalisation : valeur changée de "Aucun" à "Rapport aux étalons globaux"
 All Info  :
-Peptide Settings -- Quantification > Normalization method changed from "None" to "Ratio to Global Standards"
-Settings > Peptide Settings -- Quantification > Normalization method changed from "None" to "Ratio to Global Standards"
+Paramètres des peptides -- Quantification > Méthode de normalisation : valeur changée de "Aucun" à "Rapport aux étalons globaux"
+Paramètres > Paramètres des peptides -- Quantification > Méthode de normalisation : valeur changée de "Aucun" à "Rapport aux étalons globaux"
 
-Undo Redo : Group Comparison : "Peptide Group Comparison" was added
-Summary   : Settings > Document Settings -- Group Comparisons : "Peptide Group Comparison" was added
+Undo Redo : Comparaison de groupes : ajout de "Peptide Group Comparison"
+Summary   : Paramètres > Paramètres du document -- Comparaisons de groupes : ajout de "Peptide Group Comparison"
 All Info  :
-Group Comparison : "Peptide Group Comparison" was added
-Settings > Document Settings -- Group Comparisons : "Peptide Group Comparison" was added
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Control group annotation is "Cohort"
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Control group value is "Healthy"
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Value to compare against is "Diseased"
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Identity Annotation is "SubjectID"
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Normalization method is "Default Normalization Method"
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Summary method is "Sum of transition areas"
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Confidence level is "95"
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Protein scope is False
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Use zero for missing peaks is False
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Q-value cutoff is Missing
-Settings > Document Settings -- Group Comparisons > "Peptide Group Comparison" > Formatting rows is Empty
+Comparaison de groupes : ajout de "Peptide Group Comparison"
+Paramètres > Paramètres du document -- Comparaisons de groupes : ajout de "Peptide Group Comparison"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Annotation du groupe témoin : "Cohort"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Valeur du groupe témoin : "Healthy"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Valeur de comparaison : "Diseased"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Annotation d'identité : "SubjectID"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Méthode de normalisation : "Méthode de normalisation par défaut"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Méthode de synthèse : "Somme des aires des transitions"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Niveau de confiance : "95"
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Portée des protéines : False
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Utiliser zéro pour les pics manquants : False
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Seuil de valeur q : Manquants
+Paramètres > Paramètres du document -- Comparaisons de groupes > "Peptide Group Comparison" > Lignes de mise en forme : Vide
 
-Undo Redo : Reports changed
-Summary   : Settings > Document Settings > Reports changed
+Undo Redo : Rapports : modification
+Summary   : Paramètres > Paramètres du document > Rapports : modification
 All Info  :
-Reports changed
-Settings > Document Settings > Reports : "Peptide Areas" was added
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Peptide"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Protein"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Modified Sequence"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Standard Type"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Replicate"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Total Area"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Raw"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Strict"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Message"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "Normalized Area"
-Settings > Document Settings > Reports > "Peptide Areas" > Columns : contains "annotation_SubjectID"
-Settings > Document Settings > Reports > "Peptide Areas" > Filters : contains { Column = "Standard Type", Operation = "Is Blank", Value = Missing }
-Settings > Document Settings > Reports > "Peptide Areas" > Default Layout Name is Missing
-Settings > Document Settings > Reports : "Replicate Abundances" was added
-Settings > Document Settings > Reports > "Replicate Abundances" > Columns : contains "Protein"
-Settings > Document Settings > Reports > "Replicate Abundances" > Columns : contains "Peptide"
-Settings > Document Settings > Reports > "Replicate Abundances" > Columns : contains "Fold Change Result"
-Settings > Document Settings > Reports > "Replicate Abundances" > Columns : contains "Adjusted P-Value"
-Settings > Document Settings > Reports > "Replicate Abundances" > Columns : contains "Abundance"
-Settings > Document Settings > Reports > "Replicate Abundances" > Filters is Empty
-Settings > Document Settings > Reports > "Replicate Abundances" > Default Layout Name is Missing
+Rapports : modification
+Paramètres > Paramètres du document > Rapports : ajout de "Peptide Areas"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Peptide"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Protéine"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Séquence modifiée"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Type d'étalon"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Réplicat"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Aire totale"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Brut"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Strict"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Message"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "Aire normalisée"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Colonnes : contient "annotation_SubjectID"
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Filtres : contient { Colonne = "Type d'étalon", Opération = "Est vide", Valeur = Manquants }
+Paramètres > Paramètres du document > Rapports > "Peptide Areas" > Nom de la disposition par défaut : Manquants
+Paramètres > Paramètres du document > Rapports : ajout de "Replicate Abundances"
+Paramètres > Paramètres du document > Rapports > "Replicate Abundances" > Colonnes : contient "Protéine"
+Paramètres > Paramètres du document > Rapports > "Replicate Abundances" > Colonnes : contient "Peptide"
+Paramètres > Paramètres du document > Rapports > "Replicate Abundances" > Colonnes : contient "Résultat du fold change"
+Paramètres > Paramètres du document > Rapports > "Replicate Abundances" > Colonnes : contient "Valeur p ajustée"
+Paramètres > Paramètres du document > Rapports > "Replicate Abundances" > Colonnes : contient "Abondance"
+Paramètres > Paramètres du document > Rapports > "Replicate Abundances" > Filtres : Vide
+Paramètres > Paramètres du document > Rapports > "Replicate Abundances" > Nom de la disposition par défaut : Manquants
 

@@ -1,0 +1,344 @@
+Undo Redo : Se cambió Configuración de péptidos
+Summary   : Se cambió Configuración > Configuración de péptidos
+All Info  :
+Se cambió Configuración de péptidos
+Configuración > Configuración de péptidos > Proteoma de fondo se cambió de "None" a "TubercuList_v2-6"
+Configuración > Configuración de péptidos > Proteoma de fondo > Ruta de la base de datos del proteoma de fondo es "TubercuList_v2_6.protdb"
+Configuración > Configuración de péptidos -- Filtro > Excluir AA N-terminales se cambió de "25" a "0"
+Configuración > Configuración de péptidos -- Filtro > Longitud mín. se cambió de "8" a "7"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Mtb_proteome_library"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "Mtb_proteome_library" > Ruta es "Mtb_DirtyPeptides_QT_filtered_cons.sptxt"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminoácido es "K"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extremo es "C"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa monoisotópica es "8,014199"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa promedio es "7,941847"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(4) (C-term R)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Aminoácido es "R"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Extremo es "C"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masa monoisotópica es "10,008269"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > Masa promedio es "9,928665"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 13C es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(4) (C-term R)" > 15N es True
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión se cambió de "Ninguno" a "SCIEX"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "2", Pendiente = "0,049", Ordenada en el origen = "-1" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "3", Pendiente = "0,048", Ordenada en el origen = "-2" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "4", Pendiente = "0,05", Ordenada en el origen = "-2" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Tamaño de paso es "3"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Número de pasos es "3"
+Configuración > Configuración de transiciones -- Filtro > Cargas de precursores de péptidos se cambió de "2" a "2, 3"
+Configuración > Configuración de transiciones -- Filtro > Cargas de iones de péptidos se cambió de "1" a "1, 2"
+Configuración > Configuración de transiciones -- Filtro > Inicio de selección de iones producto se cambió de "m/z > precursor" a "ion 1"
+Configuración > Configuración de transiciones -- Filtro > Fin de selección de iones producto se cambió de "3 iones" a "último ion"
+Configuración > Configuración de transiciones -- Filtro > Iones especiales: se quitó todo
+Configuración > Configuración de transiciones -- Filtro > Ventana de exclusión de m/z del precursor se cambió de "0" a "5"
+Configuración > Configuración de transiciones -- Biblioteca > Tolerancia de coincidencia de iones se cambió de "0,5" m/z a "1" m/z
+Configuración > Configuración de transiciones -- Biblioteca > Iones producto se cambió de "3" a "5"
+Configuración > Configuración de transiciones -- Biblioteca > Selección se cambió de "De cargas y tipos de ion filtrados" a "De iones producto filtrados"
+Configuración > Configuración de transiciones -- Instrumento > m/z mín. se cambió de "50" a "300"
+Configuración > Configuración de transiciones -- Instrumento > m/z máx. se cambió de "1500" a "1250"
+
+Undo Redo : Se insertaron 30 péptidos
+Summary   : Se insertaron 30 péptidos
+All Info  :
+Se insertaron 30 péptidos
+Extra Info: Secuencia del péptido	Nombre de la proteína	Descripción de la proteína
+VTTSTGASYSYDR	Rv1812c_Rv1812c	
+VIGVPAMFAAGDVAAAR	Rv1812c_Rv1812c	
+ADLLAAAAPR	Rv1812c_Rv1812c	
+AIVHTAAELVDAR	Rv2027c_dosT	
+GVLGALIEEPKPIR	Rv2027c_dosT	
+SAIFDLHAGPSR	Rv2027c_dosT	
+EFPDVAVFSGGR	Rv0079_Rv0079	
+AQAATAGIDDLRPALIR	Rv0079_Rv0079	
+LTTPAEALVTR	Rv0079_Rv0079	
+GQGAVAGALLGSVSSSLVR	Rv1996_Rv1996	
+LNWAPIEWR	Rv1996_Rv1996	
+AVVNSGQAPVIVAR	Rv1996_Rv1996	
+ELVGVGLAR	Rv1738_Rv1738	
+NVPEIGDELSVAR	Rv1738_Rv1738	
+VSTHDIEAVTHQPAR	Rv1738_Rv1738	
+HLIDDALK	Rv2623_TB31.7	
+LLGSVSSGLLR	Rv2623_TB31.7	
+GGYAGMLVGSVGETVAQLAR	Rv2623_TB31.7	
+SEFAYGSFVR	Rv2031c_hspX	
+TVSLPVGADEDDIK	Rv2031c_hspX	
+GILTVSVAVSEGKPTEK	Rv2031c_hspX	
+GLAAGLDPNTATAGELAR	Rv2626c_hrp1	
+LVGIVTEADIAR	Rv2626c_hrp1	
+HLPEHAIVQFVK	Rv2626c_hrp1	
+GLGVIGLLIEDPKPLR	Rv3132c_devS	
+LSDVVDDLQDVIQEIR	Rv3132c_devS	
+TTIYDLHGASQGITR	Rv3132c_devS	
+VPAARPDVAVLDVR	Rv3133c_devR	
+LPDGNGIELC[+57]R	Rv3133c_devR	
+TLLGLLSEGLTNK	Rv3133c_devR	
+		
+
+Undo Redo : Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "3"
+Summary   : Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "3"
+All Info  :
+Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "3"
+Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió de "0" a "3"
+
+Undo Redo : Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "4"
+Summary   : Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "4"
+All Info  :
+Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "4"
+Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió de "0" a "4"
+
+Undo Redo : Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "5"
+Summary   : Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "5"
+All Info  :
+Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió a "5"
+Configuración > Configuración de transiciones -- Biblioteca > Mínimo de iones producto se cambió de "0" a "5"
+
+Undo Redo : Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Mtb_hDP_20140210"
+Summary   : Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Mtb_hDP_20140210"
+All Info  :
+Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Mtb_hDP_20140210"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas : se agregó "Mtb_hDP_20140210"
+Configuración > Configuración de péptidos -- Biblioteca > Bibliotecas > "Mtb_hDP_20140210" > Ruta es "Mtb_hDP_20140210.blib"
+
+Undo Redo : Se cambió Configuración de transiciones -- Predicción > Energía de colisión
+Summary   : Se cambió Configuración > Configuración de transiciones -- Predicción > Energía de colisión
+All Info  :
+Se cambió Configuración de transiciones -- Predicción > Energía de colisión
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Tamaño de paso se cambió de "3" a "2"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Número de pasos se cambió de "3" a "5"
+
+Undo Redo : Se importó una lista de transiciones del Portapapeles
+Summary   : Se importó una lista de transiciones del Portapapeles
+All Info  :
+Se importó una lista de transiciones del Portapapeles
+Extra Info: 143 transiciones agregadas
+Asociar proteínas habilitado
+Columnas identificadas como 'Nombre de la proteína';'Secuencia modificada del péptido';'m/z del precursor';'m/z del producto'
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1217,530841
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1116,483162
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	1029,451134
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	928,403455
+Rv1812c_Rv1812c	VTTSTGASYSYDR	709,327105	800,344878
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	740,392497
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	669,355383
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	497,306976
+Rv1812c_Rv1812c	VIGVPAMFAAGDVAAAR	813,439009	629,317831
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	679,412504
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	566,32844
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	424,254212
+Rv1812c_Rv1812c	ADLLAAAAPR	489,78395	353,217098
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	1092,567167
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	955,508255
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	854,460576
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	546,787221
+Rv2027c_dosT	AIVHTAAELVDAR	688,382017	427,733926
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	991,581026
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	878,496962
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	620,411776
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	673,407504
+Rv2027c_dosT	GVLGALIEEPKPIR	751,452443	616,865472
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	862,44051
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	497,270591
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	561,800132
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	505,2581
+Rv2027c_dosT	SAIFDLHAGPSR	427,558894	374,210421
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	1014,524239
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	703,376118
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	632,339005
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	533,270591
+Rv0079_Rv0079	EFPDVAVFSGGR	645,821261	507,765758
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	963,597345
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	848,570402
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	579,385226
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	482,30231
+Rv0079_Rv0079	AQAATAGIDDLRPALIR	881,495901	424,788839
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	866,496962
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	698,407084
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	569,364491
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	484,275958
+Rv0079_Rv0079	LTTPAEALVTR	591,341829	433,752119
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	1127,665818
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	1014,581754
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	901,49769
+Rv1996_Rv1996	GQGAVAGALLGSVSSSLVR	869,987909	658,375784
+Rv1996_Rv1996	LNWAPIEWR	597,818325	967,502382
+Rv1996_Rv1996	LNWAPIEWR	597,818325	781,423069
+Rv1996_Rv1996	LNWAPIEWR	597,818325	710,385955
+Rv1996_Rv1996	LNWAPIEWR	597,818325	371,206534
+Rv1996_Rv1996	LNWAPIEWR	597,818325	355,696615
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	1007,587174
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	920,555145
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	735,475104
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	664,43799
+Rv1996_Rv1996	AVVNSGQAPVIVAR	695,90566	660,387103
+Rv1738_Rv1738	ELVGVGLAR	462,281044	681,428154
+Rv1738_Rv1738	ELVGVGLAR	462,281044	582,35974
+Rv1738_Rv1738	ELVGVGLAR	462,281044	525,338276
+Rv1738_Rv1738	ELVGVGLAR	462,281044	426,269862
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	1195,619262
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	969,523905
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	856,439841
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	684,391434
+Rv1738_Rv1738	NVPEIGDELSVAR	704,86894	598,313269
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	719,382266
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	618,334588
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	481,275676
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	353,217098
+Rv1738_Rv1738	VSTHDIEAVTHQPAR	557,620993	623,824335
+Rv2623_TB31.7	HLIDDALK	466,768191	795,470195
+Rv2623_TB31.7	HLIDDALK	466,768191	682,386131
+Rv2623_TB31.7	HLIDDALK	466,768191	454,275124
+Rv2623_TB31.7	HLIDDALK	466,768191	339,248181
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	998,58684
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	885,502776
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	828,481312
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	741,449283
+Rv2623_TB31.7	LLGSVSSGLLR	556,33909	642,380869
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	1197,646145
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	954,524239
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	568,34409
+Rv2623_TB31.7	GGYAGMLVGSVGETVAQLAR	973,505609	497,306976
+Rv2031c_hspX	SEFAYGSFVR	586,784147	956,486397
+Rv2031c_hspX	SEFAYGSFVR	586,784147	809,417983
+Rv2031c_hspX	SEFAYGSFVR	586,784147	738,380869
+Rv2031c_hspX	SEFAYGSFVR	586,784147	575,317541
+Rv2031c_hspX	SEFAYGSFVR	586,784147	369,694073
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	1066,514244
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	870,393067
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	627,307546
+Rv2031c_hspX	TVSLPVGADEDDIK	733,876853	533,76076
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	883,461087
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	776,937245
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	720,395213
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	669,871373
+Rv2031c_hspX	GILTVSVAVSEGKPTEK	574,995764	620,337166
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	1225,604674
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	1110,577731
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	727,397248
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	369,248399
+Rv2626c_hrp1	GLAAGLDPNTATAGELAR	854,448617	555,792504
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	1054,576669
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	884,471141
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	785,402727
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	684,355049
+Rv2626c_hrp1	LVGIVTEADIAR	633,868211	555,312455
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	812,512
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	741,474886
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	628,390822
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	401,263831
+Rv2626c_hrp1	HLPEHAIVQFVK	475,941266	588,336772
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	977,565376
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	620,411776
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	395,264049
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	687,423154
+Rv3132c_devS	GLGVIGLLIEDPKPLR	567,349663	630,881122
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	1010,550454
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	882,491876
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	668,396519
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	555,312455
+Rv3132c_devS	LSDVVDDLQDVIQEIR	933,987772	877,44574
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	799,429611
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	720,877099
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	664,335067
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	525,289931
+Rv3132c_devS	TTIYDLHGASQGITR	548,28561	468,747899
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	993,56029
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	781,480583
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	682,41217
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	399,222578
+Rv3133c_devR	VPAARPDVAVLDVR	744,432041	694,897834
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	928,454445
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	757,390054
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	587,284526
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	458,241933
+Rv3133c_devR	LPDGNGIELC[+57_0]R	627,312746	570,770714
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	1152,671414
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	1039,58735
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	869,481822
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	756,397758
+Rv3133c_devR	TLLGLLSEGLTNK	683,905216	540,323136
+
+Undo Redo : Se importaron resultados de 4 archivos
+Summary   : Se importaron resultados de 4 archivos
+All Info  :
+Se importaron resultados de 4 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "CEO_1.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "CEO_2.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "CEO_3.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "CEO_4.wiff"
+Configuración de importación de resultados > Agregar una réplica nueva es True
+Configuración de importación de resultados > Nombre de réplica es "CEO"
+Configuración de importación de resultados > Optimización es "Energía de colisión"
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "CEO_1.wiff",
+    "CEO_2.wiff",
+    "CEO_3.wiff",
+    "CEO_4.wiff"
+],
+Agregar una réplica nueva = True,
+Nombre de réplica = "CEO",
+Optimización = "Energía de colisión",
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se importaron resultados de 2 archivos
+Summary   : Se importaron resultados de 2 archivos
+All Info  :
+Se importaron resultados de 2 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_plus10.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "CE_minus10.wiff"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "CE_plus10.wiff",
+    "CE_minus10.wiff"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se cambió Configuración de transiciones
+Summary   : Se cambió Configuración > Configuración de transiciones
+All Info  :
+Se cambió Configuración de transiciones
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión se cambió de "SCIEX" a "SRMcourse_20140211_Parameters_custom-CE-equation"
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "2", Pendiente = "0,0239", Ordenada en el origen = "9,2348" }
+Configuración > Configuración de transiciones -- Predicción > Energía de colisión > Parámetros de regresión : contiene { Carga = "3", Pendiente = "0,057", Ordenada en el origen = "-8,077" }
+Configuración > Configuración de transiciones -- Instrumento > Tolerancia de m/z del método se cambió de "0,055" a "0,01"
+
+Undo Redo : Se administraron los resultados
+Summary   : Se administraron los resultados
+All Info  :
+Se administraron los resultados
+Se quitaron todas las réplicas
+
+Undo Redo : Se importaron resultados de 5 archivos
+Summary   : Se importaron resultados de 5 archivos
+All Info  :
+Se importaron resultados de 5 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "unscheduled_dwell10ms.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "unscheduled_dwell20ms.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "unscheduled_dwell40ms.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "unscheduled_dwell60ms.wiff"
+Configuración de importación de resultados > Nombres de archivo : contiene "unscheduled_dwell100ms.wiff"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "unscheduled_dwell10ms.wiff",
+    "unscheduled_dwell20ms.wiff",
+    "unscheduled_dwell40ms.wiff",
+    "unscheduled_dwell60ms.wiff",
+    "unscheduled_dwell100ms.wiff"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+

@@ -1,0 +1,629 @@
+Undo Redo : Se importaron resultados de 24 archivos
+Summary   : Se importaron resultados de 24 archivos
+All Info  :
+Se importaron resultados de 24 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "D_103_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_103_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_103_REP3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_108_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_108_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_108_REP3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_138_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_138_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_138_REP3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_196_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_196_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "D_196_REP3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_146_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_146_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_146_REP3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_148_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_148_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_148_REP3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_159_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_159_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_159_REP3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_162_REP1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_162_REP2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "H_162_REP3.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "D_103_REP1.mzML",
+    "D_103_REP2.mzML",
+    "D_103_REP3.mzML",
+    "D_108_REP1.mzML",
+    "D_108_REP2.mzML",
+    "D_108_REP3.mzML",
+    "D_138_REP1.mzML",
+    "D_138_REP2.mzML",
+    "D_138_REP3.mzML",
+    "D_196_REP1.mzML",
+    "D_196_REP2.mzML",
+    "D_196_REP3.mzML",
+    "H_146_REP1.mzML",
+    "H_146_REP2.mzML",
+    "H_146_REP3.mzML",
+    "H_148_REP1.mzML",
+    "H_148_REP2.mzML",
+    "H_148_REP3.mzML",
+    "H_159_REP1.mzML",
+    "H_159_REP2.mzML",
+    "H_159_REP3.mzML",
+    "H_162_REP1.mzML",
+    "H_162_REP2.mzML",
+    "H_162_REP3.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se aplicó el pico NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ a todas las réplicas
+Summary   : Se aplicó el pico NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ a todas las réplicas
+All Info  :
+Se aplicó el pico NP_036629 > K.GILAADESVGSMAK.R [29, 42] > 674,8425++ a todas las réplicas
+
+Undo Redo : Se aplicó el pico NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ a todas las réplicas
+Summary   : Se aplicó el pico NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ a todas las réplicas
+All Info  :
+Se aplicó el pico NP_112646 > K.LNDGSQITFEK.C [244, 254] > 626,3144++ a todas las réplicas
+
+Undo Redo : Se aplicó el pico NP_036620 > DLTGFPQGADQR > 652,8151++ a las réplicas siguientes
+Summary   : Se aplicó el pico NP_036620 > DLTGFPQGADQR > 652,8151++ a las réplicas siguientes
+All Info  :
+Se aplicó el pico NP_036620 > DLTGFPQGADQR > 652,8151++ a las réplicas siguientes
+
+Undo Redo : Se aplicó el pico NP_445770 > GATYAFSGSHYWR > 751,8442++ a las réplicas siguientes
+Summary   : Se aplicó el pico NP_445770 > GATYAFSGSHYWR > 751,8442++ a las réplicas siguientes
+All Info  :
+Se aplicó el pico NP_445770 > GATYAFSGSHYWR > 751,8442++ a las réplicas siguientes
+
+Undo Redo : Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+Summary   : Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+All Info  :
+Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+
+Undo Redo : Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+Summary   : Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+All Info  :
+Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+
+Undo Redo : Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+Summary   : Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+All Info  :
+Se aplicó el pico NP_037030 > R.LGGEEVSVACK.L [238, 248] > 574,7844++ a todas las réplicas
+
+Undo Redo : Se eliminó la diana NP_036629 > K.GILAADESVGSMAK.R [29, 42]
+Summary   : Se eliminó la diana NP_036629 > K.GILAADESVGSMAK.R [29, 42]
+All Info  :
+Se eliminó la diana NP_036629 > K.GILAADESVGSMAK.R [29, 42]
+
+Undo Redo : Se cambiaron los límites del pico de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Summary   : Se cambiaron los límites del pico de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+All Info  :
+Se cambiaron los límites del pico de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Se cambió el tiempo inicial de todos los picos de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ en "D_103_REP3" de 30,50 a 30,11
+Se cambió el tiempo final de todos los picos de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ en "D_103_REP3" de 31,10 a 30,43
+
+Undo Redo : Se cambiaron los límites del pico de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Summary   : Se cambiaron los límites del pico de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+All Info  :
+Se cambiaron los límites del pico de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++
+Se cambió el tiempo inicial de todos los picos de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ en "D_108_REP2" de 33,47 a 30,11
+Se cambió el tiempo final de todos los picos de NP_036629 > R.CSLPRPWALTFSYGR.A [290, 304] > 905,9565++ en "D_108_REP2" de 33,87 a 30,50
+
+Undo Redo : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "D_103_REP3"
+Summary   : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "D_103_REP3"
+All Info  :
+Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "D_103_REP3"
+
+Undo Redo : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "D_108_REP2"
+Summary   : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "D_108_REP2"
+All Info  :
+Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "D_108_REP2"
+
+Undo Redo : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "H_159_REP2"
+Summary   : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "H_159_REP2"
+All Info  :
+Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "H_159_REP2"
+
+Undo Redo : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "H_162_REP3"
+Summary   : Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "H_162_REP3"
+All Info  :
+Se quitaron todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en la réplica "H_162_REP3"
+
+Undo Redo : Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Summary   : Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+All Info  :
+Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Se cambió el tiempo inicial de todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en "H_148_REP2" de 33,48 a 31,93
+Se cambió el tiempo final de todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en "H_148_REP2" de 34,29 a 32,20
+
+Undo Redo : Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Summary   : Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+All Info  :
+Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Se cambió el tiempo inicial de todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en "H_159_REP3" de 33,63 a 31,93
+Se cambió el tiempo final de todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en "H_159_REP3" de 34,59 a 32,21
+
+Undo Redo : Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Summary   : Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+All Info  :
+Se cambiaron los límites del pico de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++
+Se cambió el tiempo inicial de todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en "H_162_REP2" de 33,72 a 31,90
+Se cambió el tiempo final de todos los picos de NP_602308 > R.GSYNLQDLLAQAK.L [379, 391] > 710,8752++ en "H_162_REP2" de 34,79 a 32,21
+
+Undo Redo : Se eliminó la diana NP_001012027 > R.DIPVNPMCIYR.S [47, 57]
+Summary   : Se eliminó la diana NP_001012027 > R.DIPVNPMCIYR.S [47, 57]
+All Info  :
+Se eliminó la diana NP_001012027 > R.DIPVNPMCIYR.S [47, 57]
+
+Undo Redo : Se cambiaron los límites del pico de NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++
+Summary   : Se cambiaron los límites del pico de NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++
+All Info  :
+Se cambiaron los límites del pico de NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++
+Se cambió el tiempo inicial de todos los picos de NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ en "D_108_REP2" de 27,79 a 26,86
+Se cambió el tiempo final de todos los picos de NP_036870 > K.DFATVYVDAVK.D [36, 46] > 614,3164++ en "D_108_REP2" de 28,72 a 27,40
+
+Undo Redo : Se eliminó la diana NP_036870 > K.FGLYSDQMR.E [182, 190]
+Summary   : Se eliminó la diana NP_036870 > K.FGLYSDQMR.E [182, 190]
+All Info  :
+Se eliminó la diana NP_036870 > K.FGLYSDQMR.E [182, 190]
+
+Undo Redo : Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Summary   : Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió a True
+All Info  :
+Configuración de transiciones -- Integración > Integrar todo se cambió a True
+Configuración > Configuración de transiciones -- Integración > Integrar todo se cambió de False a True
+
+Undo Redo : Se eliminó la diana NP_001033064 > GMYESLPVVAVK
+Summary   : Se eliminó la diana NP_001033064 > GMYESLPVVAVK
+All Info  :
+Se eliminó la diana NP_001033064 > GMYESLPVVAVK
+
+Undo Redo : Anotación : se agregó "SubjectId"
+Summary   : Configuración > Configuración del documento -- Anotaciones : se agregó "SubjectId"
+All Info  :
+Anotación : se agregó "SubjectId"
+Configuración > Configuración del documento -- Anotaciones : se agregó "SubjectId"
+Configuración > Configuración del documento -- Anotaciones > "SubjectId" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "SubjectId" > Tipo es "Texto"
+
+Undo Redo : Se cambió Anotaciones
+Summary   : Se cambió Configuración > Configuración del documento -- Anotaciones
+All Info  :
+Se cambió Anotaciones
+Configuración > Configuración del documento -- Anotaciones : se agregó "BioReplicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "BioReplicate" > Tipo es "Texto"
+Configuración > Configuración del documento -- Anotaciones : se agregó "Condition"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Se aplica a es "replicate"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Tipo es "Lista de valores"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "Healthy"
+Configuración > Configuración del documento -- Anotaciones > "Condition" > Valores : contiene "Diseased"
+
+Undo Redo : Se pegaron 72 valores en la cuadrícula de documento
+Summary   : Se pegaron 72 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 72 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Réplicas"
+Se estableció SubjectId de D_103_REP1 en "D102"
+Se estableció BioReplicate de D_103_REP1 en "102"
+Se estableció Condition de D_103_REP1 en "Diseased"
+Se estableció SubjectId de D_103_REP2 en "D102"
+Se estableció BioReplicate de D_103_REP2 en "102"
+Se estableció Condition de D_103_REP2 en "Diseased"
+Se estableció SubjectId de D_103_REP3 en "D102"
+Se estableció BioReplicate de D_103_REP3 en "102"
+Se estableció Condition de D_103_REP3 en "Diseased"
+Se estableció SubjectId de D_108_REP1 en "D103"
+Se estableció BioReplicate de D_108_REP1 en "103"
+Se estableció Condition de D_108_REP1 en "Diseased"
+Se estableció SubjectId de D_108_REP2 en "D103"
+Se estableció BioReplicate de D_108_REP2 en "103"
+Se estableció Condition de D_108_REP2 en "Diseased"
+Se estableció SubjectId de D_108_REP3 en "D103"
+Se estableció BioReplicate de D_108_REP3 en "103"
+Se estableció Condition de D_108_REP3 en "Diseased"
+Se estableció SubjectId de D_138_REP1 en "D108"
+Se estableció BioReplicate de D_138_REP1 en "108"
+Se estableció Condition de D_138_REP1 en "Diseased"
+Se estableció SubjectId de D_138_REP2 en "D108"
+Se estableció BioReplicate de D_138_REP2 en "108"
+Se estableció Condition de D_138_REP2 en "Diseased"
+Se estableció SubjectId de D_138_REP3 en "D108"
+Se estableció BioReplicate de D_138_REP3 en "108"
+Se estableció Condition de D_138_REP3 en "Diseased"
+Se estableció SubjectId de D_196_REP1 en "D138"
+Se estableció BioReplicate de D_196_REP1 en "138"
+Se estableció Condition de D_196_REP1 en "Diseased"
+Se estableció SubjectId de D_196_REP2 en "D138"
+Se estableció BioReplicate de D_196_REP2 en "138"
+Se estableció Condition de D_196_REP2 en "Diseased"
+Se estableció SubjectId de D_196_REP3 en "D138"
+Se estableció BioReplicate de D_196_REP3 en "138"
+Se estableció Condition de D_196_REP3 en "Diseased"
+Se estableció SubjectId de H_146_REP1 en "D154"
+Se estableció BioReplicate de H_146_REP1 en "154"
+Se estableció Condition de H_146_REP1 en "Diseased"
+Se estableció SubjectId de H_146_REP2 en "D154"
+Se estableció BioReplicate de H_146_REP2 en "154"
+Se estableció Condition de H_146_REP2 en "Diseased"
+Se estableció SubjectId de H_146_REP3 en "D154"
+Se estableció BioReplicate de H_146_REP3 en "154"
+Se estableció Condition de H_146_REP3 en "Diseased"
+Se estableció SubjectId de H_148_REP1 en "D172"
+Se estableció BioReplicate de H_148_REP1 en "172"
+Se estableció Condition de H_148_REP1 en "Diseased"
+Se estableció SubjectId de H_148_REP2 en "D172"
+Se estableció BioReplicate de H_148_REP2 en "172"
+Se estableció Condition de H_148_REP2 en "Diseased"
+Se estableció SubjectId de H_148_REP3 en "D172"
+Se estableció BioReplicate de H_148_REP3 en "172"
+Se estableció Condition de H_148_REP3 en "Diseased"
+Se estableció SubjectId de H_159_REP1 en "D196"
+Se estableció BioReplicate de H_159_REP1 en "196"
+Se estableció Condition de H_159_REP1 en "Diseased"
+Se estableció SubjectId de H_159_REP2 en "D196"
+Se estableció BioReplicate de H_159_REP2 en "196"
+Se estableció Condition de H_159_REP2 en "Diseased"
+Se estableció SubjectId de H_159_REP3 en "D196"
+Se estableció BioReplicate de H_159_REP3 en "196"
+Se estableció Condition de H_159_REP3 en "Diseased"
+Se estableció SubjectId de H_162_REP1 en "H146"
+Se estableció BioReplicate de H_162_REP1 en "146"
+Se estableció Condition de H_162_REP1 en "Healthy"
+Se estableció SubjectId de H_162_REP2 en "H146"
+Se estableció BioReplicate de H_162_REP2 en "146"
+Se estableció Condition de H_162_REP2 en "Healthy"
+Se estableció SubjectId de H_162_REP3 en "H146"
+Se estableció BioReplicate de H_162_REP3 en "146"
+Se estableció Condition de H_162_REP3 en "Healthy"
+Extra Info: D102	102	Diseased
+D102	102	Diseased
+D102	102	Diseased
+D103	103	Diseased
+D103	103	Diseased
+D103	103	Diseased
+D108	108	Diseased
+D108	108	Diseased
+D108	108	Diseased
+D138	138	Diseased
+D138	138	Diseased
+D138	138	Diseased
+D154	154	Diseased
+D154	154	Diseased
+D154	154	Diseased
+D172	172	Diseased
+D172	172	Diseased
+D172	172	Diseased
+D196	196	Diseased
+D196	196	Diseased
+D196	196	Diseased
+H146	146	Healthy
+H146	146	Healthy
+H146	146	Healthy
+
+Nombre del informe = "Réplicas"
+
+Undo Redo : Anotación : se agregó "MissingData"
+Summary   : Configuración > Configuración del documento -- Anotaciones : se agregó "MissingData"
+All Info  :
+Anotación : se agregó "MissingData"
+Configuración > Configuración del documento -- Anotaciones : se agregó "MissingData"
+Configuración > Configuración del documento -- Anotaciones > "MissingData" > Se aplica a es "peptide"
+Configuración > Configuración del documento -- Anotaciones > "MissingData" > Tipo es "True/False"
+
+Undo Redo : Se estableció MissingData de DFATVYVDAVK en True
+Summary   : Se estableció MissingData de DFATVYVDAVK en True
+All Info  :
+Se estableció MissingData de DFATVYVDAVK en True
+
+Undo Redo : Se pegaron 89 valores en la cuadrícula de documento
+Summary   : Se pegaron 89 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 89 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Truncated Precursors"
+Cuadrícula de documento > Configuración de columnas > Ordenaciones de columna : contiene { Columna = "Recuento de truncados", Dirección = "Descendente" }
+Se estableció MissingData de DFATVYVDAVK en True
+Se estableció MissingData de DFATVYVDAVK en True
+Se estableció MissingData de DFATVYVDAVK en True
+Se estableció MissingData de DFATVYVDAVK en True
+Se estableció MissingData de DFATVYVDAVK en True
+Se estableció MissingData de DYVSQFESSTLGK en True
+Se estableció MissingData de DYVSQFESSTLGK en True
+Se estableció MissingData de DYVSQFESSTLGK en True
+Se estableció MissingData de C[+57.021464]SLPRPWALTFSYGR en True
+Se estableció MissingData de C[+57.021464]SLPRPWALTFSYGR en True
+Se estableció MissingData de C[+57.021464]SLPRPWALTFSYGR en True
+Se estableció MissingData de TGTNLMDFLSR en True
+Se estableció MissingData de TGTNLMDFLSR en True
+Se estableció MissingData de TGTNLMDFLSR en True
+Se estableció MissingData de ASGIIDTLFQDR en True
+Se estableció MissingData de ASGIIDTLFQDR en True
+Se estableció MissingData de SDFQVPC[+57.021464]QYSQQLK en True
+Se estableció MissingData de STAEPDDSHALYAK en True
+Se estableció MissingData de STAEPDDSHALYAK en True
+Se estableció MissingData de FAEDHFAHEATK en True
+Se estableció MissingData de TLNSINIAVFSK en True
+Se estableció MissingData de TLNSINIAVFSK en True
+Se estableció MissingData de C[+57.021464]SLPRPWALTFSYGR en True
+Se estableció MissingData de GSYNLQDLLAQAK en True
+Se estableció MissingData de GSYNLQDLLAQAK en True
+Se estableció MissingData de GSYNLQDLLAQAK en True
+Se estableció MissingData de TGTNLMDFLSR en True
+Se estableció MissingData de GTITSIAALDDPK en True
+Se estableció MissingData de SLLNSLEEAK en True
+Se estableció MissingData de VFWIEVALFWR en True
+Se estableció MissingData de VFWIEVALFWR en True
+Se estableció MissingData de SDFQVPC[+57.021464]QYSQQLK en True
+Se estableció MissingData de STAEPDDSHALYAK en True
+Se estableció MissingData de AGSWQITMK en True
+Se estableció MissingData de DLTGFPQGADQR en True
+Se estableció MissingData de DLTGFPQGADQR en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de GTITSIAALDDPK en True
+Se estableció MissingData de IFPENNIK en True
+Se estableció MissingData de C[+57.021464]IVDGDDR en True
+Se estableció MissingData de STAEPDDSHALYAK en True
+Se estableció MissingData de GSYNLQDLLAQAK en True
+Se estableció MissingData de LNDGSQITFEK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de IFPENNIK en True
+Se estableció MissingData de C[+57.021464]IVDGDDR en True
+Se estableció MissingData de ALIHC[+57.021464]LHMS en True
+Se estableció MissingData de C[+57.021464]SLPRPWALTFSYGR en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de GTITSIAALDDPK en True
+Se estableció MissingData de HTNNGMIC[+57.021464]LTSLLR en True
+Se estableció MissingData de ENSSNILDNLLSR en True
+Se estableció MissingData de TAC[+57.021464]VLPAPAGPSQGK en True
+Se estableció MissingData de AGDQILAINEINVK en True
+Se estableció MissingData de AFMDC[+57.021464]C[+57.021464]NYITK en True
+Se estableció MissingData de C[+57.021464]SLPRPWALTFSYGR en True
+Se estableció MissingData de C[+57.021464]SLPRPWALTFSYGR en True
+Se estableció MissingData de GSYNLQDLLAQAK en True
+Se estableció MissingData de DFATVYVDAVK en True
+Se estableció MissingData de TGTNLMDFLSR en True
+Se estableció MissingData de LNDGSQITFEK en True
+Se estableció MissingData de LNDGSQITFEK en True
+Se estableció MissingData de LNDGSQITFEK en True
+Se estableció MissingData de ATAQDNPK en True
+Se estableció MissingData de GTITSIAALDDPK en True
+Se estableció MissingData de GTITSIAALDDPK en True
+Se estableció MissingData de HTNNGMIC[+57.021464]LTSLLR en True
+Se estableció MissingData de VFWIEVALFWR en True
+Se estableció MissingData de SDFQVPC[+57.021464]QYSQQLK en True
+Se estableció MissingData de SDFQVPC[+57.021464]QYSQQLK en True
+Se estableció MissingData de ALIHC[+57.021464]LHMS en True
+Se estableció MissingData de ALIHC[+57.021464]LHMS en True
+Se estableció MissingData de ALIHC[+57.021464]LHMS en True
+Se estableció MissingData de VLMSLLNLAR en True
+Se estableció MissingData de LTTDHTPER en True
+Se estableció MissingData de AFGMQNLFGPHR en True
+Se estableció MissingData de YGLDLGSLLVR en True
+Se estableció MissingData de AGSWQITMK en True
+Se estableció MissingData de HGLLESAVLAR en True
+Se estableció MissingData de HGLLESAVLAR en True
+Se estableció MissingData de HGLLESAVLAR en True
+Se estableció MissingData de WTNPDGTTSK en True
+Se estableció MissingData de TYIWQIPER en True
+Extra Info: TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+TRUE
+
+Nombre del informe = "Truncated Precursors",
+Configuración de columnas = 
+{
+    Ordenaciones de columna = 
+    [
+        {
+            Columna = "Recuento de truncados",
+            Dirección = "Descendente"
+        }
+    ]
+}
+
+Undo Redo : Se estableció MissingData de TLNSINIAVFSK en False
+Summary   : Se estableció MissingData de TLNSINIAVFSK en False
+All Info  :
+Se estableció MissingData de TLNSINIAVFSK en False
+
+Undo Redo : Se estableció MissingData de IFSQQADLSR en False
+Summary   : Se estableció MissingData de IFSQQADLSR en False
+All Info  :
+Se estableció MissingData de IFSQQADLSR en False
+
+Undo Redo : Se estableció MissingData de TLNSINIAVFSK en True
+Summary   : Se estableció MissingData de TLNSINIAVFSK en True
+All Info  :
+Se estableció MissingData de TLNSINIAVFSK en True
+
+Undo Redo : Se estableció MissingData de IFSQQADLSR en True
+Summary   : Se estableció MissingData de IFSQQADLSR en True
+All Info  :
+Se estableció MissingData de IFSQQADLSR en True
+
+Undo Redo : Comparación de grupos : se agregó "Healthy v. Diseased"
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "Healthy v. Diseased"
+All Info  :
+Comparación de grupos : se agregó "Healthy v. Diseased"
+Configuración > Configuración del documento -- Comparaciones de grupos : se agregó "Healthy v. Diseased"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Anotación del grupo de control es "Condition"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Valor del grupo de control es "Healthy"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Valor con el que comparar es "Diseased"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Anotación de identidad es "SubjectId"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Método de normalización es "Relación con los estándares globales"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Método de resumen es "Suma de las áreas de las transiciones"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Nivel de confianza es "99"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Ámbito de proteína es True
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Usar cero para los picos ausentes es False
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Valor de corte del valor q es Faltante
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Filas de formato es Vacío
+
+Undo Redo : Comparación de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió a Faltante
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió a Faltante
+All Info  :
+Comparación de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió a Faltante
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió de "SubjectId" a Faltante
+
+Undo Redo : Comparación de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió a "SubjectId"
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió a "SubjectId"
+All Info  :
+Comparación de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió a "SubjectId"
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Anotación de identidad se cambió de Faltante a "SubjectId"
+
+Undo Redo : Comparación de grupos > "Healthy v. Diseased" > Ámbito de proteína se cambió a False
+Summary   : Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Ámbito de proteína se cambió a False
+All Info  :
+Comparación de grupos > "Healthy v. Diseased" > Ámbito de proteína se cambió a False
+Configuración > Configuración del documento -- Comparaciones de grupos > "Healthy v. Diseased" > Ámbito de proteína se cambió de True a False
+
+Undo Redo : Se eliminaron 51 dianas
+Summary   : Se eliminaron 51 dianas
+All Info  :
+Se eliminaron 51 dianas
+Dianas : se quitó NP_036629
+Dianas : se quitó NP_037030
+Dianas : se quitó NP_602308
+Dianas : se quitó NP_001012027
+Dianas > NP_036870 : se quitó K.DFATVYVDAVK.D [36, 46]
+Dianas : se quitó NP_037244
+Dianas : se quitó NP_001010968
+Dianas > NP_444180 : se quitó K.SLLNSLEEAK.K [68, 77]
+Dianas : se quitó NP_872279
+Dianas > NP_001121161 : se quitó R.HTNNGMICLTSLLR.I [280, 293]
+Dianas > NP_001121161 : se quitó K.YDCVAMNHHGVIR.H [306, 318]
+Dianas > NP_058716 : se quitó K.SFSCEVEILEGDK.V [170, 182]
+Dianas > NP_036745 : se quitó K.ENSSNILDNLLSR.M [803, 815]
+Dianas : se quitó NP_446290
+Dianas : se quitó NP_037001
+Dianas > NP_150641 : se quitó R.LTHGDFTWTTK.K [91, 101]
+Dianas : se quitó NP_001101333
+Dianas > NP_062212 : se quitó K.YGLDLGSLLVR.L [1067, 1077]
+Dianas : se quitó NP_036774
+Dianas > NP_001011908 : se quitó R.FAEDHFAHEATK.T [117, 128]
+Dianas > NP_001011908 : se quitó R.DVNEAIQWMEEK.E [270, 281]
+Dianas > NP_001011908 : se quitó K.HQLLEAEMLAR.E [1648, 1658]
+Dianas : se quitó NP_758823
+Dianas > NP_036620 : se quitó DLTGFPQGADQR
+Dianas : se quitó NP_036869
+Dianas > NP_620183 : se quitó ELEEQLGPVAEETR
+Dianas > NP_620183 : se quitó LQAEIFQAR
+Dianas > XP_001066264 : se quitó HFLIETGPK
+Dianas > XP_001066264 : se quitó WTNPDGTTSK
+Dianas : se quitó XP_001068814
+Dianas > NP_036664 : se quitó ENEGTYYGPDGR
+Dianas > NP_075213 : se quitó ENLSPPLGECLLER
+Dianas > NP_058690 : se quitó AFMDCCNYITK
+Dianas : se quitó NP_113692
+Dianas : se quitó NP_001008724
+Dianas : se quitó NP_036691
+Dianas : se quitó NP_062016
+Dianas : se quitó NP_445770
+Dianas : se quitó XP_001057320
+Dianas : se quitó NP_001013967
+Dianas > NP_001007697 : se quitó NLGVVVAPHALR
+Dianas > NP_665722 : se quitó AEQGAYLGPLPYK
+Dianas > NP_665722 : se quitó TVSWAVTPK
+Dianas > NP_665722 : se quitó AISYLISGYQR
+Dianas : se quitó XP_001067936
+Dianas : se quitó NP_001033064
+Dianas : se quitó NP_872280
+Dianas : se quitó NP_036789
+Dianas : se quitó XP_216782
+Dianas > S : se quitó HLNGFSVPR
+Dianas > S : se quitó AFGLSSPR
+

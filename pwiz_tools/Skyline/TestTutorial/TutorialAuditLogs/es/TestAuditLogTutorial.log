@@ -1,0 +1,139 @@
+Undo Redo : Se cambió Configuración de transiciones -- Filtro
+Summary   : Se cambió Configuración > Configuración de transiciones -- Filtro
+All Info  :
+Se cambió Configuración de transiciones -- Filtro
+Configuración > Configuración de transiciones -- Filtro > Inicio de selección de iones producto se cambió de "m/z > precursor" a "ion 3"
+Configuración > Configuración de transiciones -- Filtro > Fin de selección de iones producto se cambió de "3 iones" a "último ion - 1"
+
+Undo Redo : Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Summary   : Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+All Info  :
+Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" : se agregó "Label:13C(6)15N(2) (C-term K)"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Aminoácido es "K"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Extremo es "C"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa monoisotópica es "8,014199"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > Masa promedio es "7,941847"
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 13C es True
+Configuración > Configuración de péptidos -- Modificaciones > Modificaciones isotópicas > "heavy" > "Label:13C(6)15N(2) (C-term K)" > 15N es True
+
+Undo Redo : Se insertó el péptido IEAIPQIDK
+Summary   : Se insertó el péptido IEAIPQIDK
+All Info  :
+Se insertó el péptido IEAIPQIDK
+Extra Info: Secuencia del péptido	Nombre de la proteína	Descripción de la proteína
+IEAIPQIDK	GST-tag	
+		
+
+Undo Redo : Se importaron resultados de 9 archivos
+Summary   : Se importaron resultados de 9 archivos
+All Info  :
+Se importaron resultados de 9 archivos
+Configuración de importación de resultados > Nombres de archivo : contiene "FOXN1-GST.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_1.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_2.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_3.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_4.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_5.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_6.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_7.mzML"
+Configuración de importación de resultados > Nombres de archivo : contiene "Standard_8.mzML"
+Configuración de importación de resultados > Agregar réplicas de una sola inyección en archivos es True
+Configuración de importación de resultados > Archivos para importar simultáneamente es "Muchos"
+Extra Info: Nombres de archivo = 
+[
+    "FOXN1-GST.mzML",
+    "Standard_1.mzML",
+    "Standard_2.mzML",
+    "Standard_3.mzML",
+    "Standard_4.mzML",
+    "Standard_5.mzML",
+    "Standard_6.mzML",
+    "Standard_7.mzML",
+    "Standard_8.mzML"
+],
+Agregar réplicas de una sola inyección en archivos = True,
+Archivos para importar simultáneamente = "Muchos"
+
+Undo Redo : Se cambió Configuración de péptidos -- Cuantificación
+Summary   : Se cambió Configuración > Configuración de péptidos -- Cuantificación
+All Info  :
+Se cambió Configuración de péptidos -- Cuantificación
+Configuración > Configuración de péptidos -- Cuantificación > Ajuste de regresión se cambió de "Ninguno" a "Lineal"
+Configuración > Configuración de péptidos -- Cuantificación > Método de normalización se cambió de "Ninguno" a "Relación con pesado"
+Configuración > Configuración de péptidos -- Cuantificación > Unidades se cambió de Faltante a "fmol/ul"
+
+Undo Redo : Se pegaron 16 valores en la cuadrícula de documento
+Summary   : Se pegaron 16 valores en la cuadrícula de documento
+All Info  :
+Se pegaron 16 valores en la cuadrícula de documento
+Cuadrícula de documento > Nombre del informe es "Réplicas"
+Se estableció Tipo de muestra de Standard_1 en "Estándar"
+Se estableció Concentración del analito de Standard_1 en "40"
+Se estableció Tipo de muestra de Standard_2 en "Estándar"
+Se estableció Concentración del analito de Standard_2 en "12,5"
+Se estableció Tipo de muestra de Standard_3 en "Estándar"
+Se estableció Concentración del analito de Standard_3 en "5"
+Se estableció Tipo de muestra de Standard_4 en "Estándar"
+Se estableció Concentración del analito de Standard_4 en "2,5"
+Se estableció Tipo de muestra de Standard_5 en "Estándar"
+Se estableció Concentración del analito de Standard_5 en "1"
+Se estableció Tipo de muestra de Standard_6 en "Estándar"
+Se estableció Concentración del analito de Standard_6 en "0,5"
+Se estableció Tipo de muestra de Standard_7 en "Estándar"
+Se estableció Concentración del analito de Standard_7 en "0,25"
+Se estableció Tipo de muestra de Standard_8 en "Estándar"
+Se estableció Concentración del analito de Standard_8 en "0,1"
+Extra Info: Estándar	40
+Estándar	12,5
+Estándar	5
+Estándar	2,5
+Estándar	1
+Estándar	0,5
+Estándar	0,25
+Estándar	0,1
+
+Nombre del informe = "Réplicas"
+
+Undo Redo : Se cambiaron los límites del pico de GST-tag > IEAIPQIDK > 517,8022++ (heavy)
+Summary   : Se cambiaron los límites del pico de GST-tag > IEAIPQIDK > 517,8022++ (heavy)
+All Info  :
+Se cambiaron los límites del pico de GST-tag > IEAIPQIDK > 517,8022++ (heavy)
+Se cambió el tiempo inicial de todos los picos de GST-tag > IEAIPQIDK > 517,8022++ (heavy) en "FOXN1-GST" de 20,54 a 20,64
+Se cambió el tiempo final de todos los picos de GST-tag > IEAIPQIDK > 517,8022++ (heavy) en "FOXN1-GST" de 21,08 a 21,15
+
+Reason Changed: Se cambiaron los límites del pico de GST-tag > IEAIPQIDK > 517,8022++ (heavy) 
+Reason: '' to 'Changed peak integration as instructed by the tutorial'
+
+Undo Redo : Excluyendo el péptido IEAIPQIDK de la réplica Standard_5 de la curva de calibración
+Summary   : Excluyendo el péptido IEAIPQIDK de la réplica Standard_5 de la curva de calibración
+All Info  :
+Excluyendo el péptido IEAIPQIDK de la réplica Standard_5 de la curva de calibración
+
+Undo Redo : Excluyendo el péptido IEAIPQIDK de la réplica Standard_6 de la curva de calibración
+Summary   : Excluyendo el péptido IEAIPQIDK de la réplica Standard_6 de la curva de calibración
+All Info  :
+Excluyendo el péptido IEAIPQIDK de la réplica Standard_6 de la curva de calibración
+
+Undo Redo : Excluyendo el péptido IEAIPQIDK de la réplica Standard_7 de la curva de calibración
+Summary   : Excluyendo el péptido IEAIPQIDK de la réplica Standard_7 de la curva de calibración
+All Info  :
+Excluyendo el péptido IEAIPQIDK de la réplica Standard_7 de la curva de calibración
+
+Undo Redo : Excluyendo el péptido IEAIPQIDK de la réplica Standard_8 de la curva de calibración
+Summary   : Excluyendo el péptido IEAIPQIDK de la réplica Standard_8 de la curva de calibración
+All Info  :
+Excluyendo el péptido IEAIPQIDK de la réplica Standard_8 de la curva de calibración
+
+Reason Changed: Excluyendo el péptido IEAIPQIDK de la réplica Standard_8 de la curva de calibración 
+Reason: '' to 'Excluded standard below LOD'
+
+Reason Changed: Excluyendo el péptido IEAIPQIDK de la réplica Standard_7 de la curva de calibración 
+Reason: '' to 'Excluded standard below LOD'
+
+Reason Changed: Excluyendo el péptido IEAIPQIDK de la réplica Standard_6 de la curva de calibración 
+Reason: '' to 'Excluded standard below LOD'
+
+Reason Changed: Excluyendo el péptido IEAIPQIDK de la réplica Standard_5 de la curva de calibración 
+Reason: '' to 'Excluded standard below LOD'
+

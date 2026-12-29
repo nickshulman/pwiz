@@ -19,7 +19,6 @@
 
 using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Windows.Forms;
 using pwiz.Common.DataBinding;
 using pwiz.Common.DataBinding.Controls;
@@ -80,7 +79,8 @@ namespace pwiz.Skyline.Controls.Lists
                 return null;
             }
             ListItemId? listItemId = null;
-            SkylineDataSchema.ModifyDocument(EditDescription.Message(ListRef.PROTOTYPE.ChangeName(ListName), string.Format(ListsResources.ListViewContext_CommitAddNew_Add_new_item_to_list___0__, ListName)), doc =>
+            SkylineDataSchema.ModifyDocument(EditDescription.Message(ListRef.PROTOTYPE.ChangeName(ListName), ListsResources.ResourceManager,
+                nameof(ListsResources.ListViewContext_CommitAddNew_Add_new_item_to_list___0__), ListName), doc =>
             {
                 var listData = doc.Settings.DataSettings.FindList(ListName);
                 ListItemId newItemId;
@@ -186,24 +186,8 @@ namespace pwiz.Skyline.Controls.Lists
             {
                 return listIds;
             }
-            var bindingSource = dataGridView.DataSource as BindingListSource;
-            if (bindingSource == null)
+            foreach (var rowItem in dataGridView.GetSelectedRowItems())
             {
-                return listIds;
-            }
-            var selectedRows = dataGridView.SelectedRows.Cast<DataGridViewRow>()
-                .Where(row=>!row.IsNewRow)
-                .Select(row => (RowItem)bindingSource[row.Index]).ToArray();
-            if (!selectedRows.Any())
-            {
-                selectedRows = new[] { bindingSource.Current as RowItem };
-            }
-            foreach (var rowItem in selectedRows)
-            {
-                if (rowItem == null)
-                {
-                    continue;
-                }
                 var listItem = rowItem.Value as ListItem;
                 if (listItem == null)
                 {

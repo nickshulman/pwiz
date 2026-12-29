@@ -71,7 +71,7 @@ namespace pwiz.Common.DataBinding.Controls
         }
 
         /// <summary>
-        /// The row items of the selected rows, or of the current row when no row is selected.
+        /// The row items of the selected rows from top to bottom, or of the current row when no row is selected.
         /// </summary>
         public IEnumerable<RowItem> GetSelectedRowItems()
         {
@@ -81,19 +81,27 @@ namespace pwiz.Common.DataBinding.Controls
                 return Array.Empty<RowItem>();
             }
 
-            if (SelectedRows.Count == 0)
+            return GetSelectedRowIndexes().Select(rowIndex => (RowItem) bindingSource[rowIndex])
+                .DefaultIfEmpty(bindingSource.Current as RowItem)
+                .Where(rowItem => rowItem != null);
+        }
+
+        /// <summary>
+        /// The indexes of the selected rows from top to bottom, not including the row for adding new records.
+        /// <see cref="DataGridView.SelectedRows"/> gives every selected row its own row object and cells,
+        /// which takes seconds when tens of thousands of rows are selected and slows garbage collection
+        /// from then on. This leaves the rows shared.
+        /// </summary>
+        private IEnumerable<int> GetSelectedRowIndexes()
+        {
+            const DataGridViewElementStates selected = DataGridViewElementStates.Selected;
+            for (int rowIndex = Rows.GetFirstRow(selected); rowIndex >= 0; rowIndex = Rows.GetNextRow(rowIndex, selected))
             {
-                var currentRow = bindingSource.Current as RowItem;
-                if (currentRow == null)
+                if (rowIndex != NewRowIndex)
                 {
-                    return Array.Empty<RowItem>();
+                    yield return rowIndex;
                 }
-
-                return new[] {currentRow};
             }
-
-            return SelectedRows.Cast<DataGridViewRow>()
-                .Select(row => (RowItem) bindingSource[row.Index]);
         }
 
         protected override void OnDataBindingComplete(DataGridViewBindingCompleteEventArgs e)
@@ -482,20 +490,6 @@ namespace pwiz.Common.DataBinding.Controls
         protected override void OnCellFormatting(DataGridViewCellFormattingEventArgs e)
         {
             base.OnCellFormatting(e);
-
-            // Emulate .NET Framework's round-trip ("R") number formatting on net8 so grid cells match the
-            // report export (DsvWriter) and the historical net472 output. Invariant-language grids format
-            // every double/float column with "R" (SkylineViewContext.InitializeColumn), and net8's native
-            // "R" prints fewer digits than net472's for some values.
-            if (!e.FormattingApplied && e.DesiredType == typeof(string))
-            {
-                var roundTrip = RoundTripFormat.FormatOrNull(e.Value, e.CellStyle.Format, e.CellStyle.FormatProvider);
-                if (roundTrip != null)
-                {
-                    e.Value = roundTrip;
-                    e.FormattingApplied = true;
-                }
-            }
 
             if (ReportColorScheme == null)
             {

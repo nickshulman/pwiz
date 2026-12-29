@@ -438,7 +438,7 @@ namespace pwiz.Skyline.Controls.Databinding
         {
             propertyDescriptors = null;
             firstRowIndex = lastRowIndex = -1;
-            if (DataGridView.SelectedRows.Count > 0)
+            if (DataGridView.Rows.GetRowCount(DataGridViewElementStates.Selected) > 0)
             {
                 return false;
             }
@@ -599,7 +599,7 @@ namespace pwiz.Skyline.Controls.Databinding
             _boundDataGridViewPasteHandler.PerformUndoableOperation(DatabindingResources.DataboundGridControl_FillDown_Fill_Down,
                 longWaitBroker => DoFillDown(longWaitBroker, propertyDescriptors, firstRowIndex, lastRowIndex),
                 new BatchModifyInfo(BatchModifyAction.FillDown,
-                    BindingListSource.ViewInfo.Name, BindingListSource.RowFilter));
+                    SkylineViewContext.GetViewNameLogText(BindingListSource), BindingListSource.RowFilter));
             return false;
         }
         

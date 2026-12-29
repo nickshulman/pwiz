@@ -1634,16 +1634,6 @@ Skyline disposera ainsi de divers pics candidats pour évaluer la qualité des p
     <value>Modèles Carafe ajustés finement</value>
     <comment>Needs Review:New resource</comment>
   </data>
-  <data name="CarafeModelChoice_GetDetails__0__min_gradient" xml:space="preserve">
-    <value>gradient de {0} min</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CarafeModelChoice_PrecursorMzRange__0___1_" xml:space="preserve">
-    <value>{0}-{1}</value>
-  </data>
-  <data name="CarafeModelChoice_GetDetails_NCE__0_" xml:space="preserve">
-    <value>NCE {0}</value>
-  </data>
   <data name="BuildLibraryDlg_InstallCudaRuntime_Predicting_on_the_GPU_needs_the_NVIDIA_CUDA_runtime" xml:space="preserve">
     <value>La prédiction sur le GPU nécessite le runtime NVIDIA CUDA, un téléchargement de {0} Go depuis nuget.org qui occupe environ le double sur le disque.</value>
     <comment>Needs Review:New resource</comment>

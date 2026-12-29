@@ -25,6 +25,7 @@ using System.Threading;
 using System.Windows.Forms;
 using pwiz.Common.Chemistry;
 using pwiz.Common.Collections;
+using pwiz.Common.DataBinding;
 using pwiz.Common.SystemUtil;
 using pwiz.CommonMsData;
 using pwiz.Skyline.Alerts;
@@ -510,7 +511,8 @@ namespace pwiz.Skyline.FileUI.PeptideSearch
 
             public override MessageInfo MessageInfo => new MessageInfo(MessageType.added_spectral_library,
                 SrmDocument.DOCUMENT_TYPE.proteomic,
-                string.Join(@", ", EncyclopeDiaChromLibrary, EncyclopeDiaQuantLibrary));
+                ConcatenatedText.Join(@", ", new[] { EncyclopeDiaChromLibrary, EncyclopeDiaQuantLibrary }
+                    .Select(path => path?.AuditLogText ?? ConstantText.EMPTY)));
 
             public object GetDefaultObject(ObjectInfo<object> info)
             {

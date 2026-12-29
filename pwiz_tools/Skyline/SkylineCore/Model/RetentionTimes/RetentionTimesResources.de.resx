@@ -237,4 +237,12 @@
     <value>{0}-Regression gegen mediane Apex-Zeiten der Chromatogrammpeaks über die Replikate in diesem Dokument</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="RegressionUnconversion_CalculatorScoreFormat" xml:space="preserve">
+    <value>{0}-Score</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="RegressionUnconversion_CalculatorScoreValueFormat" xml:space="preserve">
+    <value>{0}-Score ({1})</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
 </root>

@@ -237,4 +237,12 @@
     <value>Регрессия {0} по медианному времени вершин пиков хроматограмм во всех повторах этого документа</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="RegressionUnconversion_CalculatorScoreFormat" xml:space="preserve">
+    <value>Оценка {0}</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="RegressionUnconversion_CalculatorScoreValueFormat" xml:space="preserve">
+    <value>Оценка {0} ({1})</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
 </root>

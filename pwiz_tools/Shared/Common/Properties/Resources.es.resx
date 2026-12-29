@@ -118,66 +118,6 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="CustomizeViewForm_AdvancedShowing____Hide__Advanced" xml:space="preserve">
-    <value>&lt;&lt; Ocultar opciones &amp;avanzadas</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_AdvancedShowing_Show__Advanced___" xml:space="preserve">
-    <value>Mostrar opciones &amp;avanzadas &gt;&gt;</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_SetFilterInfo_This_column_does_not_exist" xml:space="preserve">
-    <value>Esta columna no existe</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_ValidateViewName_View_name_cannot_be_blank_" xml:space="preserve">
-    <value>El nombre del informe no puede estar vacío.</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_ValidateViewName_There_is_already_a_built_in_view_named___0___" xml:space="preserve">
-    <value>Ya existe un informe integrado con el nombre '{0}'.</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_ValidateViewName_Do_you_want_to_overwrite_the_existing_view_named___0__" xml:space="preserve">
-    <value>¿Desea sobrescribir el informe existente con el nombre '{0}'?</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_UpdatePropertySheet_Column_Properties" xml:space="preserve">
-    <value>Propiedades de columna</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_UpdatePropertySheet_No_Selection" xml:space="preserve">
-    <value>Sin selección</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CustomizeViewForm_UpdatePropertySheet_Multiple_Selection" xml:space="preserve">
-    <value>Selección múltiple</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_RefreshUi_Transforming_data___" xml:space="preserve">
-    <value>Transformando datos...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_RefreshUi__Filtered_from__0__" xml:space="preserve">
-    <value>(Filtrado de {0})</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_RefreshUi__Transforming_data____" xml:space="preserve">
-    <value>(Transformando datos...)</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_NavBarButtonViewsOnDropDownOpening_Edit_View___" xml:space="preserve">
-    <value>Editar informe...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_NavBarButtonViewsOnDropDownOpening_Manage_Views___" xml:space="preserve">
-    <value>Administrar informes...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_NavBarButtonViewsOnDropDownOpening_Customize_View" xml:space="preserve">
-    <value>Personalizar informe...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
   <data name="PropertyPath_Parse_Invalid_character____" xml:space="preserve">
     <value>Carácter '*' no válido</value>
     <comment>Needs Review:New resource</comment>
@@ -200,41 +140,6 @@
   </data>
   <data name="DisplayColumn_SetValue_Column_is_read_only" xml:space="preserve">
     <value>La columna es de solo lectura</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_OnDataError_An_unknown_error_occurred_updating_the_value_" xml:space="preserve">
-    <value>Se produjo un error desconocido al actualizar el valor.</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_OnDataError_" xml:space="preserve">
-    <value>Se produjo un error al actualizar el valor:
-{0}</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_WriteData_Writing_row_" xml:space="preserve">
-    <value>Escribiendo fila </value>
-    <comment>Context: ("Writing row " + (rowIndex + 1) + "/" + rowCount)
-
-Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_WriteData_Writing__0__rows" xml:space="preserve">
-    <value>Escribiendo {0} filas</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_ExecuteQuery_Executing_query" xml:space="preserve">
-    <value>Ejecutando consulta</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_WriteData_Writing_row__0___1_" xml:space="preserve">
-    <value>Escribiendo fila {0:#,0}/{1:#,0}</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ManageViewsForm_BtnRemoveOnClick_Are_you_sure_you_want_to_delete_the_view___0___" xml:space="preserve">
-    <value>¿Está seguro de que desea eliminar el informe '{0}'?</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ManageViewsForm_BtnRemoveOnClick_Are_you_sure_you_want_to_delete_these__0__views_" xml:space="preserve">
-    <value>¿Está seguro de que desea eliminar estos {0} informes?</value>
     <comment>Needs Review:New resource</comment>
   </data>
   <data name="FilterOperations_Has_Any_Value" xml:space="preserve">
@@ -289,52 +194,8 @@ Needs Review:New resource</comment>
     <value>No empieza por</value>
     <comment>Needs Review:New resource</comment>
   </data>
-  <data name="QuickFilterForm_SetPropertyDescriptor_No_other_filter" xml:space="preserve">
-    <value>Ningún otro filtro</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="QuickFilterForm_SetPropertyDescriptor_Show_rows_where__0____" xml:space="preserve">
-    <value>Mostrar filas donde {0}...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_CopyAll_There_was_an_error_copying_the_data_to_the_clipboard__" xml:space="preserve">
-    <value>Se produjo un error al copiar los datos en el Portapapeles: </value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_Export_There_was_an_error_writing_to_the_file__" xml:space="preserve">
-    <value>Se produjo un error al escribir en el archivo: </value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_NavBar_Waiting_for_data___" xml:space="preserve">
-    <value>Esperando datos...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ChooseViewsControl_listView1_AfterLabelEdit_Name_cannot_be_blank" xml:space="preserve">
-    <value>El nombre no puede estar vacío</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ChooseViewsControl_listView1_AfterLabelEdit_There_is_already_a_view_named___0___" xml:space="preserve">
-    <value>Ya existe un informe con el nombre '{0}'.</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
   <data name="ViewGroup_BUILT_IN_Built_In_Views" xml:space="preserve">
     <value>Informes integrados</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_CopyViewsToGroup_The_name___0___already_exists__Do_you_want_to_replace_it_" xml:space="preserve">
-    <value>El nombre '{0}' ya existe. ¿Desea reemplazarlo?</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_CopyViewsToGroup_The_following_names_already_exist_" xml:space="preserve">
-    <value>Los siguientes nombres ya existen:</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="AbstractViewContext_CopyViewsToGroup_Do_you_want_to_replace_them_" xml:space="preserve">
-    <value>¿Desea reemplazarlos?</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ViewEditor_ValidateViewName_There_is_already_a_view_named___0___" xml:space="preserve">
-    <value>Ya existe un informe con el nombre '{0}'.</value>
     <comment>Needs Review:New resource</comment>
   </data>
   <data name="DocumentationGenerator_GetHtmlForType_Map_of__0__to__1_" xml:space="preserve">
@@ -409,70 +270,6 @@ Needs Review:New resource</comment>
   </data>
   <data name="CountImpl_CountImpl_Count" xml:space="preserve">
     <value>Recuento</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ColumnLimitExceededColumn_TruncatedColumnCount__0__additional_columns_not_shown_" xml:space="preserve">
-    <value>No se muestran {0} columnas adicionales.</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ColumnLimitExceededColumn_ColumnLimitExceededColumn_Column_Limit_Exceeded" xml:space="preserve">
-    <value>Límite de columnas superado</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="PivotingForm_ShowPivotingForm_The_Pivot_Editor_cannot_be_shown_because_there_are_more_than__0__columns_" xml:space="preserve">
-    <value>No se puede mostrar el Editor de tabla dinámica porque hay más de {0} columnas.</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_MakeTransformStackMenuItem_No_Transforms" xml:space="preserve">
-    <value>Sin transformaciones</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ManageLayoutsForm_UpdateButtons_Clear_Default" xml:space="preserve">
-    <value>Quitar predeterminado</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ManageLayoutsForm_UpdateButtons_Set_Default" xml:space="preserve">
-    <value>Establecer como predeterminado</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_UpdateGroupTotalDropdown_New_Pivot___" xml:space="preserve">
-    <value>Nueva tabla dinámica...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_UpdateGroupTotalDropdown_Remember_current_layout___" xml:space="preserve">
-    <value>Recordar diseño actual...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_UpdateGroupTotalDropdown_Manage_layouts___" xml:space="preserve">
-    <value>Administrar diseños...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_UpdateGroupTotalDropdown_Modify_Current_Pivot___" xml:space="preserve">
-    <value>Modificar tabla dinámica actual...</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_UpdateGroupTotalDropdown_FreezeColumns_Default__0_" xml:space="preserve">
-    <value>Predeterminado ({0})</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="ManageLayoutsForm_UpdateUi_Manage_layouts_for__0_" xml:space="preserve">
-    <value>Administrar diseños de {0}</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NameLayoutForm_OkDialog_Name_cannot_be_empty" xml:space="preserve">
-    <value>El nombre no puede estar vacío</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NameLayoutForm_OkDialog_You_already_have_a_layout_named___0____Do_you_want_to_replace_it_" xml:space="preserve">
-    <value>Ya tiene un diseño con el nombre '{0}'. ¿Desea reemplazarlo?</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_UpdateGroupTotalDropdown_Transforms" xml:space="preserve">
-    <value>Transformaciones</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="PivotEditor_MakeListItem_Unable_to_find_column___0___" xml:space="preserve">
-    <value>No se encuentra la columna '{0}'.</value>
     <comment>Needs Review:New resource</comment>
   </data>
   <data name="RowFilter_Summary_Sort_on_" xml:space="preserve">
@@ -596,10 +393,6 @@ Needs Review:New resource</comment>
   </data>
   <data name="RowItemEnumerator_RowItemEnumerator_Writing_row__0___0_" xml:space="preserve">
     <value>Escribiendo fila {0:#,0}</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="NavBar_RefreshUi__Truncated_from__0__" xml:space="preserve">
-    <value>(Truncado de {0})</value>
     <comment>Needs Review:New resource</comment>
   </data>
   <data name="FilterClauseSerializer_ParseFilterString_Invalid_filter_string___0_" xml:space="preserve">

@@ -237,4 +237,12 @@
     <value>Régression {0} sur les temps médians d'apex des pics de chromatogramme dans les réplicats de ce document</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="RegressionUnconversion_CalculatorScoreFormat" xml:space="preserve">
+    <value>Score {0}</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="RegressionUnconversion_CalculatorScoreValueFormat" xml:space="preserve">
+    <value>Score {0} ({1})</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
 </root>

@@ -141,4 +141,20 @@
     <value>Bibliothek '{0}' wurde im Dokument nicht gefunden.</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="Change_ReplicateName" xml:space="preserve">
+    <value>Replikatnamen ändern</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="FilesTreeForm_Error_Renaming_Replicate" xml:space="preserve">
+    <value>Ein Replikat mit dem Namen '{0}' ist bereits vorhanden. Wählen Sie einen anderen Namen.</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="Change_SpectralLibraryName" xml:space="preserve">
+    <value>Namen der Spektralbibliothek ändern</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="FilesTreeForm_Error_Renaming_SpectralLibrary" xml:space="preserve">
+    <value>Eine Spektralbibliothek mit dem Namen '{0}' ist bereits vorhanden. Wählen Sie einen anderen Namen.</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
 </root>

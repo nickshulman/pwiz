@@ -43,10 +43,12 @@ namespace pwiz.Skyline.Model.AuditLog
         /// of the culture showing them. A line separated by the list separator of its culture
         /// (comma, or semicolon where comma is the decimal separator) is displayed with the list
         /// separator of the culture showing it. Everything else is kept as written.
+        /// <para>Text with no decimal numbers is read in the invariant culture, so its list separator
+        /// is also taken to be that of the current culture, as the user wrote it.</para>
         /// </summary>
         public static ILocalizableText DelimitedText(IEnumerable<string> lines, char separator, IFormatProvider formatProvider)
         {
-            var isListSeparator = separator == TextUtil.GetCsvSeparator(formatProvider);
+            var isListSeparator = separator == TextUtil.GetCsvSeparator(formatProvider) || separator == TextUtil.CsvSeparator;
             return LineSeparate(lines.Select(line =>
             {
                 var fields = line.ParseDsvFields(separator);

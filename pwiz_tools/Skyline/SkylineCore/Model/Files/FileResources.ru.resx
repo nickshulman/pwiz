@@ -141,4 +141,20 @@
     <value>Библиотека '{0}' не найдена в документе.</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="Change_ReplicateName" xml:space="preserve">
+    <value>Изменить имя повтора</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="FilesTreeForm_Error_Renaming_Replicate" xml:space="preserve">
+    <value>Повтор с именем '{0}' уже существует. Выберите другое имя.</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="Change_SpectralLibraryName" xml:space="preserve">
+    <value>Изменить имя спектральной библиотеки</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="FilesTreeForm_Error_Renaming_SpectralLibrary" xml:space="preserve">
+    <value>Спектральная библиотека с именем '{0}' уже существует. Выберите другое имя.</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
 </root>

@@ -2629,7 +2629,7 @@ namespace pwiz.SkylineTestUtil
         /// The languages tutorial audit logs are kept in, one folder per two-letter language name.
         /// The same set TestRunner runs tests in.
         /// </summary>
-        private static readonly string[] AUDIT_LOG_CULTURE_NAMES = { @"en-US", @"fr-FR", @"tr-TR", @"ja", @"zh-Hans" };
+        private static readonly string[] AUDIT_LOG_CULTURE_NAMES = { @"en-US", @"fr-FR", @"tr-TR", @"ja", @"zh-Hans", @"de-DE", @"es-ES", @"ru-RU" };
 
         /// <summary>
         /// The cultures this test renders and verifies its audit log in.

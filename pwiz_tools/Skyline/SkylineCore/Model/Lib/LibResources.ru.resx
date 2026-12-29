@@ -481,4 +481,8 @@ Needs Review:New resource</comment>
     <value>FDR второго прохода</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="CarafeModelChoice_GetDetails__0__min_gradient" xml:space="preserve">
+    <value>градиент {0} мин</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
 </root>

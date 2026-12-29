@@ -1610,10 +1610,6 @@ Needs Review:New resource</comment>
     <value>Дообученные модели Carafe</value>
     <comment>Needs Review:New resource</comment>
   </data>
-  <data name="CarafeModelChoice_GetDetails__0__min_gradient" xml:space="preserve">
-    <value>градиент {0} мин</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
   <data name="BuildLibraryDlg_InstallCudaRuntime_Predicting_on_the_GPU_needs_the_NVIDIA_CUDA_runtime" xml:space="preserve">
     <value>Для предсказания на GPU требуется среда выполнения NVIDIA CUDA: скачивание {0} ГБ с nuget.org, на диске она займет примерно вдвое больше.</value>
     <comment>Needs Review:New resource</comment>

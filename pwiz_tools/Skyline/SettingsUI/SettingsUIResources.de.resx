@@ -1630,16 +1630,6 @@ Dadurch erhält Skyline eine Auswahl an Kandidatenpeaks, um die Peakqualität zu
     <value>Feinabgestimmte Carafe-Modelle</value>
     <comment>Needs Review:New resource</comment>
   </data>
-  <data name="CarafeModelChoice_GetDetails__0__min_gradient" xml:space="preserve">
-    <value>{0}-min-Gradient</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="CarafeModelChoice_PrecursorMzRange__0___1_" xml:space="preserve">
-    <value>{0}-{1}</value>
-  </data>
-  <data name="CarafeModelChoice_GetDetails_NCE__0_" xml:space="preserve">
-    <value>NCE {0}</value>
-  </data>
   <data name="BuildLibraryDlg_InstallCudaRuntime_Predicting_on_the_GPU_needs_the_NVIDIA_CUDA_runtime" xml:space="preserve">
     <value>Für die Vorhersage auf der GPU wird die NVIDIA-CUDA-Laufzeit benötigt, ein Download von {0} GB von nuget.org, der auf dem Datenträger etwa doppelt so viel Platz belegt.</value>
     <comment>Needs Review:New resource</comment>

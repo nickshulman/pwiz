@@ -487,4 +487,14 @@ Needs Review:New resource</comment>
     <value>La FDR de segunda pasada</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="CarafeModelChoice_GetDetails__0__min_gradient" xml:space="preserve">
+    <value>gradiente de {0} min</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="CarafeModelChoice_PrecursorMzRange__0___1_" xml:space="preserve">
+    <value>{0}-{1}</value>
+  </data>
+  <data name="CarafeModelChoice_GetDetails_NCE__0_" xml:space="preserve">
+    <value>NCE {0}</value>
+  </data>
 </root>

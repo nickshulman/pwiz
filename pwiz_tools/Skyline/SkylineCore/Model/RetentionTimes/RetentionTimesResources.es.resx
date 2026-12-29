@@ -237,4 +237,12 @@
     <value>Regresión {0} frente a la mediana de los tiempos del ápice de los picos cromatográficos entre las réplicas de este documento</value>
     <comment>Needs Review:New resource</comment>
   </data>
+  <data name="RegressionUnconversion_CalculatorScoreFormat" xml:space="preserve">
+    <value>Puntuación {0}</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
+  <data name="RegressionUnconversion_CalculatorScoreValueFormat" xml:space="preserve">
+    <value>Puntuación {0} ({1})</value>
+    <comment>Needs Review:New resource</comment>
+  </data>
 </root>

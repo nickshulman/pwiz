@@ -803,14 +803,6 @@ Needs Review:New resource</comment>
     <value>Valores</value>
     <comment>Needs Review:New resource</comment>
   </data>
-  <data name="RegressionUnconversion_CalculatorScoreFormat" xml:space="preserve">
-    <value>Puntuación {0}</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
-  <data name="RegressionUnconversion_CalculatorScoreValueFormat" xml:space="preserve">
-    <value>Puntuación {0} ({1})</value>
-    <comment>Needs Review:New resource</comment>
-  </data>
   <data name="ReplicateGroupOp_ReplicateAxisTitle" xml:space="preserve">
     <value>Réplica</value>
     <comment>Needs Review:New resource</comment>
